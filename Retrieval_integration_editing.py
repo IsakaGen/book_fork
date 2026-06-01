@@ -8,7 +8,7 @@ from xarm7.control.move_to_container_test import Move_to_Container
 from xarm7.control.shelf_id_manager import ShelfIDManager
 from detection.pro_handbook.sam_py_demo.bar_code.book_barcode import book_barcode_sequence
 from detection.pro_handbook.sam_py_demo.bar_code.bookshelf_barcode import bookshelf_barcode_sequence
-#from book_return_sequence import book_return_sequence
+from xarm7.control.book_return_sequence import storage_sequence
 from detection.pro_handbook.sam_py_demo.Storage import run_capture_and_pca_depth_space
 from linear_lift import TargetPublisher
 import rclpy
@@ -26,7 +26,9 @@ import sys
 from xarm7.control.xarm_monitor import XArmMonitor, safe_motion
 import csv
 from datetime import datetime
+from std_msgs.msg import Bool
 import yaml
+from xarm7.control.robot_base_coordinate import print_camera_debug_info
 from detection.pro_handbook.sam_py_demo.bar_code.code_1_pic_ros2_editing import (
     capture_barcode_and_x_offset,
     WallDistanceWatcher,
@@ -61,26 +63,6 @@ def load_config(config_path):
     with open(config_path, "r", encoding="utf-8") as f:
         return yaml.safe_load(f)
     
-
-def to_bool(value) -> bool:
-    """YAML やコードから渡された値を bool に変換する．"""
-    if isinstance(value, bool):
-        return value
-    if isinstance(value, str):
-        return value.strip().lower() in ("true", "1", "yes", "on")
-    return bool(value)
-
-
-def input_if_not_arailab(prompt: str, Arailab: bool, default: str = "") -> str:
-    """
-    Arailab=True の自動運用時は input() で停止しない．
-    Arailab=False の手動運用時は従来通り input() を使う．
-    """
-    if Arailab:
-        print(f"[Arailab=True] skip input: {prompt}")
-        return default
-    return input(prompt)
-
 def sigint_handler(sig, frame):
     print("Ctrl+C detected → FORCE KILL")
     try:
@@ -105,13 +87,11 @@ def hard_disconnect(arm):
     except Exception as e:
         print(f"disconnect failed: {e}")
         
-
 def main_sequence(
     config,
     book_name: str,
     barcode_number: str,
     bookshelf_ID: str,
-    book_shelf_height: str,
     book_width_offset: float,
     tp: TargetPublisher,
     node,
@@ -120,7 +100,7 @@ def main_sequence(
     waypoint_node: WaypointPlayerNode,
     shelf_manager: ShelfIDManager,
     monitor: XArmMonitor,
-    Arailab: bool = False,
+    done_pub,
 ):
     try:
         print('start sequence')
@@ -279,6 +259,7 @@ def main_sequence(
         # ==============認識================
         
         print("認識開始")
+        start = time.perf_counter()
         try:
             roll, p_xmax, book_width, shot_dir = run_capture_and_pca(query=book_name)
             print(f"""
@@ -307,6 +288,7 @@ def main_sequence(
                 ""
             )
             traceback.print_exc()
+            
 
             # ===== 認識エラーになった時、アームを初期姿勢に戻す =====s
             tp.publish_target_mm(config["linear_lift"]["home_mm"])
@@ -318,9 +300,16 @@ def main_sequence(
 
             while rclpy.ok() and not waypoint_node.is_finished():
                 executor.spin_once(timeout_sec=0.1)
+
+            done_msg = Bool()
+            done_msg.data = True
+            done_pub.publish(done_msg)
+            rclpy.spin_once(node, timeout_sec=0.1)
             return 0.0
 
-
+        end = time.perf_counter()
+        print(f"{end - start} sec.")
+        
         print("roll (deg) =", np.degrees(roll))
         if np.degrees(roll) > 90.0: #roll方向の調整
             roll = - (roll - np.radians(90.0))
@@ -338,10 +327,14 @@ def main_sequence(
         )    
         print("adjusted roll (deg) =", np.degrees(roll))
         p_max = 1000 * p_xmax       #mからmmへ
+        
+        p_robot_mm = print_camera_debug_info(
+            arm,
+            p_max
+        )
+        # ロボット座標系での対象点 [mm]
+        p_robot_mm = cam_mm_to_robot_mm(arm, p_max)
 
-
-        # cam[mm] -> robot[mm]
-        p_robot_mm = cam_mm_to_robot_mm(arm, p_max) #ロボットベース座標系変換
         
         safe_motion(
             lambda: arm.move_to_target_xyz_and_roll(
@@ -358,10 +351,7 @@ def main_sequence(
         try:
             #============================認識後の取り出し動作========================================================
 
-            input_if_not_arailab(
-                'insert: Enter / return to capture: Ctrl+D / exit: Ctrl+C',
-                Arailab=Arailab,
-            )
+            input('insert: Enter / return to capture: Ctrl+D / exit: Ctrl+C')
 
             if side == "right":
                 safe_motion(lambda: arm.moveL_to_insert_right(), monitor, "insert_right")    #書籍背表紙位置まで挿入
@@ -376,72 +366,16 @@ def main_sequence(
                 safe_motion(lambda: arm.moveL_post_grasp_left() , monitor, "retreave_left")   #書籍を引き抜く
                 #arm.move_tcp_execute(dx=0.2675, executor=executor)
 
-            tp.publish_target_mm(config["linear_lift"]["move_to_container"])
+            time.sleep(1.0)    
+            HandBook_retrieval.open_until_full(HandMotors_retrieval) 
+            time.sleep(1.0)    
+            HandBook_retrieval.grasp(HandMotors_retrieval) 
 
-            #==========================書籍バーコード認識============================================================
 
-            if height < 900:
-                time.sleep((900-height)*0.0075)
-
-            success = book_barcode_sequence(barcode_number, shot_dir, arm)
-
-            if not success:
-                print("barcode NG")
-                
-                # ↓ 既存コードをコメントアウト
-                # if side == "right":
-                #     safe_motion(lambda: arm.moveJ_to_capture_right(), monitor, "capture_right") 
-                #     safe_motion(lambda: arm.moveL_to_insert_right(), monitor, "insert_right")  
-                # else:
-                #     safe_motion(lambda: arm.moveJ_to_capture_left(), monitor, "capture_right") 
-                #     safe_motion(lambda: arm.moveL_to_insert_left(), monitor, "insert_left")  
-                # tp.publish_target_mm(height)
-                # HandBook_storage.expand_sp_lin(HandMotors_retrieval)  
-                # HandBook_storage.rotate_spacer(HandMotors_retrieval, 90)
-                # HandBook_storage.rotate_spacer(HandMotors_retrieval, -90)
-
-                # ↓ 棚戻し関数を呼ぶ
-                # book_return_sequence(
-                #     arm=arm,
-                #     Hand=HandMotors_retrieval,
-                #     side=side,
-                #     height=height,
-                #     tp=tp,
-                #     node=node,
-                #     executor=executor,
-                #     monitor=monitor,
-                # )
-
-                print(f" バーコード不一致 ")
-                write_log(
-                    config,
-                    book_name,
-                    id,
-                    None,
-                    None,
-                    side,
-                    height,
-                    "バーコード不一致",
-                    shot_dir,
-                    ""
-                )
-
-                # ===== 認識エラーになった時、アームを初期姿勢に戻す =====s
-                tp.publish_target_mm(config["linear_lift"]["home_mm"])
-                waypoint_node.reset()
-                
-                waypoint_path = config["paths"]["waypoint"]["capture_to_init"][side]
-
-                waypoint_node.play_direct(waypoint_path)
-
-                while rclpy.ok() and not waypoint_node.is_finished():
-                    executor.spin_once(timeout_sec=0.1)
-                return 0.0
     
 
-
         except EOFError:
-            # ctrl + D によってその書籍出庫はスキップし初期姿勢に戻る
+            #ctrl + D によってその書籍出庫はスキップし初期姿勢に戻る
             print("Ctrl+D detected → return to capture")
     
             if side == "right":
@@ -460,11 +394,7 @@ def main_sequence(
 
             while rclpy.ok() and not waypoint_node.is_finished():
                 executor.spin_once(timeout_sec=0.1)
-            memo = input_if_not_arailab(
-                "メモあれば入力(Enterで次の本へ): ",
-                Arailab=Arailab,
-                default="",
-            )
+            memo = 0#input("メモあれば入力(Enterで次の本へ): ")
             write_log(
                 config,
                 book_name,
@@ -478,6 +408,12 @@ def main_sequence(
                 memo
             )
             rclpy.spin_once(tp, timeout_sec=0.1)
+
+            done_msg = Bool()
+            done_msg.data = True
+            done_pub.publish(done_msg)
+            rclpy.spin_once(node, timeout_sec=0.1)
+
             return 0.0   # ← 次の本へ
 
 
@@ -489,17 +425,9 @@ def main_sequence(
         rclpy.spin_once(tp, timeout_sec=0.1)
 
        #-----------------------コンテナ収納動作-----------------------------------------
-        try:
-            safe_motion(lambda: Move_to_Container(book_width_offset, arm, waypoint_node, HandMotors_retrieval), monitor, "Move_to_container")  
-        except Exception:
-            print("xArm error during Move_to_Container")
-            os.kill(os.getpid(), signal.SIGINT)
-            
-        print('skip insertion or after insertion')
-        
         waypoint_node.reset()
         waypoint_node.play_direct(
-            "/home/book/pro_book/pro_hand_book_python/ros2_ws/src/xarm7_teaching/config/init.yaml"
+            config["paths"]["waypoint"]["capture_to_init"][side]
         )
 
         wait_start_time = time.time()
@@ -515,11 +443,7 @@ def main_sequence(
             executor.spin_once(timeout_sec=0.1)
 
         shelf_manager.received = False
-        memo = input_if_not_arailab(
-            "メモあれば入力(Enterで次の本へ): ",
-            Arailab=Arailab,
-            default="",
-        )
+        memo = 0#input("メモあれば入力(Enterで次の本へ): ")
         write_log(
             config,
             book_name,
@@ -533,6 +457,12 @@ def main_sequence(
             memo
         )
         print('sequence done')
+
+        done_msg = Bool()
+        done_msg.data = True
+        done_pub.publish(done_msg)
+        rclpy.spin_once(node, timeout_sec=0.1)
+
         return book_width   
 
     except Exception as e:
@@ -549,10 +479,6 @@ def main_sequence(
         
 def main():
     config = load_config("Retrieval_integration.yaml")
-
-    # Arailab=True のときは，手動確認用の input() を自動スキップする
-    # YAML に Arailab: true を書けば自動運用，未記載なら従来通り手動運用
-    Arailab = to_bool(config.get("Arailab", False))
     # ==============================
     # マスターデータ読み込み
     # ==============================
@@ -568,7 +494,7 @@ def main():
 
     # メイン制御ノード（publish / log / trigger 用）
     node = rclpy.create_node("book_retrieval_main")
-
+    done_pub = node.create_publisher(Bool, "/retrieval_done", 10)
     XARM_HOST = config["robot"]["xarm"]["host"]
 
     arm = XArm7(
@@ -613,7 +539,6 @@ def main():
                 book_name=b["book_name"],
                 barcode_number=b["ISBN_number"],
                 bookshelf_ID=b["bookshelf_ID"],
-                book_shelf_height=b["book_shelf_height"],
                 book_width_offset=book_width_offset,
                 tp=tp,
                 node=node,
@@ -622,7 +547,7 @@ def main():
                 executor=executor,
                 waypoint_node=waypoint_node,   
                 shelf_manager=waypoint_node.shelf_manager,
-                Arailab=Arailab,
+                done_pub=done_pub,
             )
 
             if retrieved_book_width is None:

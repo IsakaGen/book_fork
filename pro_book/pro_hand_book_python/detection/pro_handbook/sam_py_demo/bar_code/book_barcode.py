@@ -140,13 +140,16 @@ def main():
     shot_dir = Path("./logs")
     shot_dir.mkdir(parents=True, exist_ok=True)
 
-    result = book_barcode_sequence(barcode_number_input, shot_dir, arm)
-    time.sleep(5.0)
+
+    #もし、バーコード認識姿勢で終わらせたいのなら、この7行は随時コメントアウトする。（戻すの忘れずに）
+
+    #result = book_barcode_sequence(barcode_number_input, shot_dir, arm)
+    #time.sleep(5.0)
     #arm.switch_gripper_pose(BOOK_BARCODE_2)
-    arm.moveL_relative([0.0, -630.0, -50.0, 0.0, 0.0, 0.0])
-    arm.switch_gripper_pose(BOOK_BARCODE_1)
-    arm.moveJ_to_capture_right()
-    print("RESULT:", result)
+    #arm.moveL_relative([0.0, -630.0, -50.0, 0.0, 0.0, 0.0])
+    #arm.switch_gripper_pose(BOOK_BARCODE_1)
+    #arm.moveJ_to_capture_right()
+    #print("RESULT:", result)
 
     node.destroy_node()
     rclpy.shutdown()
