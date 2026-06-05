@@ -1,0 +1,22 @@
+# batchlist for 0015_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=13歳からの戦争学 | author=小川和久 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=13歳からの戦争学 | author=小川和久 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=13歳からの戦争学 | author=小川和久 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=悪役令嬢は隣国の王太子に溺愛される 11 | author=ほしな | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=人外教室の人間嫌い教師 : ヒトマ先生、私たちに人間を教えてくれますか……? 1 | author=来栖夏芽 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=人外教室の人間嫌い教師 : ヒトマ先生、私たちに人間を教えてくれますか……? 1 | author=来栖夏芽 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=人外教室の人間嫌い教師 : ヒトマ先生、私たちに人間を教えてくれますか……? 1 | author=来栖夏芽 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=人外教室の人間嫌い教師 : ヒトマ先生、私たちに人間を教えてくれますか……? 1 | author=来栖夏芽 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=今日から始める幼なじみ 9 | author=帯屋ミドリ | publisher=新潮社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=寄越す犬、めくる夜 3 | author=のばらあいこ | publisher=祥伝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=婚約破棄の悪意は娼館からお返しします 7 | author=うもう | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=婚約破棄の悪意は娼館からお返しします 7 | author=うもう | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=子どものこころの不思議 : 児童精神科の診療室から | author=村田豊久 | publisher=慶應義塾大学出版会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=がんばらない敬語 : 相手をイラッとさせない話し方のコツ | author=宮本ゆみ子 | publisher=日経BP日本経済新聞出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=騙され裏切られ処刑された私が……誰を信じられるというのでしょう? 5 | author=AMAO | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=永遠に生きる方法 | author=中村啓 | publisher=さくら舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=宝塚歌劇 なつかしさでつながる少女たち | author=永井咲季 | publisher=平凡社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=人付き合いが苦手な人のためのリーダー力 | author=影浦誠士 | publisher=幻冬舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=東京 IN THE FLESH | author=高木完 | publisher=イースト・プレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=世界征服を夢見る嫌われ者国家中国の狂気 : 習近平体制崩壊前夜 | author=石平 | publisher=ビジネス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=愛もお金も引き寄せたいなら財布の神さまと仲良くしなさい | author=浅野美佐子 | publisher=すばる舎

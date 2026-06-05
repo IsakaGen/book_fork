@@ -1,0 +1,17 @@
+# batchlist for 1920.1.0.0005_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=普天を我が手に 第1部 | author=奥田英朗 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=手話通訳者になろう | author=木村晴美, 岡典栄 | publisher=白水社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=翻訳 : 訳すことのストラテジー | author=マシュー・レイノルズ 著, 秋草俊一郎 訳 | publisher=白水社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=ビジャの女王 5 | author=森秀樹 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=ビジャの女王 5 | author=森秀樹 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=正直不動産 16 | author=大谷アキラ | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=笑うカドにはお稲荷さん 1 | author=人生負組 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=人間苦の解放宣言 : 生長の家練成の功徳の秘密 新版 | author=谷口雅春 | publisher=日本教文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=縁側から庭へ : フランスからの京都回顧録 | author=エマニュエル・マレス | publisher=あいり出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=世界が決壊するまえに言葉を紡ぐ : 中島岳志対談集 | author=中島岳志, 星野智幸, 大澤信亮, 重松清, 開沼博 | publisher=金曜日
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=元ギルド職員、孤児院を開く : スキル〈覚醒鑑定〉で生徒たちの才能開花、ついでに自分もレベルアップ!? | author=和成ソウイチ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=きらら町ノスタルジア | author=基たつき | publisher=幻冬舍
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=いたるところに青山あり : 里山歩きで健康づくり | author=赤石五郎 | publisher=文芸社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=これがわたしの旦那さま 2 | author=市尾彩佳 | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=ダンジョン飯 12 | author=九井諒子 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=ドラえもんの小倉百人一首 改訂新版 | author=久保田淳 | publisher=小学館

@@ -1,0 +1,21 @@
+# batchlist for IMG20251217193343
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C++入門 | author=林晴比古 | publisher=ソフトバンク出版事業部
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ シニア編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C++言語入門 シニア編 上 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C++言語入門 シニア編 上 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C++言語入門 シニア編 下 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C言語入門 ビギナー編 新訂 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C言語入門 シニア編 新訂 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C言語入門 シニア編 新訂 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C言語入門 スーパービギナー編 新訂 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C言語入門 スーパービギナー編 新訂 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C言語入門 スーパービギナー編 新訂 | author=林晴比古 | publisher=ソフトバンククリエイティブ

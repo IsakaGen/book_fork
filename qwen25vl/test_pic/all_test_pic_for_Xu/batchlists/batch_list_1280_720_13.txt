@@ -1,0 +1,21 @@
+# batchlist for 1280_720_13
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=転生した大聖女は、聖女であることをひた隠す 3 | author=十夜 | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=私は選ばれない 1 | author=鈴宮ユニコ コミック, 碧貴子 原作 | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=私は選ばれない 1 | author=鈴宮ユニコ コミック, 碧貴子 原作 | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=去る者は日々に疎し 2 | author=葉月京 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=未知 | author= | publisher=
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=未知 | author= | publisher=
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=未知 | author= | publisher=
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=未知 | author= | publisher=
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=今夜もきみと鉱物ディナーを 2 | author=アサナエアラタ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=師匠シリーズ 3 (花) | author=ウニ 原作, 片山愁 漫画 | publisher=少年画報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=きみは謎解きのマシェリ 8 | author=糸なつみ | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=聖女じゃないと追放されたので、もふもふ従者〈聖獣〉とおにぎりを握る 9 | author=東端 漫画, 夕日 原作 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=聖女じゃないと追放されたので、もふもふ従者〈聖獣〉とおにぎりを握る 9 | author=東端 漫画, 夕日 原作 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=帰れない夜…キケンな上司とラブホテル!? 7 | author=七星てんと | publisher=彗星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=マル秘・実録税務署との交渉術 : 50棟500戸オーナーの税理士大家さんが伝授! | author=鳥山昌則 | publisher=現代書林
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=自由を求めた第二王子の勝手気ままな辺境ライフ 3 | author=おとら | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=自由を求めた第二王子の勝手気ままな辺境ライフ 3 | author=おとら | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=労働時間を貯めて、休日に変える!?すごい世界の働き方 | author=世界の働き方研究所 | publisher=新星出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=労働時間を貯めて、休日に変える!?すごい世界の働き方 | author=世界の働き方研究所 | publisher=新星出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=知れば知るほどおもしろい平安ミステリー | author=市橋章男 | publisher=KADOKAWA

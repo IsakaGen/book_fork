@@ -1,0 +1,20 @@
+# batchlist for IMG20260515191919
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=機構学 | author=安田仁彦 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=OpenGLによる3次元CGプログラミング | author=林武文, 加藤清敬 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=理工系基礎力学 | author=本間昭夫 | publisher=学術図書出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=トピックモデル | author=岩田具治 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=ロボットビジョンの基礎 | author=出口光一郎 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=電気推進ロケット入門 | author=栗木恭一, 荒川義博 | publisher=東京大学出版会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=テキスト複素解析 | author=小寺平治 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=ゼロから学ぶ量子力学 | author=竹内薫 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=計測工学 | author=鈴木亮輔 | publisher=昭晃堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=システム制御のための数学 1 | author=太田快人 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=機械学習入門 : ボルツマン機械学習から深層学習まで | author=大関真之 | publisher=オーム社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=ロボットビジョンの基礎 | author=出口光一郎 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=よくわかる最新プラスチックの仕組みとはたらき : 最新技術と持続可能社会への対応を学ぶ 第4版 | author=桑嶋幹, 木原伸浩, 工藤保広 | publisher=秀和システム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=最新使える!MATLAB | author=青山貴伸, 蔵本一峰, 森口肇 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=演習と応用微分方程式 | author=寺田文行, 坂田[ヒロシ], 曽布川拓也 | publisher=サイエンス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=スパース性に基づく機械学習 | author=冨岡亮太 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=マルチエージェントシステムの制御 | author=東俊一, 永原正章 編著, 石井秀明, 林直樹, 桜間一徳, 畑中健志 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=ロボティクス : 機構・力学・制御 | author=John J.Craig 著, 三浦宏文, 下山勲 訳 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=ビギナーズデジタルフィルタ | author=中村尚五 | publisher=東京電機大学出版局

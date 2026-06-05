@@ -1,0 +1,30 @@
+# ============================================================
+# batch_list.txt — 批量実験用タスクリスト
+# ============================================================
+# 書式:  画像パス | title=書名 | author=著者 | publisher=出版社
+#
+# ルール:
+#   - 「|」で区切る（前後のスペースは自動除去）
+#   - 最初のフィールドは画像パス（必須）
+#   - title= は必須、author= と publisher= は省略可
+#   - 「#」で始まる行と空行はスキップ
+#   - 同じ画像に複数の書籍を指定可（行を分ける）
+# ============================================================
+
+
+/home/book/book/qwen25vl/test_pic/Cross_PL_test_data/1920.1.3.0001_Color.png | title=底辺巫女は神様の愛し子 ～番に捨てられたら龍神様に溺愛されました～ | author=忍丸 | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/Cross_PL_test_data/1920.1.3.0001_Color.png | title=性格のタイプ 自己発見のためのエニアグラム | author=ドン・リチャード・リソ、ラス・ハドソン / 橋村令助（訳） | publisher=春秋社
+/home/book/book/qwen25vl/test_pic/Cross_PL_test_data/1920.1.3.0001_Color.png | title=「地方」は最強の武器になる 逆境を力に変える経営術 | author=齋藤憲嗣 | publisher=フォレスト出版
+/home/book/book/qwen25vl/test_pic/Cross_PL_test_data/1920.1.3.0001_Color.png | title=「地方」は最強の武器になる 逆境を力に変える経営術 | author=齋藤憲嗣 | publisher=フォレスト出版
+/home/book/book/qwen25vl/test_pic/Cross_PL_test_data/1920.1.3.0001_Color.png | title=「地方」は最強の武器になる 逆境を力に変える経営術 | author=齋藤憲嗣 | publisher=フォレスト出版
+/home/book/book/qwen25vl/test_pic/Cross_PL_test_data/1920.1.3.0001_Color.png | title=誰でもできるチャネリング 目醒めのヒント、宇宙から受け取りました | author=中村咲太 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/Cross_PL_test_data/1920.1.3.0001_Color.png | title=悪食令嬢と狂血公爵 ～その魔物、私が美味しくいただきます！～ 01 | author=水辺チカ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/Cross_PL_test_data/1920.1.3.0001_Color.png | title=バベルの教室 | author=乾ルカ | publisher=PHP研究所
+/home/book/book/qwen25vl/test_pic/Cross_PL_test_data/1920.1.3.0001_Color.png | title=バベルの教室 | author=乾ルカ | publisher=PHP研究所
+/home/book/book/qwen25vl/test_pic/Cross_PL_test_data/1920.1.3.0001_Color.png | title=闇への憧れ〔新編〕 | author=実相寺昭雄 | publisher=光文社
+/home/book/book/qwen25vl/test_pic/Cross_PL_test_data/1920.1.3.0001_Color.png | title=京大東田式 頭がよくなる ロジカルパズルゲーム 島をつなごう 問題解決能力を育むパズル70問！ | author=東田大志 | publisher=学研プラス
+/home/book/book/qwen25vl/test_pic/Cross_PL_test_data/1920.1.3.0001_Color.png | title=グレコの憂鬱 | author=ツボイイリエ | publisher=集英社
+/home/book/book/qwen25vl/test_pic/Cross_PL_test_data/1920.1.3.0001_Color.png | title=デスデウス ヒーロー・オブ・ザ・デッド 02 | author=森小太郎 | publisher=ホビージャパン
+/home/book/book/qwen25vl/test_pic/Cross_PL_test_data/1920.1.3.0001_Color.png | title=男子高校生は今日もお腹がすいている | author=ハナツカシオリ | publisher=マイクロマガジン社
+/home/book/book/qwen25vl/test_pic/Cross_PL_test_data/1920.1.3.0001_Color.png | title=嘘だらけ世界経済 今この世界を動かしている超秘密 | author=板垣英憲 | publisher=セルバンド
+

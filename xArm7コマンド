@@ -1,3 +1,5 @@
+
+
 python3 Retrieval_integration.py
 
 ros2 run iai_cylinder height_controller
@@ -35,7 +37,8 @@ ros2 launch xarm7_moveit_cpp move_tcp_x.launch.py
 sudo systemctl restart NetworkManager
 sudo nmcli dev wifi connect "iPhone" password "20020519"
 
-source .pro_hand_book_fixed/bin/activate
+source .pro_hand_book_fixed/bin/activate[RANSAC] inliers= 1914 / 1914
+
 
 /home/book/pro_book/pro_hand_book_python/.pro_hand_book_fixed/bin/python /home/book/pro_book/pro_hand_book_python/Retrieval_integration2.py
 
@@ -86,4 +89,22 @@ ipv4.addresses 192.168.1.44/24 \
 ipv4.gateway 192.168.1.1 \
 ipv4.dns "192.168.1.1 8.8.8.8" \
 ipv4.ignore-auto-dns yes
+
+
+
+########井坂が使うとこ###############
+
+source .pro_hand_book_fixed/bin/activate
+python3 Retrieval_integration.py
+ros2 topic pub --once /shelf_id std_msgs/String "{data: '2-5-1-1'}"
+ros2 topic pub --once /navigation_goal_final std_msgs/msg/Bool "{data: true}"
+
+python -m Dynamixel_win_pro_hand_book.HandBook_Retrieval
+
+
+
+
+
+
+
 

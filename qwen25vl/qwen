@@ -1,0 +1,239 @@
+# import ollama
+# import json
+# import time
+# from typing import Optional
+
+# start = time.time()  # 开始计时
+
+# class BookFinder:
+#     """书脊定位器 - 无记忆、确定性输出"""
+    
+#     def __init__(self, model='qwen2.5vl-mini:latest'):
+#         self.model = model
+#         self.options = {
+#             'num_ctx': 4096,
+#             'temperature': 0.0,    # 完全确定性
+#             'top_p': 1.0,          # 不做核采样
+#             'seed': 42,            # 固定随机种子
+#             'num_predict': 300,     # 限制输出长度
+#             # 'num_gpu': 99,      # GPU 运行（全部层放 GPU）
+#             'num_gpu': 0     # CPU 运行（全部层放 CPU）
+#         }
+#         # 预加载模型，永久常驻显存
+#         self._preload()
+    
+#     def _preload(self):
+#         """预加载模型到显存"""
+#         try:
+#             ollama.generate(
+#                 model=self.model, 
+#                 keep_alive=-1,
+#                 options=self.options  # ← 加这一行
+#             )
+#             print(f"✓ 模型 {self.model} 已加载并常驻显存")
+#         except Exception as e:
+#             print(f"✗ 模型加载失败: {e}")
+    
+#     def find(self, image_path: str, title: str, 
+#              author: str = '', publisher: str = '') -> dict:
+#         """
+#         在书架照片中定位指定书籍
+        
+#         Args:
+#             image_path: 书架照片路径（绝对路径）
+#             title: 目标书籍标题
+#             author: 作者（可选）
+#             publisher: 出版社（可选）
+        
+#         Returns:
+#             dict: {found, bbox, confidence, reason}
+#         """
+#         prompt = self._build_prompt(title, author, publisher)
+        
+#         try:
+#             response = ollama.chat(
+#                 model=self.model,
+#                 messages=[{
+#                     'role': 'user',
+#                     'content': prompt,
+#                     'images': [image_path]
+#                 }],
+#                 options=self.options,
+#                 format='json',
+#                 keep_alive=-1  # 永不卸载
+#             )
+#             return json.loads(response['message']['content'])
+        
+#         except json.JSONDecodeError as e:
+#             return {
+#                 'found': False, 'bbox': None, 'confidence': 0,
+#                 'reason': f'JSON解析失败: {response["message"]["content"][:100]}'
+#             }
+#         except Exception as e:
+#             return {
+#                 'found': False, 'bbox': None, 'confidence': 0,
+#                 'reason': f'调用失败: {str(e)}'
+#             }
+    
+#     def _build_prompt(self, title: str, author: str, publisher: str) -> str:
+#         """构建 prompt - 用经过验证的版本"""
+#         author_part = f"作者：{author}。" if author else ""
+#         publisher_part = f"出版社：{publisher}。" if publisher else ""
+        
+#         return f'''你看到的是一张书架照片。你的任务是：找到标题是「{title}」的书。{author_part}{publisher_part}图中一定存在至少一本「{title}」。
+
+# 规则：
+# 请一定要先联网根据标题查找作者和出版社信息，并且严格优先匹配已有知识库，确保信息调取准确无误，在没有确认作者和出版社信息前，请不要进行下一步。标题是「{title}」，书脊上的标题可能不完整还可能会出现作者名或出版社标志，这些都允许作为辅助视觉特征。可以查找或推理任何外部信息（例如作者其他作品、出版社背景、封面版本等）。你可以使用图像中可见的作者名、出版社标志、卷数数字、配色风格等作为辅助视觉特征。只进行一次视觉判断，不要反复验证、不要重新数书、不要重新估计坐标。不要进行深度思考，不要解释推理过程，不要自我辩论。OCR只能作为辅助，不要围绕OCR细节展开推理。如果有多本，选择最左侧的那一本。最终只输出JSON，不输出任何思考过程。
+
+# 输出格式（必须严格遵守）：
+# {{"found": true, "bbox": [x1, y1, x2, y2], "confidence": 0~1, "reason": "基于视觉特征的简要说明（不超过两句话）"}}'''
+
+
+# # ========== 使用示例 ==========
+# if __name__ == '__main__':
+#     finder = BookFinder()
+    
+#     # 测试用例
+#     result = finder.find(
+#         image_path='/home/book/デスクトップ/0018_Color.png',
+#         title='LaLaLa…～彼女の好きなカノジョ～',
+#         author='洋介犬',
+#         publisher='秋田書店'
+#     )
+#     fin = time.time()  # 计时 
+
+#     print()
+#     print("=" * 50)
+#     print("识别结果：")
+#     print("=" * 50)
+#     print(json.dumps(result, ensure_ascii=False, indent=2))
+#     print(fin-start)
+
+
+import ollama
+import json
+import time
+import subprocess
+
+def get_gpu_mem():
+    """返回当前 GPU 显存占用 (MB)"""
+    result = subprocess.run(
+        ['nvidia-smi', '--query-gpu=memory.used', '--format=csv,noheader,nounits'],
+        capture_output=True, text=True
+    )
+    return int(result.stdout.strip())
+
+
+class BookFinder:
+    def __init__(self, model='qwen2.5vl-mini:latest'):
+        self.model = model
+        self.options = {
+            'num_ctx': 4096,
+            'temperature': 0.0,
+            'top_p': 1.0,
+            'seed': 42,
+            'num_predict': 300,
+            'num_gpu': 99      # GPU 运行（全部层放 GPU）
+            # 'num_gpu': 0     # CPU 运行（全部层放 CPU）
+        }
+        self._preload()
+    
+    def _preload(self):
+        try:
+            ollama.generate(model=self.model, keep_alive=-1, options=self.options)
+            print(f"✓ 模型 {self.model} 已加载并常驻显存")
+        except Exception as e:
+            print(f"✗ 模型加载失败: {e}")
+    
+    def find(self, image_path, title, author='', publisher=''):
+        prompt = self._build_prompt(title, author, publisher)
+        start = time.time()
+        try:
+            response = ollama.chat(
+                model=self.model,
+                messages=[{
+                    'role': 'user',
+                    'content': prompt,
+                    'images': [image_path]
+                }],
+                options=self.options,
+                format='json',
+                keep_alive=-1
+            )
+            result = json.loads(response['message']['content'])
+            result['_inference_time'] = round(time.time() - start, 2)
+            return result
+        except Exception as e:
+            return {'found': False, 'error': str(e), '_inference_time': round(time.time() - start, 2)}
+    
+    def _build_prompt(self, title, author, publisher):
+        author_part = f"作者：{author}。" if author else ""
+        publisher_part = f"出版社：{publisher}。" if publisher else ""
+        return f'''你看到的是一张书架照片。你的任务是：找到标题是「{title}」的书。{author_part}{publisher_part}图中一定存在至少一本「{title}」。
+
+规则：
+请一定要先联网根据标题查找作者和出版社信息，并且严格优先匹配已有知识库，确保信息调取准确无误，在没有确认作者和出版社信息前，请不要进行下一步。标题是「{title}」，书脊上的标题可能不完整还可能会出现作者名或出版社标志，这些都允许作为辅助视觉特征。可以查找或推理任何外部信息。你可以使用图像中可见的作者名、出版社标志、卷数数字、配色风格等作为辅助视觉特征。只进行一次视觉判断，不要反复验证、不要重新数书、不要重新估计坐标。不要进行深度思考，不要解释推理过程，不要自我辩论。OCR只能作为辅助。如果有多本，选择最左侧的那一本。最终只输出JSON。
+
+输出格式（必须严格遵守）：
+{{"found": true, "bbox": [x1, y1, x2, y2], "confidence": 0~1, "reason": "..."}}'''
+
+
+if __name__ == '__main__':
+    finder = BookFinder()
+    
+    TOTAL = 10
+    LOG_FILE = '/tmp/qwen_stress_test.log'
+    
+    initial_mem = get_gpu_mem()
+    print(f"\n📊 起始显存: {initial_mem} MB")
+    print(f"🚀 开始压力测试: {TOTAL} 次推理\n")
+    
+    times = []
+    mems = []
+    errors = 0
+    
+    with open(LOG_FILE, 'w') as f:
+        f.write("idx,time,mem_mb,bbox,error\n")
+        
+        for i in range(TOTAL):
+            result = finder.find(
+                image_path='/home/book/デスクトップ/0018_Color.png',
+                # title='LaLaLa…～彼女の好きなカノジョ～',
+                # author='洋介犬',
+                title='ちちちち',
+                author='クール教信者',
+                publisher='秋田書店'
+            )
+            
+            mem = get_gpu_mem()
+            t = result.get('_inference_time', 0)
+            bbox = result.get('bbox', None)
+            err = result.get('error', '')
+            
+            times.append(t)
+            mems.append(mem)
+            if err:
+                errors += 1
+            
+            f.write(f"{i+1},{t},{mem},{bbox},{err}\n")
+            
+            # 每10次输出一次摘要
+            if (i + 1) % 10 == 0:
+                avg_t = sum(times[-10:]) / 10
+                print(f"[{i+1:3d}/{TOTAL}] 平均时间: {avg_t:.2f}s | 显存: {mem}MB | 错误: {errors}")
+    
+    # 最终统计
+    print(f"\n{'='*50}")
+    print(f"📈 测试完成统计")
+    print(f"{'='*50}")
+    print(f"总次数:     {TOTAL}")
+    print(f"错误次数:   {errors}")
+    print(f"成功率:     {(TOTAL-errors)/TOTAL*100:.1f}%")
+    print(f"平均时间:   {sum(times)/len(times):.2f}s")
+    print(f"最快:       {min(times):.2f}s")
+    print(f"最慢:       {max(times):.2f}s")
+    print(f"显存初始:   {initial_mem} MB")
+    print(f"显存最终:   {mems[-1]} MB")
+    print(f"显存峰值:   {max(mems)} MB")
+    print(f"显存爬升:   {mems[-1] - initial_mem} MB")
+    print(f"\n详细日志: {LOG_FILE}")

@@ -1,0 +1,22 @@
+# batchlist for IMG20260408144623
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=優しいあなたを守る方法 3 | author=Han yujeong | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=優しいあなたを守る方法 3 | author=Han yujeong | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=引きこもり令嬢は話のわかる聖獣番 8 | author=大庭そと コミック, 山田桐子 | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=αの花嫁 : 共鳴恋情 1 | author=岩本薫 | publisher=大洋図書
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=合気の答え : 不思議なワザが解剖学や力学でわかる! | author=岡本眞 | publisher=BABジャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=合気の答え : 不思議なワザが解剖学や力学でわかる! | author=岡本眞 | publisher=BABジャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=S.O.V : サンオブバイオレンス 2 | author=NUMBER8 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=S.O.V : サンオブバイオレンス 2 | author=NUMBER8 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=S.O.V : サンオブバイオレンス 2 | author=NUMBER8 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=S.O.V : サンオブバイオレンス 2 | author=NUMBER8 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=黒田官兵衛 : 小説集 | author=末國善己 | publisher=作品社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=エリートたちの反撃 : ドイツ新右翼の誕生と再生 | author=フォルカー・ヴァイス 著, 佐藤公紀 訳 | publisher=新泉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=あなただけの「豊かな人生」のつくり方 : 充実した人生は人間関係の改善から始まる | author=上倉妙 | publisher=セルバ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=図解いちばんやさしい地政学の本 | author=沢辺有司 | publisher=彩図社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=愛の使者は突然に | author=スカーレット・ウィルソン 原作, 星野正美 著 | publisher=ハーパーコリンズ・ジャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=愛の使者は突然に | author=スカーレット・ウィルソン 原作, 星野正美 著 | publisher=ハーパーコリンズ・ジャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=ギルドのチートな受付嬢 1 | author=八月明久 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=悪役令嬢は隣国の王太子に溺愛される 8 | author=ぷにちゃん | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=悪役令嬢は隣国の王太子に溺愛される 8 | author=ぷにちゃん | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=悪役令嬢に転生した私と悪役王子に転生した俺 3 | author=秋作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=悪役令嬢に転生した私と悪役王子に転生した俺 3 | author=秋作 | publisher=KADOKAWA

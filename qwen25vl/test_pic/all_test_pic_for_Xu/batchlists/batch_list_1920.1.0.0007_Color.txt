@@ -1,0 +1,19 @@
+# batchlist for 1920.1.0.0007_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=司馬遼太郎全集 30 | author=司馬遼太郎 | publisher=文芸春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=昭和天皇・終戦の詔書 | author=未知 | publisher=展転社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=天官賜福 4 | author=墨香銅臭 著, 鄭穎馨 訳 | publisher=フロンティアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=天官賜福 4 | author=墨香銅臭 著, 鄭穎馨 訳 | publisher=フロンティアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=婚約破棄され捨てられるらしいので、軍人令嬢はじめます 1 | author=宇海みづ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=婚約破棄され捨てられるらしいので、軍人令嬢はじめます 1 | author=宇海みづ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=婚約破棄され捨てられるらしいので、軍人令嬢はじめます 1 | author=宇海みづ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=就職四季報 企業研究・インターンシップ版 | author=東洋経済新報社 | publisher=東洋経済新報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=就職四季報 企業研究・インターンシップ版 | author=東洋経済新報社 | publisher=東洋経済新報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=「幼馴染はもうやめた。」マッサージの指がナカまで深く… | author=ヤナトミ | publisher=彗星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=初心者の素朴な疑問に答えたサッカー観戦Q&A | author=西部謙司 | publisher=内外出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=Kubernetesポケットリファレンス | author=岡本隆史, 佐藤聖規, 岩成祐樹, 正野勇嗣, 村上大河 | publisher=技術評論社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=212 : 林和希エッセイ | author=林和希 | publisher=宝島社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=未来の記憶 : 菅江真澄同行 | author=安水稔和 | publisher=編集工房ノア
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=発達障害を子どもの特徴と考え新しいかかわり方を見つけていく本 | author=子育て応援ラボ | publisher=池田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=ひらやすみ 3 | author=真造圭伍 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=股間無双～嫌われ勇者は魔族に愛される～ 4 | author=ジブロー 原作, 脇道それる 漫画 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=不遇職〈鑑定士〉が実は最強だった : 奈落で鍛えた最強の〈神眼〉で無双する 14 | author=藤モロホシ 漫画, 茨木野 原作 | publisher=講談社

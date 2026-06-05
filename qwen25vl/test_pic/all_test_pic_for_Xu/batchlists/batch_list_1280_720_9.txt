@@ -1,0 +1,21 @@
+# batchlist for 1280_720_9
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=Carp SPIRITS 2026 | author=无 | publisher=辰巳出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=Carp SPIRITS 2026 | author=无 | publisher=辰巳出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=Carp SPIRITS 2026 | author=无 | publisher=辰巳出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=Carp SPIRITS 2026 | author=无 | publisher=辰巳出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=Carp SPIRITS 2026 | author=无 | publisher=辰巳出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=半グレ : 六本木摩天楼のレクイエム 12 | author=草下シンヤ 原作, 山本隆一郎 漫画 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=水野英子のすてきな冒険 | author=水野英子 | publisher=中央公論新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=俳句の伝統 : 虚子と健吉 | author=井上泰至 | publisher=角川文化振興財団
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=ドマ家の悪魔 : ドマならば一度はやりたい国家転覆 | author=枝豆ずんだ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=ドマ家の悪魔 : ドマならば一度はやりたい国家転覆 | author=枝豆ずんだ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=ドマ家の悪魔 : ドマならば一度はやりたい国家転覆 | author=枝豆ずんだ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=ドマ家の悪魔 : ドマならば一度はやりたい国家転覆 | author=枝豆ずんだ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=ドマ家の悪魔 : ドマならば一度はやりたい国家転覆 | author=枝豆ずんだ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=ドマ家の悪魔 : ドマならば一度はやりたい国家転覆 | author=枝豆ずんだ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=経営者のノート : 会社の「あり方」と「やり方」を定める100の指針 | author=坂本光司 | publisher=あさ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=神様のバレー vol. 23 | author=渡辺ツルヤ 原作, 西崎泰正 作画 | publisher=芳文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=僕の嫁の、物騒な嫁入り事情と大魔獣 4 | author=かっぱ同盟 | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=父さんが帰らない町で | author=キース・グレイ 作, 野沢佳織 訳 | publisher=徳間書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=わたしのご主人様は人間じゃない気がする 2 | author=高崎ゆうき | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=おつかれ女子のウェルネス手帳 : ココロもカラダも笑顔になれる133の気づき | author=ウェルネスデザイン研究所 | publisher=幻冬舎

@@ -1,0 +1,21 @@
+# batchlist for 0018_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=放課後ていぼう日誌 11 | author=小坂泰之 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=防衛大学校 : 知られざる学び舎の実像 | author=國分良成 | publisher=中央公論新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=すごい不思議な恐竜図鑑 : なんで、こうなった!? | author=土屋健 監修, 内山大助 絵 | publisher=中央公論新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=チチチチ : A Girl and Life to Live…Enormous Breast Paradise 8 | author=クール教信者 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=チチチチ : A Girl and Life to Live…Enormous Breast Paradise 8 | author=クール教信者 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=どんなずぼらさんでも「これなら絶対!」片づく技術 : 「たった1つの習慣」で人生が変わる | author=ダナ・K・ホワイト 著, 大浦千鶴子 訳 | publisher=マガジンハウス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=死に戻り騎士団長は伯爵令嬢になりたい 2 | author=夜庭せな 漫画, 松藤かるり 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=印相学の知識 | author=平木場泰義 | publisher=神宮館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=ひきこまり吸血姫の悶々 3 | author=原作：小林湖底 / 漫画：りいちゅ | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=花嫁殿のレシピ 3 | author=大葉ノコ 漫画, 君原藍 原作 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=3週間で無理なくコレステロールと中性脂肪を下げる!200%の裏ワザ : 専門医が教えてくれる! : 実践編 | author=栗原毅 | publisher=日東書院本社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=書き方のコツがよくわかる理系小論文頻出テーマ15 | author=高橋廣敏 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=片をつける | author=越智月子 | publisher=ポプラ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=同期がスーツを脱いだなら : イジワルな社内情事 3 | author=片倉みっき | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=アメリカ流マインドを変える仏教入門 | author=ケネス・タナカ著 / 伊藤真訳 | publisher=春秋社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=LaLaLa…～彼女の好きなカノジョ～ 2 | author=洋介犬 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=何処へ | author=三枝隆也 | publisher=文芸社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=遠い花火 | author=西林茂祐 | publisher=本の時遊社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=世界の果てまで行って喰う : 地球三周の自転車旅 | author=石田ゆうすけ | publisher=新潮社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=世界の果てまで行って喰う : 地球三周の自転車旅 | author=石田ゆうすけ | publisher=新潮社

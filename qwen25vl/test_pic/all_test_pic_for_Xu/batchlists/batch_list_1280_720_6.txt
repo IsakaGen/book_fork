@@ -1,0 +1,19 @@
+# batchlist for 1280_720_6
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=夕焼けの詩 : 三丁目の夕日 52 | author=西岸良平 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=小学校「自由進度学習」のはじめ方・深め方 : こどもが自ら探究する学びのデザイン | author=吉野竜一 | publisher=明治図書出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=琴海の嵐 ─幕末大村藩剣客、渡辺昇伝─ | author=山浦久司 | publisher=文芸社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=金塊探し | author=田代秀則 | publisher=風詠社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=かがくを感じるあそび事典 : したいさせたいビックリ実験100集 | author=山田卓三 文, トミタ・イチロー 絵 | publisher=農山漁村文化協会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=バベルの教室 | author=乾ルカ | publisher=PHP研究所
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=バベルの教室 | author=乾ルカ | publisher=PHP研究所
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=ハリボテ聖女は幼女になり、愛の重い神様と追放ライフを満喫する 1 | author=恭屋鮎美 漫画, まえばる蒔乃 原作 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=実力検定中級ナンプレプレミアムVol.8 | author=无 | publisher=コスミック出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=なぜトランスジェンダーは生きにくいのか : 20歳大学生の当事者が語る不都合な真実 | author=岡笑叶 | publisher=秀和システム新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=なぜトランスジェンダーは生きにくいのか : 20歳大学生の当事者が語る不都合な真実 | author=岡笑叶 | publisher=秀和システム新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=おじいちゃんデコりました 2 | author=中西 | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=僕は君だけのもの | author=薄井いろは | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=新花子さんがきた!! : 学校のコワイうわさ 15 | author=森京詞姫 | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=望まれぬ花嫁は一途に皇太子を愛す 1 | author=紡木すあ 漫画, 古池マヤ 原作 | publisher=ぶんか社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=オサヒト覚え書き 追跡篇 | author=石川逸子 | publisher=一葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=立川文学 : 「立川文学賞」作品集 第1回 | author=「立川文学賞」実行委員会 | publisher=けやき出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=男を政界から追い出そう | author=中島克己 | publisher=優しい食卓

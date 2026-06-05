@@ -1,0 +1,21 @@
+# batchlist for 1280_720_15
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=望まれぬ花嫁は一途に皇太子を愛す 1 | author=紡木すあ 漫画, 古池マヤ 原作 | publisher=ぶんか社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=竜馬がゆく 3 | author=司馬遼太郎 原作, 鈴ノ木ユウ 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=竜馬がゆく 3 | author=司馬遼太郎 原作, 鈴ノ木ユウ 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=世界で唯一の〈神剣使い〉なのに戦力外と呼ばれた俺、覚醒した〈神剣〉と最強になる vol.2 | author=明地雫 漫画, 大田明 原作 | publisher=ぶんか社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=しあわせなお産にオキシトシン : 出産年齢前からの"心とからだの作り方" | author=齊藤純子 | publisher=笑がお書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=誰にも言えない放課後 | author=咲みなん | publisher=フロンティアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=誰にも言えない放課後 | author=咲みなん | publisher=フロンティアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=誰にも言えない放課後 | author=咲みなん | publisher=フロンティアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=誰にも言えない放課後 | author=咲みなん | publisher=フロンティアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=アフター・コロナの学校の条件 | author=中村文夫 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=中学教師1年目の教科書 : 先輩教師に学ぶリアルな働き方 : こんな私でもいい先生になれますか? | author=前川智美 | publisher=明治図書出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=62歳の社長が23歳の新人社員と本気で対話したら、会社がスゴイことになった。 | author=相川秀希 | publisher=幻冬舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=自由を求めた第二王子の勝手気ままな辺境ライフ 3 | author=おとら | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=信長の忍び外伝尾張統一記 3 | author=重野なおき | publisher=白泉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=デッドマウント・デスプレイ外伝 怪人ソリティアの神仙偽術 1 | author=成田良悟, 藤本新太 原作 | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=長谷川慶太郎の未来展望 : コロナ禍の世界をどう見るか | author=大川隆法 | publisher=幸福の科学出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=初期経典にみる釈尊の戦争観 : シャカ族滅亡の伝承を読む | author=多田武志 | publisher=論創社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=ドイツ軍攻防史 : マルヌ会戦から第三帝国の崩壊まで | author=大木毅 | publisher=作品社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=毒親絶縁の手引き : DV・虐待・ストーカーから逃れて生きるための制度と法律 | author=紅龍堂書店 | publisher=RUBY DRAGON BOOKS
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=未知 | author= | publisher=

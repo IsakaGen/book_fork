@@ -1,0 +1,16 @@
+# batchlist for 1920.1.0.0003_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=宇宙兄弟 2 | author=小山宙哉 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=宇宙兄弟 5 | author=小山宙哉 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=ショットとは何か 実践編 | author=蓮實重彥 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=だから殺し屋は小説を書けない。 : Pen and Knife are Incompatible | author=岡崎隼人 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=パラレルパラダイス 26 | author=岡本倫 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=ウインドアイ | author=ブライアン・エヴンソン 著, 柴田元幸 訳 | publisher=新潮社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=村山龍平 : 新聞紙は以て江湖の輿論を載するものなり | author=早房長治 | publisher=ミネルヴァ書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=パリの空の下で、息子とぼくの3000日 | author=辻仁成 | publisher=マガジンハウス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=小説如月小春前夜 | author=伴剛峰 | publisher=言視舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=パワースポットのつくりかた : あなたの空間が聖地になる | author=上田サトシ | publisher=フォレスト出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=その笑顔好きじゃない 6 | author=駄犬ひろ | publisher=アイエムエー
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=陰の実力者になりたくて! 16 | author=坂野杏梨 漫画, 逢沢大介 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=陰の実力者になりたくて! 16 | author=坂野杏梨 漫画, 逢沢大介 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=マンガ大地の子 2 | author=山崎豊子 | publisher=文藝春秋

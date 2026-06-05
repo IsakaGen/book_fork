@@ -1,0 +1,9 @@
+# batchlist for IMG20260515171028
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515171028.jpg | title=デザイン言語Processing入門 : 楽しく学ぶコンピュテーショナルデザイン | author=三井和男 | publisher=森北出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515171028.jpg | title=制御のための MATLAB | author=尾形克彦 著, 石川潤 訳 | publisher=東京電機大学出版局
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515171028.jpg | title=ロボット業界最前線の28人が語る!ロボットの現在と未来 | author=石田晴久 監修, 鴨志田英樹 編著 | publisher=エクスメディア
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515171028.jpg | title=Pythonで学ぶ強化学習 : 入門から実践まで | author=久保隆宏 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515171028.jpg | title=MATLABクイックスタート : 数式処理から機械学習まで | author=藤原毅夫 | publisher=東京大学出版会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515171028.jpg | title=実用ロボット開発のためのROSプログラミング | author=西田健, 森田賢, 岡田浩之, 原祥尭, 山崎公俊, 田向権, 垣内洋平, 大川一也, 齋藤功, 田中良道, 有田裕太, 石田裕太郎 | publisher=森北出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515171028.jpg | title=TensorFlow機械学習クックブック : Pythonベースの活用レシピ60+ | author=Nick McClure 著, クイープ 訳 | publisher=インプレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515171028.jpg | title=Vision Transformer入門 : 新しいコンピュータビジョンの世界 | author=片岡裕雄 監修, 山本晋太郎, 徳永匡臣, 箕浦大晃, 邱玥, 品川政太朗 | publisher=技術評論社

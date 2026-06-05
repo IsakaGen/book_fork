@@ -1,0 +1,17 @@
+# batchlist for 0008_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=祖母姫、ロンドンへ行く! | author=椹野道流 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=祖母姫、ロンドンへ行く! | author=椹野道流 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=祖母姫、ロンドンへ行く! | author=椹野道流 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=祖母姫、ロンドンへ行く! | author=椹野道流 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=異世界H英雄伝 : 美少女戦士たちは最強軍師の無茶なお願いに逆らえない 2 (ヤングチャンピオン・コミックス) | author=及川徹 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=放課後ていぼう日誌 1 (ヤングチャンピオン烈コミックス) | author=小坂泰之 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=花恋つらね 7 | author=夏目イサク | publisher=新書館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=効率厨魔導師、第二の人生で魔導を極める 5 | author=浅川圭司 漫画, 謙虚なサークル 原作 | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=うさ耳ジャックポット 2 | author=ほんとは阿修羅 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=うさ耳ジャックポット 2 | author=ほんとは阿修羅 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=うさ耳ジャックポット 2 | author=ほんとは阿修羅 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=うさ耳ジャックポット 2 | author=ほんとは阿修羅 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=うさ耳ジャックポット 2 | author=ほんとは阿修羅 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=うさ耳ジャックポット 2 | author=ほんとは阿修羅 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=うさ耳ジャックポット 2 | author=ほんとは阿修羅 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=うさ耳ジャックポット 2 | author=ほんとは阿修羅 | publisher=秋田書店

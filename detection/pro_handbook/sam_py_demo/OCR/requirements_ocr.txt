@@ -108,7 +108,7 @@ opt-einsum==3.3.0
 osrf-pycommon==2.1.6
 packaging==25.0
 paddleocr==3.3.2
-paddlepaddle-gpu==3.2.2
+paddlepaddle-gpu
 paddlex==3.3.12
 pandas==2.3.3
 pcl-msgs==1.0.0

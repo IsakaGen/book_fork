@@ -84,7 +84,7 @@ def OCR_main(shot_dir: str | Path):
     shot_dir = Path(shot_dir)
 
     ocr = PaddleOCR(
-        ocr_version="PP-OCRv5",
+        ocr_version="PP-OCRv5",#もともとOCRv5
         lang="japan",
         use_doc_orientation_classify=False,  # ★勝手に回さない
         use_doc_unwarping=False,

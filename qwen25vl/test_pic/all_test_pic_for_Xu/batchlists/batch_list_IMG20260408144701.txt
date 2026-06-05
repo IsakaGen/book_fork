@@ -1,0 +1,21 @@
+# batchlist for IMG20260408144701
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=生活魔法使いの下剋上 3 | author=保志レンジ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=剣と魔法と学歴社会 : 前世はガリ勉だった俺が、今世は風任せで自由に生きたい 6 | author=西浦真魚 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=悪役令嬢、ブラコンにジョブチェンジします 2 | author=此匙 作画, 浜千鳥 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=教場0 : 刑事指導官・風間公親 | author=長岡弘樹 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=人づくりで幸せと豊かさを : NSGグループの挑戦 | author=池田弘 | publisher=ウイネット
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=十四才の娘のための源氏物語 : いつの日か、君が原文に挑むことを願いつつ 改訂版 | author=[紫式部] [著], 三輪純也 著 | publisher=銀河書籍
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=えっ?平凡ですよ?? 1 | author=月雪はな | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=えっ?平凡ですよ?? 2 | author=月雪はな | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=えっ?平凡ですよ?? 3 | author=月雪はな | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=えっ?平凡ですよ?? 4 | author=月雪はな | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=えっ?平凡ですよ?? 5 | author=月雪はな | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=えっ?平凡ですよ?? 6 | author=月雪はな | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=えっ?平凡ですよ?? 7 | author=月雪はな | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=未来を拓く洞察力 : 真に自立した現代人になるために | author=林博己 | publisher=幻冬舎メディアコンサルティング
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=語る身体のスキャンダル : ドン・ジュアンとオースティンあるいは二言語による誘惑 | author=S.フェルマン 著, 立川健二 訳 | publisher=勁草書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=人付き合いが苦手な人のためのリーダー力 | author=影浦誠士 | publisher=幻冬舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=にじ姫さまのいるところ | author=上山和音 | publisher=保育社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=なんだか今日もダメみたい | author=竹中直人 | publisher=筑摩書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=聖女じゃなかったので、王宮でのんびりご飯を作ることにしました 11 | author=神山りお | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=聖女じゃなかったので、王宮でのんびりご飯を作ることにしました 11 | author=神山りお | publisher=KADOKAWA

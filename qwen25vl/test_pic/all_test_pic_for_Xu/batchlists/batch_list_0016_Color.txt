@@ -1,0 +1,18 @@
+# batchlist for 0016_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=大正學生愛妻家 2 | author=粥川すず | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=大正學生愛妻家 2 | author=粥川すず | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=復讐が足りない 1 | author=冬野梅子 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=復讐が足りない 1 | author=冬野梅子 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=皇女転生 : 伝説の大魔導士(♂)、姫騎士となりて伝説の令嬢騎士団を作り無双する 2 | author=白石新 原作, 鳴夏良 漫画 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=転生したらスライムだった件 13 | author=伏瀬 | publisher=マイクロマガジン社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=クズ騎士様の愛は激重につき！ | author=あおくろ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=クズ騎士様の愛は激重につき！ | author=あおくろ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=愛犬との幸せなさいごのために : 必ずくるお別れのときに後悔しない知識と心構え | author=俵森朋子 | publisher=河出書房新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=主よ一羽の鳩のために : 須賀敦子詩集 | author=須賀敦子 | publisher=河出書房新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=ブラック郵便局 | author=宮崎拓朗 | publisher=新朝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=黒風白雨 : 私はこのように生きてきた | author=宇都宮健児 | publisher=花伝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=くるみの冒険 1 (魔法の城と黒い竜) | author=村山早紀 | publisher=童心社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=悪役令嬢らしく、攻略対象を服従させます : 推しがダメになっていて解釈違いなんですけど!? 1 | author=奈院ゆりえ 漫画, 時田とおる 原作 | publisher=フレックスコミックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=バーソロミューとの旅 上 | author=バーソロミュー 著, ヒューイ陽子 訳 | publisher=ナチュラルスピリット
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=風水と住まいの精霊開運法 : 私の風水は住まいの精霊さんからのメッセージ | author=塩田久佳 | publisher=太玄社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=沖縄ル～ル : 知っておくとビジネスも人間関係もうまくいく! | author=伊波貢 | publisher=あさ出版

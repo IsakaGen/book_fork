@@ -1,0 +1,24 @@
+# batchlist for IMG20260515192334
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=工学に関する基礎(数学・物理)の頻出問題 改訂版 | author=資格試験研究会 | publisher=実務教育出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=統計学 | author=三宅章彦 | publisher=培風館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=Pythonによる制御工学入門 | author=南裕樹 | publisher=オーム社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=ルベーグ積分から確率論 | author=志賀徳造 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=スパースモデリングって何だ? : データ構造を解き明かす先端技法 | author=日高昇治, 松下亮祐, 楠田哲也 | publisher=カットシステム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=安全工学最前線 : システム安全の考え方 (機械工学最前線 ; 5) | author=門脇敏, 福田隆文, 橋本秀一, 大賀公二, 深津敦 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=Kinect for Windows SDKプログラミングガイド : Visual C++ : 5種のセンサで人間の動きをとらえる! | author=杉浦司, 岩崎秀介 | publisher=工学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=ノンプログラマーなMacユーザーのためのGit入門 : 知識ゼロでスタート ゴールはGitHub | author=向井領治, 大津真 | publisher=ラトルズ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=異常検知と変化検知 | author=井手剛, 杉山将 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=Kinect for Windows SDK実践プログラミング : 「深度センサ」「カラーセンサ」「マイクアレイ」を活用! : Visual Studio〈C++〉 | author=杉浦司, 中村薫 | publisher=工学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=流体力学 2 | author=杉山弘, 遠藤剛, 新井隆景 | publisher=森北出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=航空機設計法 実践編 | author=李家賢一 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=詳述日本史史料集 | author= | publisher=実教出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=入門統計解析 医学・自然科学編 | author=松原望 | publisher=東京図書
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=入門ベイズ統計 : 意思決定の理論と発展 | author=松原望 | publisher=東京図書
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=博士号とる?とらない?徹底大検証! : あなたが選ぶバイオ研究人生 | author=白楽ロックビル | publisher=羊土社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=システム制御のためのマトリクス理論 | author=児玉慎三, 須田信英 | publisher=計測自動制御学会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=ロボットの力学と制御 新版 | author=有本卓 | publisher=朝倉書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=深層学習 | author=岡谷貴之 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=行列不等式アプローチによる制御系設計 | author=小原敦美 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=最新MATLABハンドブック : The language of technical computing 第7版 | author=小林一行 | publisher=秀和システム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=演習大学院入試問題「数学」Ⅱ 第3版 | author=姫野俊一, 陳啓浩 | publisher=サイエンス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=演習大学院入試問題「数学」 I 第3版 | author=姫野俊一, 陳啓浩 | publisher=サイエンス社

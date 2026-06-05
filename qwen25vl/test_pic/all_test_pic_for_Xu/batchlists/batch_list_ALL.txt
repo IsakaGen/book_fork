@@ -1,0 +1,1179 @@
+# 全書合并 batchlist
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=祖母姫、ロンドンへ行く! | author=椹野道流 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=祖母姫、ロンドンへ行く! | author=椹野道流 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=祖母姫、ロンドンへ行く! | author=椹野道流 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=祖母姫、ロンドンへ行く! | author=椹野道流 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=異世界H英雄伝 : 美少女戦士たちは最強軍師の無茶なお願いに逆らえない 2 (ヤングチャンピオン・コミックス) | author=及川徹 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=放課後ていぼう日誌 1 (ヤングチャンピオン烈コミックス) | author=小坂泰之 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=花恋つらね 7 | author=夏目イサク | publisher=新書館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=効率厨魔導師、第二の人生で魔導を極める 5 | author=浅川圭司 漫画, 謙虚なサークル 原作 | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=うさ耳ジャックポット 2 | author=ほんとは阿修羅 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=うさ耳ジャックポット 2 | author=ほんとは阿修羅 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=うさ耳ジャックポット 2 | author=ほんとは阿修羅 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=うさ耳ジャックポット 2 | author=ほんとは阿修羅 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=うさ耳ジャックポット 2 | author=ほんとは阿修羅 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=うさ耳ジャックポット 2 | author=ほんとは阿修羅 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=うさ耳ジャックポット 2 | author=ほんとは阿修羅 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0008_Color.png | title=うさ耳ジャックポット 2 | author=ほんとは阿修羅 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=マーフィー100の成功法則 新装版 | author=大島淳一 | publisher=産業能率大学出版部
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=高嶺の花扱いされる悪役令嬢ですが、本音はめちゃくちゃ恋したい 1 | author=不明来栖千依 原作, 炬とうや 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=高嶺の花扱いされる悪役令嬢ですが、本音はめちゃくちゃ恋したい 1 | author=不明来栖千依 原作, 炬とうや 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=歩山録 | author=上出遼平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=歩山録 | author=上出遼平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=歩山録 | author=上出遼平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=歩山録 | author=上出遼平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=脳と古事記17神 : 7形象の縦ベンゼンと横ベンゼンで捉えた | author=三角大慈 | publisher=ヒカルランド
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=明日ちゃんのセーラー服 6 | author=博 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=明日ちゃんのセーラー服 6 | author=博 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=明日ちゃんのセーラー服 6 | author=博 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=新サクラ大戦the Novel : 緋桜のころ | author=広井王子 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=となりの爬虫類くん 1 | author=山本まと | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=仁心堂の天使たち : 私が看護師を目指すわけ | author=今井敦志 | publisher=青山ライフ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=転生したらドラゴンの卵だった : 最強以外目指さねぇ 1 | author=猫子 | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=恋文と13歳の女優 7 | author=じやが | publisher=芳文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=魔法使いロゼの佐渡ライフ 5 | author=おみなえし | publisher=芳文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=愛の温度でとかしたい | author=Hiカロリー | publisher=コアマガジン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=愛の温度でとかしたい | author=Hiカロリー | publisher=コアマガジン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=子どもの読解力が伸びる本の読み方 : 難読症を克服した脳科学者が教える | author=加藤俊徳 | publisher=大和書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=建築をめざして | author=ル・コルビュジエ 著, 吉阪隆正 訳 | publisher=鹿島出版会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=建築をめざして | author=ル・コルビュジエ 著, 吉阪隆正 訳 | publisher=鹿島出版会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=建築をめざして | author=ル・コルビュジエ 著, 吉阪隆正 訳 | publisher=鹿島出版会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=ハズレスキルが覚醒したので、虐げられた過去を自由な人生に反転します! 2 | author=気まぐれ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=ハズレスキルが覚醒したので、虐げられた過去を自由な人生に反転します! 2 | author=気まぐれ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=アラサーがVTuberになった話。 3 | author=犬威赤彦 漫画, とくめい 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=お金持ちがこっそり始めてる「くせ強」資産ブースト術 : 1億の壁を超える「シンお金の増やし方」 | author=小林昌裕 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=教学研鑽のために観心本尊抄 : 世界広布の翼を広げて 第2版 | author=創価学会教学部 | publisher=聖教新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=教学研鑽のために観心本尊抄 : 世界広布の翼を広げて 第2版 | author=創価学会教学部 | publisher=聖教新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=教学研鑽のために観心本尊抄 : 世界広布の翼を広げて 第2版 | author=創価学会教学部 | publisher=聖教新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=教学研鑽のために観心本尊抄 : 世界広布の翼を広げて 第2版 | author=創価学会教学部 | publisher=聖教新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=教学研鑽のために観心本尊抄 : 世界広布の翼を広げて 第2版 | author=創価学会教学部 | publisher=聖教新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=英語の前置詞 | author=安藤貞雄 | publisher=開拓社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=「家族」という韓国の装置 : 血縁社会の法的なメカニズムとその変化 | author=岡克彦 | publisher=三省堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=魔術破りのリベンジ・マギア 3 | author=子子子子子子子 | publisher=ホビージャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=60歳、ハウスワイフのホームステイ : 2months in New zealand | author=中村淳子 | publisher=風詠社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=60歳、ハウスワイフのホームステイ : 2months in New zealand | author=中村淳子 | publisher=風詠社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=60歳、ハウスワイフのホームステイ : 2months in New zealand | author=中村淳子 | publisher=風詠社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=マーフィー100の成功法則 新装版 | author=大島淳一 | publisher=産業能率大学出版部
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=高嶺の花扱いされる悪役令嬢ですが、本音はめちゃくちゃ恋したい 1 | author=不明来栖千依 原作, 炬とうや 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=高嶺の花扱いされる悪役令嬢ですが、本音はめちゃくちゃ恋したい 1 | author=不明来栖千依 原作, 炬とうや 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=歩山録 | author=上出遼平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=歩山録 | author=上出遼平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=歩山録 | author=上出遼平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=歩山録 | author=上出遼平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=脳と古事記17神 : 7形象の縦ベンゼンと横ベンゼンで捉えた | author=三角大慈 | publisher=ヒカルランド
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=明日ちゃんのセーラー服 6 | author=博 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=明日ちゃんのセーラー服 6 | author=博 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=明日ちゃんのセーラー服 6 | author=博 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=新サクラ大戦the Novel : 緋桜のころ | author=広井王子 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=となりの爬虫類くん 1 | author=山本まと | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=仁心堂の天使たち : 私が看護師を目指すわけ | author=今井敦志 | publisher=青山ライフ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=転生したらドラゴンの卵だった : 最強以外目指さねぇ 1 | author=猫子 | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=恋文と13歳の女優 7 | author=じやが | publisher=芳文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=魔法使いロゼの佐渡ライフ 5 | author=おみなえし | publisher=芳文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=愛の温度でとかしたい | author=Hiカロリー | publisher=コアマガジン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=愛の温度でとかしたい | author=Hiカロリー | publisher=コアマガジン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0012_Color.png | title=子どもの読解力が伸びる本の読み方 : 難読症を克服した脳科学者が教える | author=加藤俊徳 | publisher=大和書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=大正學生愛妻家 2 | author=粥川すず | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=大正學生愛妻家 2 | author=粥川すず | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=復讐が足りない 1 | author=冬野梅子 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=復讐が足りない 1 | author=冬野梅子 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=皇女転生 : 伝説の大魔導士(♂)、姫騎士となりて伝説の令嬢騎士団を作り無双する 2 | author=白石新 原作, 鳴夏良 漫画 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=転生したらスライムだった件 13 | author=伏瀬 | publisher=マイクロマガジン社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=クズ騎士様の愛は激重につき！ | author=あおくろ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=クズ騎士様の愛は激重につき！ | author=あおくろ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=愛犬との幸せなさいごのために : 必ずくるお別れのときに後悔しない知識と心構え | author=俵森朋子 | publisher=河出書房新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=主よ一羽の鳩のために : 須賀敦子詩集 | author=須賀敦子 | publisher=河出書房新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=ブラック郵便局 | author=宮崎拓朗 | publisher=新朝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=黒風白雨 : 私はこのように生きてきた | author=宇都宮健児 | publisher=花伝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=くるみの冒険 1 (魔法の城と黒い竜) | author=村山早紀 | publisher=童心社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=悪役令嬢らしく、攻略対象を服従させます : 推しがダメになっていて解釈違いなんですけど!? 1 | author=奈院ゆりえ 漫画, 時田とおる 原作 | publisher=フレックスコミックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=バーソロミューとの旅 上 | author=バーソロミュー 著, ヒューイ陽子 訳 | publisher=ナチュラルスピリット
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=風水と住まいの精霊開運法 : 私の風水は住まいの精霊さんからのメッセージ | author=塩田久佳 | publisher=太玄社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0014_Color.png | title=沖縄ル～ル : 知っておくとビジネスも人間関係もうまくいく! | author=伊波貢 | publisher=あさ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=13歳からの戦争学 | author=小川和久 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=13歳からの戦争学 | author=小川和久 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=13歳からの戦争学 | author=小川和久 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=悪役令嬢は隣国の王太子に溺愛される 11 | author=ほしな | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=人外教室の人間嫌い教師 : ヒトマ先生、私たちに人間を教えてくれますか……? 1 | author=来栖夏芽 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=人外教室の人間嫌い教師 : ヒトマ先生、私たちに人間を教えてくれますか……? 1 | author=来栖夏芽 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=人外教室の人間嫌い教師 : ヒトマ先生、私たちに人間を教えてくれますか……? 1 | author=来栖夏芽 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=人外教室の人間嫌い教師 : ヒトマ先生、私たちに人間を教えてくれますか……? 1 | author=来栖夏芽 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=今日から始める幼なじみ 9 | author=帯屋ミドリ | publisher=新潮社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=寄越す犬、めくる夜 3 | author=のばらあいこ | publisher=祥伝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=婚約破棄の悪意は娼館からお返しします 7 | author=うもう | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=婚約破棄の悪意は娼館からお返しします 7 | author=うもう | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=子どものこころの不思議 : 児童精神科の診療室から | author=村田豊久 | publisher=慶應義塾大学出版会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=がんばらない敬語 : 相手をイラッとさせない話し方のコツ | author=宮本ゆみ子 | publisher=日経BP日本経済新聞出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=騙され裏切られ処刑された私が……誰を信じられるというのでしょう? 5 | author=AMAO | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=永遠に生きる方法 | author=中村啓 | publisher=さくら舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=宝塚歌劇 なつかしさでつながる少女たち | author=永井咲季 | publisher=平凡社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=人付き合いが苦手な人のためのリーダー力 | author=影浦誠士 | publisher=幻冬舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=東京 IN THE FLESH | author=高木完 | publisher=イースト・プレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=世界征服を夢見る嫌われ者国家中国の狂気 : 習近平体制崩壊前夜 | author=石平 | publisher=ビジネス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0015_Color.png | title=愛もお金も引き寄せたいなら財布の神さまと仲良くしなさい | author=浅野美佐子 | publisher=すばる舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=大正學生愛妻家 2 | author=粥川すず | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=大正學生愛妻家 2 | author=粥川すず | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=復讐が足りない 1 | author=冬野梅子 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=復讐が足りない 1 | author=冬野梅子 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=皇女転生 : 伝説の大魔導士(♂)、姫騎士となりて伝説の令嬢騎士団を作り無双する 2 | author=白石新 原作, 鳴夏良 漫画 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=転生したらスライムだった件 13 | author=伏瀬 | publisher=マイクロマガジン社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=クズ騎士様の愛は激重につき！ | author=あおくろ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=クズ騎士様の愛は激重につき！ | author=あおくろ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=愛犬との幸せなさいごのために : 必ずくるお別れのときに後悔しない知識と心構え | author=俵森朋子 | publisher=河出書房新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=主よ一羽の鳩のために : 須賀敦子詩集 | author=須賀敦子 | publisher=河出書房新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=ブラック郵便局 | author=宮崎拓朗 | publisher=新朝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=黒風白雨 : 私はこのように生きてきた | author=宇都宮健児 | publisher=花伝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=くるみの冒険 1 (魔法の城と黒い竜) | author=村山早紀 | publisher=童心社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=悪役令嬢らしく、攻略対象を服従させます : 推しがダメになっていて解釈違いなんですけど!? 1 | author=奈院ゆりえ 漫画, 時田とおる 原作 | publisher=フレックスコミックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=バーソロミューとの旅 上 | author=バーソロミュー 著, ヒューイ陽子 訳 | publisher=ナチュラルスピリット
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=風水と住まいの精霊開運法 : 私の風水は住まいの精霊さんからのメッセージ | author=塩田久佳 | publisher=太玄社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0016_Color.png | title=沖縄ル～ル : 知っておくとビジネスも人間関係もうまくいく! | author=伊波貢 | publisher=あさ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=異世界で土地を買って農場を作ろう 20 | author=岡沢六十四 | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=異世界で土地を買って農場を作ろう 20 | author=岡沢六十四 | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=傷モノの花嫁 : 虐げられた私が、皇國の鬼神に見初められた理由 5 小冊子付き特装版 | author=原作：友麻碧 漫画：藤丸豆ノ介 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=オトナ女子のための自己肯定感LESSON帖 | author=中島輝 | publisher=SBクリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=ゼロからはじめるAQUOS sense10スマートガイド : ドコモ完全対応版 | author=技術評論社編集部 | publisher=技術評論社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=芸人人語 テレビは終わってしまうのか・高市総理誕生・ピカソ芸は文字に限る!編 | author=太田光 | publisher=朝日新聞出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=「幹細胞治療」で自閉症・発達障害は改善する : 日帰りOK!身体への負担も少ない注目の再生医療 | author=パジル・タカヒロ | publisher=彩図社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=仕事のためのセンス入門 | author=松浦弥太郎 | publisher=筑摩書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=戦国大名の軍資金 | author=坂本保男 | publisher=牧歌舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=異世界の落ちこぼれに、超未来の人工知能が転生したとする : 結果、超絶科学が魔術世界のすべてを凌駕する 2 | author=かずなしのなめ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=異世界の落ちこぼれに、超未来の人工知能が転生したとする : 結果、超絶科学が魔術世界のすべてを凌駕する | author=かずなしのなめ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=O型女の取扱説明書 | author=神田和花 新田哲嗣 | publisher=あさ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=O型女の取扱説明書 | author=神田和花 新田哲嗣 | publisher=あさ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=いきのこれ!社畜ちゃん 5 | author=ビタワン | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=BC級戦犯の愛と死 この人を見よ | author=朝野富三 | publisher=展転社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=宅建「ひっかけ問題」完全攻略2020民法改正対応・問題集 : 15%の合格者だけが知っている落とし穴! | author=平井照彦 | publisher=廣済堂出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=レンタル・チルドレン | author=山田悠介 | publisher=幻冬舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=田園の彩り 春から夏の歌日誌 | author=岡ノ谷史夫 | publisher=文芸社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=放課後ていぼう日誌 11 | author=小坂泰之 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=防衛大学校 : 知られざる学び舎の実像 | author=國分良成 | publisher=中央公論新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=すごい不思議な恐竜図鑑 : なんで、こうなった!? | author=土屋健 監修, 内山大助 絵 | publisher=中央公論新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=チチチチ : A Girl and Life to Live…Enormous Breast Paradise 8 | author=クール教信者 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=チチチチ : A Girl and Life to Live…Enormous Breast Paradise 8 | author=クール教信者 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=どんなずぼらさんでも「これなら絶対!」片づく技術 : 「たった1つの習慣」で人生が変わる | author=ダナ・K・ホワイト 著, 大浦千鶴子 訳 | publisher=マガジンハウス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=死に戻り騎士団長は伯爵令嬢になりたい 2 | author=夜庭せな 漫画, 松藤かるり 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=印相学の知識 | author=平木場泰義 | publisher=神宮館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=ひきこまり吸血姫の悶々 3 | author=原作：小林湖底 / 漫画：りいちゅ | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=花嫁殿のレシピ 3 | author=大葉ノコ 漫画, 君原藍 原作 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=3週間で無理なくコレステロールと中性脂肪を下げる!200%の裏ワザ : 専門医が教えてくれる! : 実践編 | author=栗原毅 | publisher=日東書院本社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=書き方のコツがよくわかる理系小論文頻出テーマ15 | author=高橋廣敏 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=片をつける | author=越智月子 | publisher=ポプラ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=同期がスーツを脱いだなら : イジワルな社内情事 3 | author=片倉みっき | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=アメリカ流マインドを変える仏教入門 | author=ケネス・タナカ著 / 伊藤真訳 | publisher=春秋社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=LaLaLa…～彼女の好きなカノジョ～ 2 | author=洋介犬 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=何処へ | author=三枝隆也 | publisher=文芸社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=遠い花火 | author=西林茂祐 | publisher=本の時遊社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=世界の果てまで行って喰う : 地球三周の自転車旅 | author=石田ゆうすけ | publisher=新潮社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0018_Color.png | title=世界の果てまで行って喰う : 地球三周の自転車旅 | author=石田ゆうすけ | publisher=新潮社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=インベスターZ 17 | author=三田紀房 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=3分待ってむぎ先輩 1 | author=七路ゆうき | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=3分待ってむぎ先輩 1 | author=七路ゆうき | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=米蔵夫婦のレシピ帳 2 | author=片山ユキヲ | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=チチチチ : A Girl and Life to Live…Enormous Breast Paradise 8 | author=クール教信者 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=甘蔓情話 (蒼天有眼雲ぞ見ゆ) | author=山本一力 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=コロナの世界を照らす50のやさしい物語 | author=片野優 / 須貝典子 | publisher=宝島社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=最強勇者パーティーは愛が知りたい 02 | author=山田肌襦袢 | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=ジャガーくんとナマケモノくんのゆるふわ婚活 | author=まつぼっくり | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=ジャガーくんとナマケモノくんのゆるふわ婚活 | author=まつぼっくり | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=大学生に衝撃と感動を与えた「カントの道徳」講義録 | author=夏目研一 | publisher=致知出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=大学生に衝撃と感動を与える「カントの道徳」講義録 | author=夏目研一 | publisher=致知出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=ビジャの女王 5 | author=森秀樹 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=勇者のクズ 7 | author=ナカシマ723 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=勇者のクズ 7 | author=ナカシマ723 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=サイゴンの火焔樹 : もうひとつのベトナム戦争 | author=牧久 | publisher=ウェッジ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=高い保険のすすめ : わかると怖い「安さ」のカラクリ | author=久保田稔 | publisher=PHPエディターズ・グループ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0020_Color.png | title=教養として読んでおきたい「十七条憲法」 | author=永崎孝文 | publisher=致知出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=信じていた仲間達にダンジョン奥地で殺されかけたがギフト『無限ガチャ』でレベル9999の仲間達を手に入れて元パーティーメンバーと世界に復讐&『ざまぁ!』します! VOL.10 | author=明鏡シスイ | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=甘くて、ずるい | author=桜坂まい | publisher=コアマガジン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=甘くて、ずるい | author=桜坂まい | publisher=コアマガジン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=約束 : 世の中で一番大切にしたい会社をめざして | author=酒井太平 | publisher=オールズバーグ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=約束 : 世の中で一番大切にしたい会社をめざして | author=酒井太平 | publisher=オールズバーグ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=約束 : 世の中で一番大切にしたい会社をめざして | author=酒井太平 | publisher=オールズバーグ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=約束 : 世の中で一番大切にしたい会社をめざして | author=酒井太平 | publisher=オールズバーグ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=転生しちゃったよ〈いや、ごめん〉 7 | author=ヘッドホン侍 | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=松本重治伝 : 最後のリベラリスト | author=開米潤 | publisher=藤原書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=TOKYOキラリと光る商店街 : 専門家が診るまちづくり成功のポイント | author=商店街研究会 | publisher=同友館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=日本でいちばん女性がいきいきする会社 | author=坂本光司, 藤井正隆, 坂本洋介 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=新聞記者人生 : 面白きこともなき世をおもしろく | author=鶴岡憲一 | publisher=花伝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=人の子育て動物の子育て : 家庭教育の大切さを動物の視点で考える | author=土居利光 | publisher=ジアース教育新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=消費者力アップセミナー : 大学生のための消費生活リテラシー | author=滝川好夫 | publisher=税務経理協会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=恋をするのが仕事です。 3 | author=ハルミチヒロ | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=全部教えてやるよ : 課長、私を躾けてください | author=山本巳未 | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=神々との出会い : 苦しみを超え、真の自由、愛、智慧を得る | author=本山博 | publisher=宗教心理出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=白神山地の麓藤琴川のほとりから : 宝昌寺だより : 宝昌寺報『無憂樹』通算百号記念 | author=新川泰道 | publisher=秋田文化出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=『地球村』とは : もう一つの未来 | author=高木善之 | publisher=ネットワーク『地球村』
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=35歳の選択 : 異世界転生を選んだ場合 1 | author=大前田助 | publisher=一二三書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=新生第五旅団此処に在り! : 我ら道東の護り : 機動旅団改編の全貌/密着映像ドキュメント | author=クラフトマンシップ | publisher=クラフトマンシップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=新生第五旅団此処に在り! : 我ら道東の護り : 機動旅団改編の全貌/密着映像ドキュメント | author=クラフトマンシップ | publisher=クラフトマンシップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=新生第五旅団此処に在り! : 我ら道東の護り : 機動旅団改編の全貌/密着映像ドキュメント | author=クラフトマンシップ | publisher=クラフトマンシップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=禁猟六区 : コード・アムリタ volume.3 | author=秋重学, 森橋ビンゴ | publisher=ヒーローズ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=君が勇気になる | author=古屋務 | publisher=文芸社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=脇役剣聖のそこそこ平穏な日常。たまに冒険、そして英雄譚。 : 自称やる気ゼロのおっさんですが、レアスキル持ちの美少女たちが放っておいてくれません 3 | author=さとう | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=脇役剣聖のそこそこ平穏な日常。たまに冒険、そして英雄譚。 : 自称やる気ゼロのおっさんですが、レアスキル持ちの美少女たちが放っておいてくれません 3 | author=さとう | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=脇役剣聖のそこそこ平穏な日常。たまに冒険、そして英雄譚。 : 自称やる気ゼロのおっさんですが、レアスキル持ちの美少女たちが放っておいてくれません 3 | author=さとう | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=脇役剣聖のそこそこ平穏な日常。たまに冒険、そして英雄譚。 : 自称やる気ゼロのおっさんですが、レアスキル持ちの美少女たちが放っておいてくれません 3 | author=さとう | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=脇役剣聖のそこそこ平穏な日常。たまに冒険、そして英雄譚。 : 自称やる気ゼロのおっさんですが、レアスキル持ちの美少女たちが放っておいてくれません 3 | author=さとう | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=要らない悪役令嬢、我が国で引き取りますわ　優秀なご令嬢方を追放だなんて愚かな真似、国を滅ぼしましてよ？ 4 | author=蛇足せんたろう | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=皇帝陛下のお世話係～女官暮らしが幸せすぎて後宮から出られません～（コミック）（8） | author=柊一葉 | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=皇帝陛下のお世話係～女官暮らしが幸せすぎて後宮から出られません～（コミック）（8） | author=柊一葉 | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=鳥籠のお姫様 1 | author=mieun-lee | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=鳥籠のお姫様 1 | author=mieun-lee | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=星の王子さま : 新訳 | author=アントワーヌ・ド・サン=テグジュペリ 作, 芹生一 訳 | publisher=阿部出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=韓国スターパーフェクト名鑑 : ポケット版 2026年版 | author=「ポケット版韓国スターパーフェクト名鑑」製作委員会 | publisher=コスミック出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=韓国スターパーフェクト名鑑 : ポケット版 2026年版 | author=「ポケット版韓国スターパーフェクト名鑑」製作委員会 | publisher=コスミック出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=微生物がつくる発酵ワンダーランド : 人類と「発酵&微生物」の不思議な関係 | author=今野 宏 | publisher=産学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=あなたが誰かを殺した | author=東野圭吾 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=ゆかりくんはギャップがずるい 1 | author=あんどう まみ | publisher=ハーパーコリンズ・ジャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=ゆかりくんはギャップがずるい 1 | author=あんどう まみ | publisher=ハーパーコリンズ・ジャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=ゆかりくんはギャップがずるい 1 | author=あんどう まみ | publisher=ハーパーコリンズ・ジャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=彼女が公爵邸に行った理由 4 | author=Whale 漫画, Milcha 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=逆転異世界で嫁き遅れSランク女冒険者たちに迫られています 2 | author=亀ランッパ火 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=ジュニアサッカープレーヤータイプ別診断トレーニング : 目標を考えて実践する力をつける自主トレノート | author=シュタルフ悠紀 | publisher=カンゼン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=ベースボールインテリジェンス : 実践と復習の反復で「頭を整理する」 | author=川相昌弘 | publisher=カンゼン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=「いのちの思想」を掘り起こす : 生命倫理の再生に向けて | author=安藤泰至 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=プラットフォームビジネスの最強法則 : すべての産業は統合化される | author=川原秀仁 | publisher=光文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=「希望学」日本再生への道 : 釜石からのメッセージ | author=橘川武郎 | publisher=化学工業日報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=「売りたい営業マン」は訪問するな! : FaxDMでザクザク新規開拓ができる! | author=高橋廣 | publisher=同文舘出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=鳥籠のお姫様 1 | author=mieun-lee | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=鳥籠のお姫様 1 | author=mieun-lee | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=チエコを知るための60章 | author=薩摩秀登, 阿部賢一 | publisher=明石書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=もののけエマノン | author=梶尾真治 | publisher=徳間書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=もののけエマノン | author=梶尾真治 | publisher=徳間書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=もののけエマノン | author=梶尾真治 | publisher=徳間書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=不死と罰 8 | author=佐藤健太郎 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=ゲーム悪役貴族に転生した俺は、チート筋肉で無双する 3 | author=昼行燈 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=ゲーム悪役貴族に転生した俺は、チート筋肉で無双する 3 | author=昼行燈 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=歎異抄をひらく | author=高森顕徹 | publisher=1万年堂出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=残された時間の使い方 : 日本人が苦手な「区切り」の上手なつけ方とは? | author=佐藤優 | publisher=クロスメディア・パブリッシング
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=火竜の窯 : DRAGON PIZZA 2 | author=三宅蘭二朗 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=パガニスム : 異教者のエティカ | author=宇野邦一 | publisher=青土社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=ちっこい俺は巻き込まれたくないっ! : 転生したら悪役貴族だったけど、前世の知識としゅごい魔法で理想の領地をつくります | author=どまどま | publisher=スターツ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=鬼の花さがし | author=さっさまん | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=小さき者たち | author=粕谷知世 | publisher=早川書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=暁に立つ | author=ロバート・B.パーカー 著, 山本博 訳 | publisher=早川書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=ていん島の記 | author=仁木英之 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=流通経済と流通イノベーション : 第3次大変革を勝ち残る革新的進化のメカニズム | author=六車秀之 | publisher=繊研新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=気弱令嬢は我慢の限界を迎えたので、今から「御礼」いたします : レアスキルを活かした結果、いつの間にか隣国で大活躍していました | author=神田夏生 | publisher=スターツ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=気弱令嬢は我慢の限界を迎えたので、今から「御礼」いたします : レアスキルを活かした結果、いつの間にか隣国で大活躍していました | author=神田夏生 | publisher=スターツ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=望まれぬ花嫁は一途に皇太子を愛す 2 | author=紡木すあ 漫画, 古池マヤ 原作 | publisher=ぶんか社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=Free Life Fantasy Online : 人外姫様、始めました 10 | author=子日あきすず | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=しあわせなお産にオキシトシン : 出産年齢前からの"心とからだの作り方" | author=齊藤純子 | publisher=笑がお書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=わたしの[×××ヒミツ]に気づかないで : 住み込み家政婦なのにひとりえっちがやめられません | author=小雨 | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=しょうもないのうりょく 3 | author=高野雀 | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=えっちマスターは欲望をおさえられない : うぶな少女漫画家とトロける恋!? | author=かきのたすけ | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=私を殺す義弟を籠絡しようと思います 2 | author=瑞絵 漫画, 関谷れい 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=私を殺す義弟を籠絡しようと思います 2 | author=瑞絵 漫画, 関谷れい 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=私を殺す義弟を籠絡しようと思います 2 | author=瑞絵 漫画, 関谷れい 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=きみが校長をやればいい : 1年で国公立大合格者を0人→20人にした定員割れ私立女子商業高校の挑戦 | author=柴山翔太 | publisher=日本能率協会マネジメントセンター
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=仕事の「判断ミス」がなくなる脳の習慣 : 判断が難しい時代の意思決定の新バイブル | author=加藤俊徳 | publisher=クロスメディア・パブリッシング
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=こわ～いオバケ5つのお話 | author=日本児童文学者協会 | publisher=文溪堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=Traditional Sake made in Japan : Craft,wisdom and spirits that fascinate the world | author=東京農業大学 | publisher=メタモル出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=Barレモン・ハート 13 | author=古谷三敏 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=欅の簞笥 | author=倉橋惠理佳 | publisher=敬文舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=55歳になったら遺言を書きなさい : 17のケースで学ぶ死ぬ直前じゃ間に合わない「遺言のススメ」 | author=井口麻里子 | publisher=あさ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=世界経済を操るマネーの黒幕 : アメリカ帝国支配の崩壊と日本独立 | author=ベンジャミン・フルフォード | publisher=かや書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=世界経済を操るマネーの黒幕 : アメリカ帝国支配の崩壊と日本独立 | author=ベンジャミン・フルフォード | publisher=かや書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=ゴルゴ13 SPECIAL EDITION : さいとう・プロ作品 1 | author=さいとうたかを, さいとう・プロダクション | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=大ダーク 8 | author=林田球 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=大ダーク 8 | author=林田球 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=柳生裸真剣 8 | author=永井豪, ダイナミックプロ | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=学年担任制・教科担任制 : みんなでみんなを育てる小学校づくり | author=川西市立多田小学校 | publisher=明治図書出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=転生少女は異世界で理想のお店を始めたい : 猫すぎる神獣と一緒に、自由気ままにがんばります! 3 | author=梅丸みかん | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=転生少女は異世界で理想のお店を始めたい : 猫すぎる神獣と一緒に、自由気ままにがんばります! 3 | author=梅丸みかん | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=分数と小数から広がる整数の世界 : フェルマーの小定理からアルチン予想まで | author=中島匠一 | publisher=技術評論社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=気弱令嬢は我慢の限界を迎えたので、今から「御礼」いたします : レアスキルを活かした結果、いつの間にか隣国で大活躍していました | author=神田夏生 | publisher=スターツ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=修行なしであなたも現代の魔術師になれる! : ケイオス・マジック完全実践ガイド | author=黒野忍 | publisher=文芸社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=ポイントギフター《経験値分配能力者》の異世界最強ソロライフ : ブラックギルドから解放された男は万能最強職として無双する 5 | author=日野彰 漫画, 九十九弐式, すかいふぁーむ 原作 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=アフガニスタンを想う : 往還半世紀 | author=前田耕作 | publisher=明石書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=忠犬くん | author=会川フゥ | publisher=ジーオーティー
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=極道ファウスト 1 | author=横尾公敏 | publisher=ジーオーティー
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=干物妹(ひもうと)!うまるちゃんN | author=サンカクヘッド 原作, 田中創 小説 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=私のものではない言葉を : 詩集 | author=清水茂 | publisher=土曜美術社出版販売
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=野の骨を拾う日々の始まり | author=魚住陽子 | publisher=駒草出版株式会社ダンク出版事業部
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=世にもこわい博物館 : 5分でゾッとする結末 | author=黒史郎 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=スエゼンくんはいつもお預け 2 | author=サブスカ | publisher=少年画報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=スエゼンくんはいつもお預け 2 | author=サブスカ | publisher=少年画報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=スエゼンくんはいつもお預け 2 | author=サブスカ | publisher=少年画報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=スエゼンくんはいつもお預け 2 | author=サブスカ | publisher=少年画報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=スエゼンくんはいつもお預け 2 | author=サブスカ | publisher=少年画報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=楽天的闘病論 : がんとアルコール依存症、転んでもタダでは起きぬ社会学 | author=前田益尚 | publisher=晃洋書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=忘れないで、ガザ : 命をつなぐ医師たちの証言 | author=佐藤真澄 | publisher=汐文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=幸福の意外な正体 : なぜ私たちは「幸せ」を求めるのか | author=ダニエル・ネトル 著, 金森重樹 監訳, 山岡万里子 訳 | publisher=きずな出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=錬金術師も楽じゃない? | author=黒辺あゆみ | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=なりそこない侯爵 | author=加上汐 | publisher=SBクリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=なりそこない侯爵 | author=加上汐 | publisher=SBクリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=贋 まがいもの 2 | author=黒川裕美 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=その時歴史が動いた 7 | author=NHK取材班 | publisher=KTC中央出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=獨逸だより ライプツィヒ篇 | author=髙辻玲子 | publisher=中央公論事業出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=亡者は囁く | author=吉田恭教 | publisher=南雲堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=二人の母 ツネとテル | author=三村茅香 | publisher=文芸社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=外国映画 私の愛した十三人の名匠 | author=奥井元生 | publisher=文芸社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=裏バイト:逃亡禁止 9 | author=田口翔太郎 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=転生した大聖女は、聖女であることをひた隠す 3 | author=十夜 | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=私は選ばれない 1 | author=鈴宮ユニコ コミック, 碧貴子 原作 | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=私は選ばれない 1 | author=鈴宮ユニコ コミック, 碧貴子 原作 | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=去る者は日々に疎し 2 | author=葉月京 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=未知 | author= | publisher=
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=未知 | author= | publisher=
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=未知 | author= | publisher=
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=未知 | author= | publisher=
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=今夜もきみと鉱物ディナーを 2 | author=アサナエアラタ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=師匠シリーズ 3 (花) | author=ウニ 原作, 片山愁 漫画 | publisher=少年画報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=きみは謎解きのマシェリ 8 | author=糸なつみ | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=聖女じゃないと追放されたので、もふもふ従者〈聖獣〉とおにぎりを握る 9 | author=東端 漫画, 夕日 原作 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=聖女じゃないと追放されたので、もふもふ従者〈聖獣〉とおにぎりを握る 9 | author=東端 漫画, 夕日 原作 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=帰れない夜…キケンな上司とラブホテル!? 7 | author=七星てんと | publisher=彗星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=マル秘・実録税務署との交渉術 : 50棟500戸オーナーの税理士大家さんが伝授! | author=鳥山昌則 | publisher=現代書林
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=自由を求めた第二王子の勝手気ままな辺境ライフ 3 | author=おとら | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=自由を求めた第二王子の勝手気ままな辺境ライフ 3 | author=おとら | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=労働時間を貯めて、休日に変える!?すごい世界の働き方 | author=世界の働き方研究所 | publisher=新星出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=労働時間を貯めて、休日に変える!?すごい世界の働き方 | author=世界の働き方研究所 | publisher=新星出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_13.jpg | title=知れば知るほどおもしろい平安ミステリー | author=市橋章男 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=透析を止めた日 | author=堀川惠子 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=平和をつくる方法 : ふつうの人たちのすごい戦略 | author=セヴリーヌ・オトセール 著, 山田文 訳 | publisher=柏書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=フツーの会社員だった僕が、青山学院大学を箱根駅伝優勝に導いた47の言葉 | author=原晋 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=フツーの会社員だった僕が、青山学院大学を箱根駅伝優勝に導いた48の言葉 | author=原晋 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=フツーの会社員だった僕が、青山学院大学を箱根駅伝優勝に導いた49の言葉 | author=原晋 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=労働時間を貯めて、休日に変える!?すごい世界の働き方 | author=世界の働き方研究所 | publisher=新星出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=価値が生まれる場所エストネーション | author=エストネーション | publisher=日刊現代
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=拒まない男 | author=三月えみ | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=最推し攻略対象がいるのに、チュートリアルで死にたくありません! | author=榛名丼 | publisher=SBクリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=天才望遠鏡 | author=額賀澪 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=天才望遠鏡 | author=額賀澪 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=データが切り拓く新しいジャーナリズム | author=瀬川至朗 | publisher=早稲田大学出版部
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=徹底検証教育勅語と日本社会 : いま、歴史から考える | author=岩波書店編集部 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=極道ファウスト 2 | author=横尾公敏 | publisher=ジーオーティー
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=統一教会とは何か 改訂新版 | author=有田芳生 | publisher=大月書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=クリスマスをとりもどせ! | author=マット・ヘイグ 文, クリス・モルド 絵, 杉本詠美 訳 | publisher=西村書店東京出版編集部
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=インゴシマ 21巻 | author=田中克樹 著 | publisher=ワニブックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=インゴシマ 21巻 | author=田中克樹 著 | publisher=ワニブックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=望まれぬ花嫁は一途に皇太子を愛す 1 | author=紡木すあ 漫画, 古池マヤ 原作 | publisher=ぶんか社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=竜馬がゆく 3 | author=司馬遼太郎 原作, 鈴ノ木ユウ 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=竜馬がゆく 3 | author=司馬遼太郎 原作, 鈴ノ木ユウ 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=世界で唯一の〈神剣使い〉なのに戦力外と呼ばれた俺、覚醒した〈神剣〉と最強になる vol.2 | author=明地雫 漫画, 大田明 原作 | publisher=ぶんか社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=しあわせなお産にオキシトシン : 出産年齢前からの"心とからだの作り方" | author=齊藤純子 | publisher=笑がお書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=誰にも言えない放課後 | author=咲みなん | publisher=フロンティアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=誰にも言えない放課後 | author=咲みなん | publisher=フロンティアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=誰にも言えない放課後 | author=咲みなん | publisher=フロンティアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=誰にも言えない放課後 | author=咲みなん | publisher=フロンティアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=アフター・コロナの学校の条件 | author=中村文夫 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=中学教師1年目の教科書 : 先輩教師に学ぶリアルな働き方 : こんな私でもいい先生になれますか? | author=前川智美 | publisher=明治図書出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=62歳の社長が23歳の新人社員と本気で対話したら、会社がスゴイことになった。 | author=相川秀希 | publisher=幻冬舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=自由を求めた第二王子の勝手気ままな辺境ライフ 3 | author=おとら | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=信長の忍び外伝尾張統一記 3 | author=重野なおき | publisher=白泉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=デッドマウント・デスプレイ外伝 怪人ソリティアの神仙偽術 1 | author=成田良悟, 藤本新太 原作 | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=長谷川慶太郎の未来展望 : コロナ禍の世界をどう見るか | author=大川隆法 | publisher=幸福の科学出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=初期経典にみる釈尊の戦争観 : シャカ族滅亡の伝承を読む | author=多田武志 | publisher=論創社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=ドイツ軍攻防史 : マルヌ会戦から第三帝国の崩壊まで | author=大木毅 | publisher=作品社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=毒親絶縁の手引き : DV・虐待・ストーカーから逃れて生きるための制度と法律 | author=紅龍堂書店 | publisher=RUBY DRAGON BOOKS
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_15.jpg | title=未知 | author= | publisher=
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=テツぼん 29 | author=永松潔 著, 高橋遠州 原作 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=竜馬がゆく 2 | author=司馬遼太郎 原作, 鈴ノ木ユウ 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=ヨーロッパ城郭変遷史 : 古代エジプト・ローマから第二次世界大戦まで | author=白井雅高 | publisher=原書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=ちったい俺の巻き込まれ異世界生活 3 | author=小埜聖華 漫画, ぬー 原作 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title="シングルマイホーム"という新しい住まい方のすすめ : 1人ときどき2人の家 | author=横張国弘 | publisher=現代書林
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=超インテリアの思考 | author=山本想太郎 | publisher=晶文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=光る夏 旅をしても僕はそのまま | author=鳥羽和久 | publisher=晶文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=なぜトランスジェンダーは生きにくいのか : 20歳大学生の当事者が語る不都合な真実 | author=岡笑叶 | publisher=秀和システム新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=青春△ Vol. 2 | author=TaaRO | publisher=ホビージャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=穴のあくほど はいき | author=はいき | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=穴のあくほど はいき | author=はいき | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=AKB48の透視図 | author=村山泰弘 | publisher=東洋出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=追放令嬢、クラフトしながらキャンピングカーで異世界を旅します Volume2 | author=てるゆーぬ | publisher=SBクリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=望まれぬ花嫁は一途に皇太子を愛す 3 | author=紡木すあ 漫画, 古池マヤ 原作 | publisher=ぶんか社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=生命科学の未来 : がん免疫治療と獲得免疫 | author=本庶佑 | publisher=藤原書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=俳優 原田芳雄 | author=原田章代, 山根貞男 | publisher=キネマ旬報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=その時歴史が動いた 21 | author=NHK取材班 | publisher=KTC中央出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=部長の夜テクが凄すぎて腰が浮きます疼きます 3 | author=大塚あきら | publisher=秋水社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=絶倫社長の愛玩うさき | author=（不明） | publisher=（不明）
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=夕焼けの詩 : 三丁目の夕日 52 | author=西岸良平 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=小学校「自由進度学習」のはじめ方・深め方 : こどもが自ら探究する学びのデザイン | author=吉野竜一 | publisher=明治図書出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=琴海の嵐 ─幕末大村藩剣客、渡辺昇伝─ | author=山浦久司 | publisher=文芸社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=金塊探し | author=田代秀則 | publisher=風詠社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=かがくを感じるあそび事典 : したいさせたいビックリ実験100集 | author=山田卓三 文, トミタ・イチロー 絵 | publisher=農山漁村文化協会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=バベルの教室 | author=乾ルカ | publisher=PHP研究所
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=バベルの教室 | author=乾ルカ | publisher=PHP研究所
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=ハリボテ聖女は幼女になり、愛の重い神様と追放ライフを満喫する 1 | author=恭屋鮎美 漫画, まえばる蒔乃 原作 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=実力検定中級ナンプレプレミアムVol.8 | author=无 | publisher=コスミック出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=なぜトランスジェンダーは生きにくいのか : 20歳大学生の当事者が語る不都合な真実 | author=岡笑叶 | publisher=秀和システム新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=なぜトランスジェンダーは生きにくいのか : 20歳大学生の当事者が語る不都合な真実 | author=岡笑叶 | publisher=秀和システム新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=おじいちゃんデコりました 2 | author=中西 | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=僕は君だけのもの | author=薄井いろは | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=新花子さんがきた!! : 学校のコワイうわさ 15 | author=森京詞姫 | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=望まれぬ花嫁は一途に皇太子を愛す 1 | author=紡木すあ 漫画, 古池マヤ 原作 | publisher=ぶんか社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=オサヒト覚え書き 追跡篇 | author=石川逸子 | publisher=一葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=立川文学 : 「立川文学賞」作品集 第1回 | author=「立川文学賞」実行委員会 | publisher=けやき出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_6.jpg | title=男を政界から追い出そう | author=中島克己 | publisher=優しい食卓
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=クラウンチャンクで英単語Advanced : 発展 第2版 | author=投野由紀夫 | publisher=三省堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=クラウンチャンクで英単語Advanced : 発展 第2版 | author=投野由紀夫 | publisher=三省堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=ずるくてかわいい | author=三木原針 | publisher=海王社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=男の孤独死 | author=長尾和宏 | publisher=ブックマン社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=竜馬がゆく 4 | author=司馬遼太郎 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=フィクションのなかの警察 : 目には見えない「組織」とそこで働く「個人」 | author=熊木淳 | publisher=笠間書院
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=瀬戸内国際芸術祭と地域創生 : 現代アートと交流がひらく未来 | author=狹間恵三子 | publisher=学芸出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=瀬戸内国際芸術祭と地域創生 : 現代アートと交流がひらく未来 | author=狹間恵三子 | publisher=学芸出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=マニア流！まちを楽しむ「別視点」入門 | author=別視点 | publisher=学芸出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=転生した大聖女は、聖女であることをひた隠す 7 | author=十夜 | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=農民関連のスキルばっか上げてたら何故か強くなった。 10 | author=樽戸アキ 漫画, しょぼんぬ 原作 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=パーティーから追放されたその治癒師、実は最強につき | author=影茸（原作）、鳴海みわ（漫画） | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=パーティーから追放されたその治癒師、実は最強につき | author=影茸（原作）、鳴海みわ（漫画） | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=コロナワクチン3回目打ちますか？ 医者の私が接種しない理由 | author=志賀貢 | publisher=幻冬舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=その時歴史が動いた 23 | author=NHK取材班 | publisher=KTC中央出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=仮名葎 第10冊 | author=白隠慧鶴禅師原著 ; 芳澤勝弘訳注 | publisher=禅文化研究所
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=ムダヅモ無き改革 : プリンセスオブジパング 6 | author=大和田秀樹 | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=ワガママ石油王になつかれました | author=こごみモチコ | publisher=イースト・プレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=看不清 | author= | publisher=
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=竜馬がゆく 5 | author=司馬遼太郎 原作, 鈴ノ木ユウ 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=竜馬がゆく 5 | author=司馬遼太郎 原作, 鈴ノ木ユウ 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=竜馬がゆく 5 | author=司馬遼太郎 原作, 鈴ノ木ユウ 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=英雄ブランの人生計画 : 第二の人生は雑用係でお願いします 2 | author=青佐のり 漫画, 美紅 原作 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=乙女ゲー世界はモブに厳しい世界です 12 | author=三嶋与夢 原作, 潮里潤 作画 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=全知的な読者の視点から 04 | author=Sleepy-C 漫画 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=嘆きの亡霊は引退したい : 最弱ハンターによる最強パーティ育成術 8 | author=蛇野らい 著, 槻影 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=最弱ジョブ〈弓使い〉の俺、うっかり迷惑Sランクパーティーをボコしてしまう | author=果一 | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=転生したら最愛の家族にもう一度出会えました : あふれる愛をこの一皿にのせて 2 | author=みずち泉巳 漫画, あやさくら 原作 | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=ちっちゃな私の二度目の人生、今度こそは幸せに 2 | author=一ノ谷鈴 | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=死に戻り花嫁は二度目の人生で旦那様と離婚したい | author=葵居ゆゆ | publisher=幻冬舎コミックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=死に戻り花嫁は二度目の人生で旦那様と離婚したい | author=葵居ゆゆ | publisher=幻冬舎コミックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=もういちど | author=畠中恵 | publisher=新潮社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=自由を求めた第二王子の勝手気ままな辺境ライフ 3 | author=おとら | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=俺の指で乱れろ。 : 閉店後のサロン、意地悪に焦らされて 7 | author=neco | publisher=彗星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=転生王子はダラけたい | author=朝比奈和 | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=日本掠奪 : 知ったら怖くなる中国政府と人民解放軍の実態 | author=鳴霞 | publisher=桜の花出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=誰も知らない塔のある町 3 | author=あかほりさとる | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=味いちもんめ食べて・描く!漫画家食紀行 2 | author=倉田よしみ | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=鳥羽の中心から「日本経済再生」を叫ぶ : 学者じゃない!評論家でもない!中小企業経営者の確かな目!! : 吉田流Facebookで"スローライフ株式投資"が丸分かり! | author=吉田一喜 | publisher=名古屋リビング新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=Carp SPIRITS 2026 | author=无 | publisher=辰巳出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=Carp SPIRITS 2026 | author=无 | publisher=辰巳出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=Carp SPIRITS 2026 | author=无 | publisher=辰巳出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=Carp SPIRITS 2026 | author=无 | publisher=辰巳出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=Carp SPIRITS 2026 | author=无 | publisher=辰巳出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=半グレ : 六本木摩天楼のレクイエム 12 | author=草下シンヤ 原作, 山本隆一郎 漫画 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=水野英子のすてきな冒険 | author=水野英子 | publisher=中央公論新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=俳句の伝統 : 虚子と健吉 | author=井上泰至 | publisher=角川文化振興財団
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=ドマ家の悪魔 : ドマならば一度はやりたい国家転覆 | author=枝豆ずんだ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=ドマ家の悪魔 : ドマならば一度はやりたい国家転覆 | author=枝豆ずんだ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=ドマ家の悪魔 : ドマならば一度はやりたい国家転覆 | author=枝豆ずんだ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=ドマ家の悪魔 : ドマならば一度はやりたい国家転覆 | author=枝豆ずんだ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=ドマ家の悪魔 : ドマならば一度はやりたい国家転覆 | author=枝豆ずんだ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=ドマ家の悪魔 : ドマならば一度はやりたい国家転覆 | author=枝豆ずんだ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=経営者のノート : 会社の「あり方」と「やり方」を定める100の指針 | author=坂本光司 | publisher=あさ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=神様のバレー vol. 23 | author=渡辺ツルヤ 原作, 西崎泰正 作画 | publisher=芳文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=僕の嫁の、物騒な嫁入り事情と大魔獣 4 | author=かっぱ同盟 | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=父さんが帰らない町で | author=キース・グレイ 作, 野沢佳織 訳 | publisher=徳間書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=わたしのご主人様は人間じゃない気がする 2 | author=高崎ゆうき | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_9.jpg | title=おつかれ女子のウェルネス手帳 : ココロもカラダも笑顔になれる133の気づき | author=ウェルネスデザイン研究所 | publisher=幻冬舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=工学に関する基礎(数学・物理)の頻出問題 改訂版 | author=資格試験研究会 | publisher=実務教育出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=統計学 | author=三宅章彦 | publisher=培風館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=Pythonによる制御工学入門 | author=南裕樹 | publisher=オーム社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=ルベーグ積分から確率論 | author=志賀徳造 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=スパースモデリングって何だ? : データ構造を解き明かす先端技法 | author=日高昇治, 松下亮祐, 楠田哲也 | publisher=カットシステム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=理工系学生のためのキャリアガイド : 職業選びに失敗しないために | author=米国科学アカデミー ほか編, 小川正賢 訳 | publisher=化学同人
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=伝熱工学 | author=田坂英紀 | publisher=森北出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=詳解日本史B 改訂版 | author=青木美智男 | publisher=三省堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=コーパス練習帳 : NHK100語でスタート!英会話 | author=投野由紀夫 | publisher=日本放送出版協会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=OpenGLによる3次元CGプログラミング | author=林武文, 加藤清敬 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=よくわかる最新プラスチックの仕組みとはたらき : 最新技術と持続可能社会への対応を学ぶ 第4版 | author=桑嶋幹, 木原伸浩, 工藤保広 | publisher=秀和システム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=イラストで学ぶ人工知能概論 改訂第2版 | author=谷口忠大 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=入門ベイズ統計 改訂版 | author=松原望 | publisher=東京図書
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=電気推進ロケット入門 | author=栗木恭一, 荒川義博 | publisher=東京大学出版会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=異常検知と変化検知 | author=井手剛, 杉山将 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=Kinect for Windows SDK実践プログラミング : 「深度センサ」「カラーセンサ」「マイクアレイ」を活用! : Visual Studio〈C++〉 | author=杉浦司, 中村薫 | publisher=工学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=システム工学入門 : あいまい問題への挑戦 | author=寺野寿郎 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=ロボットビジョンの基礎 | author=出口光一郎 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=ロボットビジョンの基礎 | author=出口光一郎 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=マルチエージェントシステムの制御 | author=東俊一, 永原正章 編著, 石井秀明, 林直樹, 桜間一徳, 畑中健志 共著 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=詳述日本史史料集 | author= | publisher=実教出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=制御系設計 | author=システム制御情報学会 | publisher=朝倉書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=ビギナーズデジタルフィルタ | author=中村尚五 | publisher=東京電機大学出版局
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=演習と応用微分方程式 | author=寺田文行, 坂田[ヒロシ], 曽布川拓也 | publisher=サイエンス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_1_fix.png | title=入門統計解析 医学・自然科学編 | author=松原望 | publisher=東京図書
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=工学に関する基礎(数学・物理)の頻出問題 改訂版 | author=資格試験研究会 | publisher=実務教育出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=統計学 | author=三宅章彦 | publisher=培風館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=Pythonによる制御工学入門 | author=南裕樹 | publisher=オーム社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=ルベーグ積分から確率論 | author=志賀徳造 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=スパースモデリングって何だ? : データ構造を解き明かす先端技法 | author=日高昇治, 松下亮祐, 楠田哲也 | publisher=カットシステム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=理工系学生のためのキャリアガイド : 職業選びに失敗しないために | author=米国科学アカデミー ほか編, 小川正賢 訳 | publisher=化学同人
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=伝熱工学 | author=田坂英紀 | publisher=森北出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=入門ベイズ統計 改訂版 | author=松原望 | publisher=東京図書
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=電気推進ロケット入門 | author=栗木恭一, 荒川義博 | publisher=東京大学出版会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=異常検知と変化検知 | author=井手剛, 杉山将 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=Kinect for Windows SDK実践プログラミング : 「深度センサ」「カラーセンサ」「マイクアレイ」を活用! : Visual Studio〈C++〉 | author=杉浦司, 中村薫 | publisher=工学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=システム工学入門 : あいまい問題への挑戦 | author=寺野寿郎 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=流体力学 2 | author=杉山弘, 遠藤剛, 新井隆景 | publisher=森北出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=演習大学院入試問題「数学」Ⅱ 第3版 | author=姫野俊一, 陳啓浩 | publisher=サイエンス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=航空機設計法 実践編 | author=李家賢一 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=流れ学 | author=西山哲男 | publisher=日刊工業新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=基礎から学べる材料力学 | author=伊藤勝悦 | publisher=森北出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=行列不等式アプローチによる制御系設計 | author=小原敦美 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=博士号とる?とらない?徹底大検証! : あなたが選ぶバイオ研究人生 | author=白楽ロックビル | publisher=羊土社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=入門統計解析 | author=松原望 | publisher=東京図書
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=よくわかる最新プラスチックの仕組みとはたらき : 最新技術と持続可能社会への対応を学ぶ 第4版 | author=桑嶋幹, 木原伸浩, 工藤保広 | publisher=秀和システム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=イラストで学ぶ人工知能概論 改訂第2版 | author=谷口忠大 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=システム制御のためのマトリクス理論 | author=児玉慎三, 須田信英 | publisher=計測自動制御学会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=深層学習 | author=岡谷貴之 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=ロボティクス : 機構・力学・制御 | author=John J.Craig 著, 三浦宏文, 下山勲 訳 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=線形システム理論 | author=須田信英 | publisher=朝倉書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=詳解日本史B | author=青木美智男 | publisher=三省堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=コーパス練習帳 : NHK100語でスタート!英会話 | author=投野由紀夫 | publisher=日本放送出版協会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=OpenGLによる3次元CGプログラミング | author=林武文, 加藤清敬 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=トピックモデル | author=岩田具治 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=CFD最前線 (機械工学最前線 ; 2) | author=蔦原道久, 渡利實, 棚橋隆彦, 矢部孝 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=システム制御のための数学 1 | author=太田快人 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=コンピューターがネットと出会ったら : モノとモノがつながりあう世界へ | author=坂村健 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=読むだけで力がつく自動制御再入門 | author=臼田昭司 | publisher=日刊工業新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=機械学習入門 : ボルツマン機械学習から深層学習まで | author=大関真之 | publisher=オーム社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=演習 機械振動学 | author=佐藤秀紀 | publisher=サイエンス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=安全工学最前線 : システム安全の考え方 (機械工学最前線 ; 5) | author=門脇敏, 福田隆文, 橋本秀一, 大賀公二, 深津敦 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=ロボットビジョンの基礎 | author=出口光一郎 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=ロボットビジョンの基礎 | author=出口光一郎 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=マルチエージェントシステムの制御 | author=東俊一, 永原正章 編著, 石井秀明, 林直樹, 桜間一徳, 畑中健志 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=詳述日本史史料集 | author= | publisher=実教出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=制御系設計 | author=システム制御情報学会 | publisher=朝倉書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=ビギナーズデジタルフィルタ | author=中村尚五 | publisher=東京電機大学出版局
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=演習と応用微分方程式 | author=寺田文行, 坂田[ヒロシ], 曽布川拓也 | publisher=サイエンス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=最新使える!MATLAB | author=青山貴伸, 蔵本一峰, 森口肇 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=日本発ロボット・テクノロジーが世界を変える | author=梶原一明 | publisher=ビジネス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=フリーソフトではじめる機械学習入門 | author=荒木雅弘 | publisher=森北出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=スバラシク実力がつくと評判の演習熱力学キャンパス・ゼミ | author=高杉豊, 馬場敬之 | publisher=マセマ出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=スバラシク実力がつくと評判の演習熱力学キャンパス・ゼミ | author=高杉豊, 馬場敬之 | publisher=マセマ出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=スバラシク実力がつくと評判の演習熱力学キャンパス・ゼミ | author=高杉豊, 馬場敬之 | publisher=マセマ出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=スバラシク実力がつくと評判の演習熱力学キャンパス・ゼミ | author=高杉豊, 馬場敬之 | publisher=マセマ出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=スバラシク実力がつくと評判の演習熱力学キャンパス・ゼミ | author=高杉豊, 馬場敬之 | publisher=マセマ出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=スバラシク実力がつくと評判の演習熱力学キャンパス・ゼミ | author=高杉豊, 馬場敬之 | publisher=マセマ出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=スバラシク実力がつくと評判の演習熱力学キャンパス・ゼミ | author=高杉豊, 馬場敬之 | publisher=マセマ出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=スバラシク実力がつくと評判の演習熱力学キャンパス・ゼミ | author=高杉豊, 馬場敬之 | publisher=マセマ出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=スバラシク実力がつくと評判の演習熱力学キャンパス・ゼミ | author=高杉豊, 馬場敬之 | publisher=マセマ出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=スバラシク実力がつくと評判の演習熱力学キャンパス・ゼミ | author=高杉豊, 馬場敬之 | publisher=マセマ出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=スバラシク実力がつくと評判の演習熱力学キャンパス・ゼミ | author=高杉豊, 馬場敬之 | publisher=マセマ出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=初めから学べると評判の演習大学基礎物理熱力学キャンパス・ゼミ : 高校物理から大学物理へ!スムーズに実力UP! | author=馬場敬之 | publisher=マセマ出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=工学のための熱力学 | author=Hans Dieter Baehr 著, 久我修 訳 | publisher=丸善
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=熱とエントロピー : 熱力学の本性について | author=P.W.ブリッジマン 著, 村田良夫 訳 | publisher=東京図書
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=カルノー・熱機関の研究 | author=カルノー [著], 広重徹 訳・解説 | publisher=みすず書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=図説 基礎熱力学 | author=Yunus A.Çengel, Michael A.Boles 共著, 浅見敏彦 [ほか]共訳 | publisher=オーム社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=図説 基礎熱力学 | author=Yunus A.Çengel, Michael A.Boles 共著, 浅見敏彦 [ほか]共訳 | publisher=オーム社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=エッセンシャル熱力学 | author=土井勝 | publisher=日科技連出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=エッセンシャル熱力学 | author=土井勝 | publisher=日科技連出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=工学基礎熱力学・統計力学 | author=堂寺知成 | publisher=数理工学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=工学基礎熱力学・統計力学 | author=堂寺知成 | publisher=数理工学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=工学基礎熱力学・統計力学 | author=堂寺知成 | publisher=数理工学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=エントロピー : エントロピーの本質と理学および工学における応用 | author=J.D.ファースト 著, 市村浩 訳 | publisher=好学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=エントロピー : エントロピーの本質と理学および工学における応用 | author=J.D.ファースト 著, 市村浩 訳 | publisher=好学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=エントロピー : エントロピーの本質と理学および工学における応用 | author=J.D.ファースト 著, 市村浩 訳 | publisher=好学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=エントロピー : エントロピーの本質と理学および工学における応用 | author=J.D.ファースト 著, 市村浩 訳 | publisher=好学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=フェルミ熱力学 | author=エンリコ・フェルミ 著, 加藤正昭 訳 | publisher=三省堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=フェルミ熱力学 | author=エンリコ・フェルミ 著, 加藤正昭 訳 | publisher=三省堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=フェルミ熱力学 | author=エンリコ・フェルミ 著, 加藤正昭 訳 | publisher=三省堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=フェルミ熱力学 | author=エンリコ・フェルミ 著, 加藤正昭 訳 | publisher=三省堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=フェルミ熱力学 | author=エンリコ・フェルミ 著, 加藤正昭 訳 | publisher=三省堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=わかりやすい非平衡熱力学 | author=K.S.Førland [ほか]共著, 伊藤靖彦 監訳 | publisher=オーム社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=わかりやすい非平衡熱力学 | author=K.S.Førland [ほか]共著, 伊藤靖彦 監訳 | publisher=オーム社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=わかりやすい非平衡熱力学 | author=K.S.Førland [ほか]共著, 伊藤靖彦 監訳 | publisher=オーム社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=統計熱物理学 | author=藤田重次 著, 原啓明 [ほか]共訳 | publisher=裳華房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=統計熱物理学 | author=藤田重次 著, 原啓明 [ほか]共訳 | publisher=裳華房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=統計熱物理学 | author=藤田重次 著, 原啓明 [ほか]共訳 | publisher=裳華房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=拡散現象の物理 | author=深井有 | publisher=朝倉書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193039.jpg | title=拡散現象の物理 | author=深井有 | publisher=朝倉書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学　１ (物理入門コース　５) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学　１ (物理入門コース　５) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学　１ (物理入門コース　５) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学　２ (物理入門コース　６) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学　２ (物理入門コース　６) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学　２ (物理入門コース　６) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 新装版 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 新装版 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 新装版 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学 1 (物理入門コース〈新装版〉) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学 1 (物理入門コース〈新装版〉) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学 1 (物理入門コース〈新装版〉) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学 2 (物理入門コース〈新装版〉) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学 2 (物理入門コース〈新装版〉) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学 2 (物理入門コース〈新装版〉) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=一般ゲージ理論と共変解析力学 | author=中嶋慧, 松尾衛 | publisher=現代数学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C++入門 | author=林晴比古 | publisher=ソフトバンク出版事業部
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ ビギナー編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=明快入門C++ シニア編 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C++言語入門 シニア編 上 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C++言語入門 シニア編 上 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C++言語入門 シニア編 下 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C言語入門 ビギナー編 新訂 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C言語入門 シニア編 新訂 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C言語入門 シニア編 新訂 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C言語入門 スーパービギナー編 新訂 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C言語入門 スーパービギナー編 新訂 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193343.jpg | title=新C言語入門 スーパービギナー編 新訂 | author=林晴比古 | publisher=ソフトバンククリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515171028.jpg | title=デザイン言語Processing入門 : 楽しく学ぶコンピュテーショナルデザイン | author=三井和男 | publisher=森北出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515171028.jpg | title=制御のための MATLAB | author=尾形克彦 著, 石川潤 訳 | publisher=東京電機大学出版局
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515171028.jpg | title=ロボット業界最前線の28人が語る!ロボットの現在と未来 | author=石田晴久 監修, 鴨志田英樹 編著 | publisher=エクスメディア
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515171028.jpg | title=Pythonで学ぶ強化学習 : 入門から実践まで | author=久保隆宏 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515171028.jpg | title=MATLABクイックスタート : 数式処理から機械学習まで | author=藤原毅夫 | publisher=東京大学出版会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515171028.jpg | title=実用ロボット開発のためのROSプログラミング | author=西田健, 森田賢, 岡田浩之, 原祥尭, 山崎公俊, 田向権, 垣内洋平, 大川一也, 齋藤功, 田中良道, 有田裕太, 石田裕太郎 | publisher=森北出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515171028.jpg | title=TensorFlow機械学習クックブック : Pythonベースの活用レシピ60+ | author=Nick McClure 著, クイープ 訳 | publisher=インプレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515171028.jpg | title=Vision Transformer入門 : 新しいコンピュータビジョンの世界 | author=片岡裕雄 監修, 山本晋太郎, 徳永匡臣, 箕浦大晃, 邱玥, 品川政太朗 | publisher=技術評論社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=機構学 | author=安田仁彦 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=OpenGLによる3次元CGプログラミング | author=林武文, 加藤清敬 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=理工系基礎力学 | author=本間昭夫 | publisher=学術図書出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=トピックモデル | author=岩田具治 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=ロボットビジョンの基礎 | author=出口光一郎 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=電気推進ロケット入門 | author=栗木恭一, 荒川義博 | publisher=東京大学出版会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=テキスト複素解析 | author=小寺平治 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=ゼロから学ぶ量子力学 | author=竹内薫 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=計測工学 | author=鈴木亮輔 | publisher=昭晃堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=システム制御のための数学 1 | author=太田快人 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=機械学習入門 : ボルツマン機械学習から深層学習まで | author=大関真之 | publisher=オーム社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=ロボットビジョンの基礎 | author=出口光一郎 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=よくわかる最新プラスチックの仕組みとはたらき : 最新技術と持続可能社会への対応を学ぶ 第4版 | author=桑嶋幹, 木原伸浩, 工藤保広 | publisher=秀和システム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=最新使える!MATLAB | author=青山貴伸, 蔵本一峰, 森口肇 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=演習と応用微分方程式 | author=寺田文行, 坂田[ヒロシ], 曽布川拓也 | publisher=サイエンス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=スパース性に基づく機械学習 | author=冨岡亮太 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=マルチエージェントシステムの制御 | author=東俊一, 永原正章 編著, 石井秀明, 林直樹, 桜間一徳, 畑中健志 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=ロボティクス : 機構・力学・制御 | author=John J.Craig 著, 三浦宏文, 下山勲 訳 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515191919.jpg | title=ビギナーズデジタルフィルタ | author=中村尚五 | publisher=東京電機大学出版局
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=工学に関する基礎(数学・物理)の頻出問題 改訂版 | author=資格試験研究会 | publisher=実務教育出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=統計学 | author=三宅章彦 | publisher=培風館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=Pythonによる制御工学入門 | author=南裕樹 | publisher=オーム社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=ルベーグ積分から確率論 | author=志賀徳造 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=スパースモデリングって何だ? : データ構造を解き明かす先端技法 | author=日高昇治, 松下亮祐, 楠田哲也 | publisher=カットシステム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=安全工学最前線 : システム安全の考え方 (機械工学最前線 ; 5) | author=門脇敏, 福田隆文, 橋本秀一, 大賀公二, 深津敦 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=Kinect for Windows SDKプログラミングガイド : Visual C++ : 5種のセンサで人間の動きをとらえる! | author=杉浦司, 岩崎秀介 | publisher=工学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=ノンプログラマーなMacユーザーのためのGit入門 : 知識ゼロでスタート ゴールはGitHub | author=向井領治, 大津真 | publisher=ラトルズ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=異常検知と変化検知 | author=井手剛, 杉山将 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=Kinect for Windows SDK実践プログラミング : 「深度センサ」「カラーセンサ」「マイクアレイ」を活用! : Visual Studio〈C++〉 | author=杉浦司, 中村薫 | publisher=工学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=流体力学 2 | author=杉山弘, 遠藤剛, 新井隆景 | publisher=森北出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=航空機設計法 実践編 | author=李家賢一 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=詳述日本史史料集 | author= | publisher=実教出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=入門統計解析 医学・自然科学編 | author=松原望 | publisher=東京図書
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=入門ベイズ統計 : 意思決定の理論と発展 | author=松原望 | publisher=東京図書
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=博士号とる?とらない?徹底大検証! : あなたが選ぶバイオ研究人生 | author=白楽ロックビル | publisher=羊土社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=システム制御のためのマトリクス理論 | author=児玉慎三, 須田信英 | publisher=計測自動制御学会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=ロボットの力学と制御 新版 | author=有本卓 | publisher=朝倉書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=深層学習 | author=岡谷貴之 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=行列不等式アプローチによる制御系設計 | author=小原敦美 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=最新MATLABハンドブック : The language of technical computing 第7版 | author=小林一行 | publisher=秀和システム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=演習大学院入試問題「数学」Ⅱ 第3版 | author=姫野俊一, 陳啓浩 | publisher=サイエンス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260515192334.jpg | title=演習大学院入試問題「数学」 I 第3版 | author=姫野俊一, 陳啓浩 | publisher=サイエンス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=すうがくさんぽ | author=前田まゆみ | publisher=あすなろ書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=ロシア宇宙主義全史 : 神化思想からトランスヒューマニズム・人新世へ | author=乗松亨平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=大丈夫!すべて思い通り。 : 一瞬で現実が変わる無意識のつかいかた | author=Honami | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=奇面城の秘密 | author=江戸川乱歩 | publisher=ポプラ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=ミオととなりのマーメイド 3 | author=ミランダ・ジョーンズ 作, 浜崎絵梨 訳 | publisher=ポプラ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=甘蔓情話 | author=山本一力 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=甘蔓情話 | author=山本一力 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=名セリフの力 : これで日本語の達人になる | author=葛西聖司 | publisher=展望社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=サチのお寺ごはん 4 | author=かねもりあやみ | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=中小企業・個人事業主の商標登録ガイド : 必ず取れる商標権! | author=原田貴史 | publisher=セルバ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=いじめ心の中がのぞけたら : 漫画明日がくる 3 | author=本山理咲 | publisher=朝日学生新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=世界史 : 人類の結びつきと相互作用の歴史 2 | author=ウィリアム・H・マクニール, ジョン・R・マクニール 著, 福岡洋一 訳 | publisher=楽工社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=明治維新とは何か? | author=小路田泰直, 田中希生 | publisher=東京堂出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0001_Color.png | title=すうがくさんぽ | author=前田まゆみ | publisher=あすなろ書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0001_Color.png | title=ロシア宇宙主義全史 : 神化思想からトランスヒューマニズム・人新世へ | author=乗松亨平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0001_Color.png | title=大丈夫!すべて思い通り。 : 一瞬で現実が変わる無意識のつかいかた | author=Honami | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0001_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0001_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0001_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0001_Color.png | title=奇面城の秘密 | author=江戸川乱歩 | publisher=ポプラ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0001_Color.png | title=ミオととなりのマーメイド 3 | author=ミランダ・ジョーンズ 作, 浜崎絵梨 訳 | publisher=ポプラ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0001_Color.png | title=甘蔓情話 | author=山本一力 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0001_Color.png | title=甘蔓情話 | author=山本一力 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0001_Color.png | title=名セリフの力 : これで日本語の達人になる | author=葛西聖司 | publisher=展望社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0001_Color.png | title=サチのお寺ごはん 4 | author=かねもりあやみ | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0001_Color.png | title=中小企業・個人事業主の商標登録ガイド : 必ず取れる商標権! | author=原田貴史 | publisher=セルバ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0001_Color.png | title=いじめ心の中がのぞけたら : 漫画明日がくる 3 | author=本山理咲 | publisher=朝日学生新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0001_Color.png | title=世界史 : 人類の結びつきと相互作用の歴史 2 | author=ウィリアム・H・マクニール, ジョン・R・マクニール 著, 福岡洋一 訳 | publisher=楽工社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0001_Color.png | title=明治維新とは何か? | author=小路田泰直, 田中希生 | publisher=東京堂出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=鍔鳴の太刀 : ゴブリンスレイヤー外伝2 7 | author=蝸牛くも | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=人間本性を哲学する : 生得主義と経験主義の論争史 | author=次田瞬 | publisher=青土社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=父を語る 柳田国男と南方熊楠 | author=谷川健一 | publisher=冨山房インターナショナル
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=あと伸びする子はこんな家で育つ | author=高濱正伸, 相澤樹 | publisher=大和書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=地方でひとりで起業する! : 「オープンマインド式ウェブ集客術」×「ランチェスター接客術」の経営戦略 | author=嬉野敏彦 | publisher=スタンダーズ・プレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=THE CAREER BOOK OF HAIRSTYLIST : ヘアスタイリストのキャリアブック | author=田中房五郎 | publisher=幻冬舎メディアコンサルティング
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=マンガでわかる大人も知らない!?生きものの実は… | author=下戸猩猩 | publisher=文響社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=工藤メモ : 「変化に気づく、人を動かす」最強の習慣 | author=工藤公康 | publisher=日本実業出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=現代商法入門 第12版 | author=近藤光男 | publisher=有斐閣
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=南相馬少年野球団 : フクシマ3・11から2年間の記録 | author=岡邦行 | publisher=ビジネス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=裏オプ : JKビジネスを天国と呼ぶ"女子高生"12人の生告白 | author=高木瑞穂 | publisher=大洋図書
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=山田くんとLv999の恋をする 7 | author=ましろ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=陰の実力者になりたくて! 15 | author=坂野杏梨 漫画, 逢沢大介 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=クラスの大嫌いな女子と結婚することになった。 3 | author=天乃聖樹 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=グラン&グルメ : 器用貧乏な転生勇者が始める辺境スローライフ 2 | author=えりまし圭多 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=エンプレスエイジ : 闇社会の主役は我々だ! 4 | author=せらみかる | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=鍔鳴の太刀 : ゴブリンスレイヤー外伝2 7 | author=蝸牛くも | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=人間本性を哲学する : 生得主義と経験主義の論争史 | author=次田瞬 | publisher=青土社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=父を語る 柳田国男と南方熊楠 | author=谷川健一 | publisher=冨山房インターナショナル
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=あと伸びする子はこんな家で育つ | author=高濱正伸, 相澤樹 | publisher=大和書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=地方でひとりで起業する! : 「オープンマインド式ウェブ集客術」×「ランチェスター接客術」の経営戦略 | author=嬉野敏彦 | publisher=スタンダーズ・プレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=THE CAREER BOOK OF HAIRSTYLIST : ヘアスタイリストのキャリアブック | author=田中房五郎 | publisher=幻冬舎メディアコンサルティング
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=マンガでわかる大人も知らない!?生きものの実は… | author=下戸猩猩 | publisher=文響社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=工藤メモ : 「変化に気づく、人を動かす」最強の習慣 | author=工藤公康 | publisher=日本実業出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=現代商法入門 第12版 | author=近藤光男 | publisher=有斐閣
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=南相馬少年野球団 : フクシマ3・11から2年間の記録 | author=岡邦行 | publisher=ビジネス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=裏オプ : JKビジネスを天国と呼ぶ"女子高生"12人の生告白 | author=高木瑞穂 | publisher=大洋図書
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=山田くんとLv999の恋をする 7 | author=ましろ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=陰の実力者になりたくて! 15 | author=坂野杏梨 漫画, 逢沢大介 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=クラスの大嫌いな女子と結婚することになった。 3 | author=天乃聖樹 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=グラン&グルメ : 器用貧乏な転生勇者が始める辺境スローライフ 2 | author=えりまし圭多 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0002_Color.png | title=エンプレスエイジ : 闇社会の主役は我々だ! 4 | author=せらみかる | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=宇宙兄弟 2 | author=小山宙哉 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=宇宙兄弟 5 | author=小山宙哉 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=ショットとは何か 実践編 | author=蓮實重彥 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=だから殺し屋は小説を書けない。 : Pen and Knife are Incompatible | author=岡崎隼人 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=パラレルパラダイス 26 | author=岡本倫 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=ウインドアイ | author=ブライアン・エヴンソン 著, 柴田元幸 訳 | publisher=新潮社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=村山龍平 : 新聞紙は以て江湖の輿論を載するものなり | author=早房長治 | publisher=ミネルヴァ書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=パリの空の下で、息子とぼくの3000日 | author=辻仁成 | publisher=マガジンハウス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=小説如月小春前夜 | author=伴剛峰 | publisher=言視舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=パワースポットのつくりかた : あなたの空間が聖地になる | author=上田サトシ | publisher=フォレスト出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=その笑顔好きじゃない 6 | author=駄犬ひろ | publisher=アイエムエー
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=陰の実力者になりたくて! 16 | author=坂野杏梨 漫画, 逢沢大介 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=陰の実力者になりたくて! 16 | author=坂野杏梨 漫画, 逢沢大介 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0003_Color.png | title=マンガ大地の子 2 | author=山崎豊子 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0003_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0003_Color.png | title=宇宙兄弟 2 | author=小山宙哉 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0003_Color.png | title=宇宙兄弟 5 | author=小山宙哉 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0003_Color.png | title=ショットとは何か 実践編 | author=蓮實重彥 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0003_Color.png | title=だから殺し屋は小説を書けない。 : Pen and Knife are Incompatible | author=岡崎隼人 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0003_Color.png | title=パラレルパラダイス 26 | author=岡本倫 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0003_Color.png | title=ウインドアイ | author=ブライアン・エヴンソン 著, 柴田元幸 訳 | publisher=新潮社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0003_Color.png | title=村山龍平 : 新聞紙は以て江湖の輿論を載するものなり | author=早房長治 | publisher=ミネルヴァ書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0003_Color.png | title=パリの空の下で、息子とぼくの3000日 | author=辻仁成 | publisher=マガジンハウス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0003_Color.png | title=小説如月小春前夜 | author=伴剛峰 | publisher=言視舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0003_Color.png | title=パワースポットのつくりかた : あなたの空間が聖地になる | author=上田サトシ | publisher=フォレスト出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0003_Color.png | title=その笑顔好きじゃない 6 | author=駄犬ひろ | publisher=アイエムエー
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0003_Color.png | title=陰の実力者になりたくて! 16 | author=坂野杏梨 漫画, 逢沢大介 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0003_Color.png | title=陰の実力者になりたくて! 16 | author=坂野杏梨 漫画, 逢沢大介 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0003_Color.png | title=マンガ大地の子 2 | author=山崎豊子 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=街道をゆく 13 | author=司馬遼太郎 | publisher=朝日新聞出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=リコリス・リコイル 3 | author=Spider Lily | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=文豪ストレイドッグス太宰、中也、十五歳 4 | author=朝霧カフカ 原作, 星河シワス 漫画 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=文豪ストレイドッグス太宰、中也、十五歳 4 | author=朝霧カフカ 原作, 星河シワス 漫画 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=ロシア宇宙主義全史 : 神化思想からトランスヒューマニズム・人新世へ | author=乗松亨平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=虫と仕事がしたい! | author=丸山宗利, 柳澤静磨 | publisher=河出書房新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=「ごめんなさい」の練習 | author=林健太郎 | publisher=PHP研究所
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=「ごめんなさい」の練習 | author=林健太郎 | publisher=PHP研究所
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=風魔の小次郎 : 究極最終版 2 | author=車田正美 | publisher=小学館クリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=三国志 第19巻 | author=横山光輝 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=三国志 第19巻 | author=横山光輝 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=婚約破棄された『空気』な私、成り上がりの旦那様に嫁ぎました。 2 | author=まえばる蒔乃 | publisher=マッグガーデン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=婚約破棄された『空気』な私、成り上がりの旦那様に嫁ぎました。 2 | author=まえばる蒔乃 | publisher=マッグガーデン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=婚約破棄された『空気』な私、成り上がりの旦那様に嫁ぎました。 2 | author=まえばる蒔乃 | publisher=マッグガーデン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=婚約破棄された『空気』な私、成り上がりの旦那様に嫁ぎました。 2 | author=まえばる蒔乃 | publisher=マッグガーデン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=婚約破棄された『空気』な私、成り上がりの旦那様に嫁ぎました。 2 | author=まえばる蒔乃 | publisher=マッグガーデン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=黎明の空 | author=大澤俊作 | publisher=郁朋社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=イジワルシークと寵姫契約しちゃいます!! 2 | author=めぐみけい | publisher=宙出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0004_Color.png | title=無慈悲な女王は夜に囁く | author=蓮見桃衣 | publisher=ソニー・マガジンズ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=街道をゆく 13 | author=司馬遼太郎 | publisher=朝日新聞出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=リコリス・リコイル 3 | author=Spider Lily | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=文豪ストレイドッグス太宰、中也、十五歳 4 | author=朝霧カフカ 原作, 星河シワス 漫画 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=文豪ストレイドッグス太宰、中也、十五歳 4 | author=朝霧カフカ 原作, 星河シワス 漫画 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=ロシア宇宙主義全史 : 神化思想からトランスヒューマニズム・人新世へ | author=乗松亨平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=虫と仕事がしたい! | author=丸山宗利, 柳澤静磨 | publisher=河出書房新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=「ごめんなさい」の練習 | author=林健太郎 | publisher=PHP研究所
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=「ごめんなさい」の練習 | author=林健太郎 | publisher=PHP研究所
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=風魔の小次郎 : 究極最終版 2 | author=車田正美 | publisher=小学館クリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=三国志 第19巻 | author=横山光輝 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=三国志 第19巻 | author=横山光輝 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=婚約破棄された『空気』な私、成り上がりの旦那様に嫁ぎました。 2 | author=まえばる蒔乃 | publisher=マッグガーデン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=婚約破棄された『空気』な私、成り上がりの旦那様に嫁ぎました。 2 | author=まえばる蒔乃 | publisher=マッグガーデン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=婚約破棄された『空気』な私、成り上がりの旦那様に嫁ぎました。 2 | author=まえばる蒔乃 | publisher=マッグガーデン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=婚約破棄された『空気』な私、成り上がりの旦那様に嫁ぎました。 2 | author=まえばる蒔乃 | publisher=マッグガーデン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=婚約破棄された『空気』な私、成り上がりの旦那様に嫁ぎました。 2 | author=まえばる蒔乃 | publisher=マッグガーデン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=黎明の空 | author=大澤俊作 | publisher=郁朋社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=イジワルシークと寵姫契約しちゃいます!! 2 | author=めぐみけい | publisher=宙出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=無慈悲な女王は夜に囁く | author=蓮見桃衣 | publisher=ソニー・マガジンズ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=普天を我が手に 第1部 | author=奥田英朗 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=手話通訳者になろう | author=木村晴美, 岡典栄 | publisher=白水社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=翻訳 : 訳すことのストラテジー | author=マシュー・レイノルズ 著, 秋草俊一郎 訳 | publisher=白水社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=ビジャの女王 5 | author=森秀樹 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=ビジャの女王 5 | author=森秀樹 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=正直不動産 16 | author=大谷アキラ | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=笑うカドにはお稲荷さん 1 | author=人生負組 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=人間苦の解放宣言 : 生長の家練成の功徳の秘密 新版 | author=谷口雅春 | publisher=日本教文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=縁側から庭へ : フランスからの京都回顧録 | author=エマニュエル・マレス | publisher=あいり出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=世界が決壊するまえに言葉を紡ぐ : 中島岳志対談集 | author=中島岳志, 星野智幸, 大澤信亮, 重松清, 開沼博 | publisher=金曜日
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=元ギルド職員、孤児院を開く : スキル〈覚醒鑑定〉で生徒たちの才能開花、ついでに自分もレベルアップ!? | author=和成ソウイチ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=きらら町ノスタルジア | author=基たつき | publisher=幻冬舍
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=いたるところに青山あり : 里山歩きで健康づくり | author=赤石五郎 | publisher=文芸社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=これがわたしの旦那さま 2 | author=市尾彩佳 | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=ダンジョン飯 12 | author=九井諒子 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0005_Color.png | title=ドラえもんの小倉百人一首 改訂新版 | author=久保田淳 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0005_Color.png | title=普天を我が手に 第1部 | author=奥田英朗 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0005_Color.png | title=手話通訳者になろう | author=木村晴美, 岡典栄 | publisher=白水社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0005_Color.png | title=翻訳 : 訳すことのストラテジー | author=マシュー・レイノルズ 著, 秋草俊一郎 訳 | publisher=白水社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0005_Color.png | title=ビジャの女王 5 | author=森秀樹 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0005_Color.png | title=ビジャの女王 5 | author=森秀樹 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0005_Color.png | title=正直不動産 16 | author=大谷アキラ | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0005_Color.png | title=笑うカドにはお稲荷さん 1 | author=人生負組 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0005_Color.png | title=人間苦の解放宣言 : 生長の家練成の功徳の秘密 新版 | author=谷口雅春 | publisher=日本教文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0005_Color.png | title=縁側から庭へ : フランスからの京都回顧録 | author=エマニュエル・マレス | publisher=あいり出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0005_Color.png | title=世界が決壊するまえに言葉を紡ぐ : 中島岳志対談集 | author=中島岳志, 星野智幸, 大澤信亮, 重松清, 開沼博 | publisher=金曜日
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0005_Color.png | title=元ギルド職員、孤児院を開く : スキル〈覚醒鑑定〉で生徒たちの才能開花、ついでに自分もレベルアップ!? | author=和成ソウイチ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0005_Color.png | title=きらら町ノスタルジア | author=基たつき | publisher=幻冬舍
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0005_Color.png | title=いたるところに青山あり : 里山歩きで健康づくり | author=赤石五郎 | publisher=文芸社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0005_Color.png | title=これがわたしの旦那さま 2 | author=市尾彩佳 | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0005_Color.png | title=ダンジョン飯 12 | author=九井諒子 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0005_Color.png | title=ドラえもんの小倉百人一首 改訂新版 | author=久保田淳 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=ひとりごと英会話フレーズ集 : つぶやくだけで上達する | author=Sakura English | publisher=三才ブックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=幼馴染だけど性的に好きです。 | author=佐久本あゆ | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=マッドのイカれた青春 | author=実石沙枝子 | publisher=祥伝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=やるな!「四毒」 : 信じた人は早死にする。 | author=船瀬俊介 | publisher=興陽館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=幼女信長とシスター光秀 : 異世界でも邪教団を炎上させる | author=春日みかげ | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=幼女信長とシスター光秀 : 異世界でも邪教団を炎上させる | author=春日みかげ | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=幼女信長とシスター光秀 : 異世界でも邪教団を炎上させる | author=春日みかげ | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=幼女信長とシスター光秀 : 異世界でも邪教団を炎上させる | author=春日みかげ | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=幼女信長とシスター光秀 : 異世界でも邪教団を炎上させる | author=春日みかげ | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=H博士の男体科学研究所 : マウスちゃんと5人の科学者 | author=上田夜壱 | publisher=MUGENUP
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=雨夜の月 4 | author=くずしろ | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=僕とジャニーズ | author=本橋信宏 | publisher=イースト・プレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=すぐ勝てる!矢倉崩し | author=中川大輔 | publisher=マイナビ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=創られてゆくいのち : 精神的いのち考 : 大自然の申し子人間の授かった精神的いのちをどう整えていくか | author=青山巖豪 | publisher=幻冬舎メディアコンサルティング
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=深夜ポンコツ | author=鈴木圭介 | publisher=左右社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=ナックルナックル 2 | author=山岸汰誠 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=禁断のパシオン | author=宗真仁子 | publisher=心交社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=セックス&ダンジョン!! 8 | author=佐原玄清 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=とある科学の超電磁砲 (レールガン) : とある魔術の禁書目録外伝 7 | author=鎌池和馬 | publisher=アスキー・メディアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=とある科学の超電磁砲 (レールガン) : とある魔術の禁書目録外伝 7 | author=鎌池和馬 | publisher=アスキー・メディアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=ひとりごと英会話フレーズ集 : つぶやくだけで上達する | author=Sakura English | publisher=三才ブックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=幼馴染だけど性的に好きです。 | author=佐久本あゆ | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=マッドのイカれた青春 | author=実石沙枝子 | publisher=祥伝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=やるな!「四毒」 : 信じた人は早死にする。 | author=船瀬俊介 | publisher=興陽館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=幼女信長とシスター光秀 : 異世界でも邪教団を炎上させる | author=春日みかげ | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=幼女信長とシスター光秀 : 異世界でも邪教団を炎上させる | author=春日みかげ | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=幼女信長とシスター光秀 : 異世界でも邪教団を炎上させる | author=春日みかげ | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=幼女信長とシスター光秀 : 異世界でも邪教団を炎上させる | author=春日みかげ | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=幼女信長とシスター光秀 : 異世界でも邪教団を炎上させる | author=春日みかげ | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=H博士の男体科学研究所 : マウスちゃんと5人の科学者 | author=上田夜壱 | publisher=MUGENUP
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=雨夜の月 4 | author=くずしろ | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=僕とジャニーズ | author=本橋信宏 | publisher=イースト・プレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=すぐ勝てる!矢倉崩し | author=中川大輔 | publisher=マイナビ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=創られてゆくいのち : 精神的いのち考 : 大自然の申し子人間の授かった精神的いのちをどう整えていくか | author=青山巖豪 | publisher=幻冬舎メディアコンサルティング
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=深夜ポンコツ | author=鈴木圭介 | publisher=左右社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=ナックルナックル 2 | author=山岸汰誠 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=禁断のパシオン | author=宗真仁子 | publisher=心交社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=セックス&ダンジョン!! 8 | author=佐原玄清 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=とある科学の超電磁砲 (レールガン) : とある魔術の禁書目録外伝 7 | author=鎌池和馬 | publisher=アスキー・メディアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0006_Color.png | title=とある科学の超電磁砲 (レールガン) : とある魔術の禁書目録外伝 7 | author=鎌池和馬 | publisher=アスキー・メディアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=司馬遼太郎全集 30 | author=司馬遼太郎 | publisher=文芸春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=昭和天皇・終戦の詔書 | author=未知 | publisher=展転社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=天官賜福 4 | author=墨香銅臭 著, 鄭穎馨 訳 | publisher=フロンティアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=天官賜福 4 | author=墨香銅臭 著, 鄭穎馨 訳 | publisher=フロンティアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=婚約破棄され捨てられるらしいので、軍人令嬢はじめます 1 | author=宇海みづ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=婚約破棄され捨てられるらしいので、軍人令嬢はじめます 1 | author=宇海みづ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=婚約破棄され捨てられるらしいので、軍人令嬢はじめます 1 | author=宇海みづ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=就職四季報 企業研究・インターンシップ版 | author=東洋経済新報社 | publisher=東洋経済新報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=就職四季報 企業研究・インターンシップ版 | author=東洋経済新報社 | publisher=東洋経済新報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=「幼馴染はもうやめた。」マッサージの指がナカまで深く… | author=ヤナトミ | publisher=彗星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=初心者の素朴な疑問に答えたサッカー観戦Q&A | author=西部謙司 | publisher=内外出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=Kubernetesポケットリファレンス | author=岡本隆史, 佐藤聖規, 岩成祐樹, 正野勇嗣, 村上大河 | publisher=技術評論社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=212 : 林和希エッセイ | author=林和希 | publisher=宝島社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=未来の記憶 : 菅江真澄同行 | author=安水稔和 | publisher=編集工房ノア
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=発達障害を子どもの特徴と考え新しいかかわり方を見つけていく本 | author=子育て応援ラボ | publisher=池田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=ひらやすみ 3 | author=真造圭伍 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=股間無双～嫌われ勇者は魔族に愛される～ 4 | author=ジブロー 原作, 脇道それる 漫画 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0007_Color.png | title=不遇職〈鑑定士〉が実は最強だった : 奈落で鍛えた最強の〈神眼〉で無双する 14 | author=藤モロホシ 漫画, 茨木野 原作 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=司馬遼太郎全集 30 | author=司馬遼太郎 | publisher=文芸春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=昭和天皇・終戦の詔書 | author=未知 | publisher=展転社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=天官賜福 4 | author=墨香銅臭 著, 鄭穎馨 訳 | publisher=フロンティアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=天官賜福 4 | author=墨香銅臭 著, 鄭穎馨 訳 | publisher=フロンティアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=婚約破棄され捨てられるらしいので、軍人令嬢はじめます 1 | author=宇海みづ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=婚約破棄され捨てられるらしいので、軍人令嬢はじめます 1 | author=宇海みづ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=婚約破棄され捨てられるらしいので、軍人令嬢はじめます 1 | author=宇海みづ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=就職四季報 企業研究・インターンシップ版 | author=東洋経済新報社 | publisher=東洋経済新報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=就職四季報 企業研究・インターンシップ版 | author=東洋経済新報社 | publisher=東洋経済新報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=「幼馴染はもうやめた。」マッサージの指がナカまで深く… | author=ヤナトミ | publisher=彗星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=初心者の素朴な疑問に答えたサッカー観戦Q&A | author=西部謙司 | publisher=内外出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=Kubernetesポケットリファレンス | author=岡本隆史, 佐藤聖規, 岩成祐樹, 正野勇嗣, 村上大河 | publisher=技術評論社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=212 : 林和希エッセイ | author=林和希 | publisher=宝島社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=未来の記憶 : 菅江真澄同行 | author=安水稔和 | publisher=編集工房ノア
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=発達障害を子どもの特徴と考え新しいかかわり方を見つけていく本 | author=子育て応援ラボ | publisher=池田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=ひらやすみ 3 | author=真造圭伍 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=股間無双～嫌われ勇者は魔族に愛される～ 4 | author=ジブロー 原作, 脇道それる 漫画 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0007_Color.png | title=不遇職〈鑑定士〉が実は最強だった : 奈落で鍛えた最強の〈神眼〉で無双する 14 | author=藤モロホシ 漫画, 茨木野 原作 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=セックス&ダンジョン!! 9 | author=佐原玄清 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=アストラル・バディ : とある科学の超電磁砲外伝 4 | author=鎌池和馬 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=ダセェと言われた令嬢の華麗なる変身 Volume 4 | author=甘海老りこ | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=アイツの大本命 13 | author=田中鈴木 | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=コスメティック・プレイラバー 3 | author=楢島さち | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=コスメティック・プレイラバー 3 | author=楢島さち | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=コスメティック・プレイラバー 3 | author=楢島さち | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=13 歳からの戦争学 | author=小川和久 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=13 歳からの戦争学 | author=小川和久 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=トビウオが飛ぶとき : 「舞いあがれ!」アンソロジー | author=桑原亮子 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=トビウオが飛ぶとき : 「舞いあがれ!」アンソロジー | author=桑原亮子 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=愛が重い婚約者に淫らにイカされちゃうアンソロジー : ナカまで蕩けて満たされる | author=未知 | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=月と星座 : 夜空への誘い | author=山下美樹 文, WILLこども知育研究所 | publisher=金の星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=月と星座 : 夜空への誘い | author=山下美樹 文, WILLこども知育研究所 | publisher=金の星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=進化する全身落語家 : 時代と芸を斬る超絶まくら集 | author=立川志らく | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=スイートハート・トリガー 3 | author=ニャンニャ | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=地縛少年花子くん 20 | author=あいだい | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=「当たり前」を極める人だけがビジネスチャンスをつかむ : アサヒビール出身ベンチャーmitoriz創業者の流儀 | author=木名瀬博 | publisher=プレジデント社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=ビジネスエリートへのキャリア戦略 : 戦略コンサルタント、外資系エグゼクティブ、起業家が実践した | author=渡辺秀和 | publisher=ダイヤモンド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0008_Color.png | title=封印された国家プロジェクト : 壮絶な失敗・中止となった計画の数々 | author=歴史ミステリー研究会 | publisher=彩図社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=セックス&ダンジョン!! 9 | author=佐原玄清 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=アストラル・バディ : とある科学の超電磁砲外伝 4 | author=鎌池和馬 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=ダセェと言われた令嬢の華麗なる変身 Volume 4 | author=甘海老りこ | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=アイツの大本命 13 | author=田中鈴木 | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=コスメティック・プレイラバー 3 | author=楢島さち | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=コスメティック・プレイラバー 3 | author=楢島さち | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=コスメティック・プレイラバー 3 | author=楢島さち | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=13 歳からの戦争学 | author=小川和久 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=13 歳からの戦争学 | author=小川和久 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=トビウオが飛ぶとき : 「舞いあがれ!」アンソロジー | author=桑原亮子 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=トビウオが飛ぶとき : 「舞いあがれ!」アンソロジー | author=桑原亮子 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=愛が重い婚約者に淫らにイカされちゃうアンソロジー : ナカまで蕩けて満たされる | author=未知 | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=月と星座 : 夜空への誘い | author=山下美樹 文, WILLこども知育研究所 | publisher=金の星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=月と星座 : 夜空への誘い | author=山下美樹 文, WILLこども知育研究所 | publisher=金の星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=進化する全身落語家 : 時代と芸を斬る超絶まくら集 | author=立川志らく | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=スイートハート・トリガー 3 | author=ニャンニャ | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=地縛少年花子くん 20 | author=あいだい | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=「当たり前」を極める人だけがビジネスチャンスをつかむ : アサヒビール出身ベンチャーmitoriz創業者の流儀 | author=木名瀬博 | publisher=プレジデント社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=ビジネスエリートへのキャリア戦略 : 戦略コンサルタント、外資系エグゼクティブ、起業家が実践した | author=渡辺秀和 | publisher=ダイヤモンド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=封印された国家プロジェクト : 壮絶な失敗・中止となった計画の数々 | author=歴史ミステリー研究会 | publisher=彩図社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=聖なる乙女と秘めごとを 1 | author=閃凡人 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=となりの黒川さん 2 | author=伊藤京介 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=甘蔓情話 | author=山本一力 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=甘蔓情話 | author=山本一力 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ニュートン先生の確率講義 : 知識ゼロから楽しく学べる! | author=倉田博史 | publisher=ニュートンプレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ニュートン先生の確率講義 : 知識ゼロから楽しく学べる! | author=倉田博史 | publisher=ニュートンプレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ニュートン先生の確率講義 : 知識ゼロから楽しく学べる! | author=倉田博史 | publisher=ニュートンプレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=剣客商売 43 | author=大島やすいち, 池波正太郎 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ゴルゴ13 : special selection : ゴルゴ13を探せ!! | author=さいとう・たかを | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=若返りホルモン「テストステロン」を高める食生活 : 人気料理人の最強レシピ付き | author=堀江重郎, 内田奈々 | publisher=さくら舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=若返りホルモン「テストステロン」を高める食生活 : 人気料理人の最強レシピ付き | author=堀江重郎, 内田奈々 | publisher=さくら舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=脱ネット・スマホ中毒 : 炎上・犯罪に巻き込まれない!SNS時代を生き抜く最新護身術 Ver.2.0 | author=遠藤美季 | publisher=誠文堂新光社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ウィズ・セイビア-救世主とともに- : 宇宙存在ヤイドロンのメッセージ | author=大川隆法 | publisher=幸福の科学出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=モチベーション・アップドリル : 仕事も生活もいきいきと | author=菊入みゆき | publisher=日科技連出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=販売員が壁にぶつかったら読む本 | author=豊島定生 | publisher=同文舘出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=うちの犬が子ネコ拾いました。 3 | author=竜山さゆり | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=宇宙戦艦ヤマト2199 4 | author=むらかわみちお | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ニッターズハイ! 2 | author=猫田ゆかり | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ニッターズハイ! 2 | author=猫田ゆかり | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ニッターズハイ! 2 | author=猫田ゆかり | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ガラスの靴 上 | author=カン・ウンギョン 脚本, 中山治美 著 | publisher=キネマ旬報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=聖なる乙女と秘めごとを 1 | author=閃凡人 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=となりの黒川さん 2 | author=伊藤京介 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=甘蔓情話 | author=山本一力 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=甘蔓情話 | author=山本一力 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=ニュートン先生の確率講義 : 知識ゼロから楽しく学べる! | author=倉田博史 | publisher=ニュートンプレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=ニュートン先生の確率講義 : 知識ゼロから楽しく学べる! | author=倉田博史 | publisher=ニュートンプレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=ニュートン先生の確率講義 : 知識ゼロから楽しく学べる! | author=倉田博史 | publisher=ニュートンプレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=剣客商売 43 | author=大島やすいち, 池波正太郎 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=ゴルゴ13 : special selection : ゴルゴ13を探せ!! | author=さいとう・たかを | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=若返りホルモン「テストステロン」を高める食生活 : 人気料理人の最強レシピ付き | author=堀江重郎, 内田奈々 | publisher=さくら舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=若返りホルモン「テストステロン」を高める食生活 : 人気料理人の最強レシピ付き | author=堀江重郎, 内田奈々 | publisher=さくら舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=脱ネット・スマホ中毒 : 炎上・犯罪に巻き込まれない!SNS時代を生き抜く最新護身術 Ver.2.0 | author=遠藤美季 | publisher=誠文堂新光社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=ウィズ・セイビア-救世主とともに- : 宇宙存在ヤイドロンのメッセージ | author=大川隆法 | publisher=幸福の科学出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=モチベーション・アップドリル : 仕事も生活もいきいきと | author=菊入みゆき | publisher=日科技連出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=販売員が壁にぶつかったら読む本 | author=豊島定生 | publisher=同文舘出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=うちの犬が子ネコ拾いました。 3 | author=竜山さゆり | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=宇宙戦艦ヤマト2199 4 | author=むらかわみちお | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=ニッターズハイ! 2 | author=猫田ゆかり | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=ニッターズハイ! 2 | author=猫田ゆかり | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=ニッターズハイ! 2 | author=猫田ゆかり | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0009_Color.png | title=ガラスの靴 上 | author=カン・ウンギョン 脚本, 中山治美 著 | publisher=キネマ旬報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=インベスターZ 17 | author=三田紀房 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=3分待ってむぎ先輩 1 | author=七路ゆうき | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=3分待ってむぎ先輩 1 | author=七路ゆうき | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=米蔵夫婦のレシピ帳 2 | author=片山ユキヲ | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=チチチチ : A Girl and Life to Live…Enormous Breast Paradise 8 | author=クール教信者 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=甘蔓情話 | author=山本一力 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=コロナの世界を照らす 50 のやさしい物語 | author=片野優, 須貝典子 | publisher=宝島社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=最強勇者パーティーは愛が知りたい 02 | author=山田肌襦袢 | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=ジャガーくんとナマケモノくんのゆるふわ婚活 | author=まつぼっくり | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=ジャガーくんとナマケモノくんのゆるふわ婚活 | author=まつぼっくり | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=大学生に衝撃と感動を与えた「カントの道徳」講義録 | author=夏目研一 | publisher=致知出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=大学生に衝撃と感動を与えた「カントの道徳」講義録 | author=夏目研一 | publisher=致知出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=ビジャの女王 5 | author=森秀樹 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=勇者のクズ 7 | author=ナカシマ723 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=勇者のクズ 7 | author=ナカシマ723 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=サイゴンの火焔樹 : もうひとつのベトナム戦争 | author=牧久 | publisher=ウェッジ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=高い保険のすすめ : わかると怖い「安さ」のカラクリ | author=久保田稔 | publisher=PHPエディターズ・グループ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=教養として読んでおきたい「十七条憲法」 | author=永﨑孝文 | publisher=致知出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0010_Color.png | title=君には届かない。 6 | author=みか | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=インベスターZ 17 | author=三田紀房 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=3分待ってむぎ先輩 1 | author=七路ゆうき | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=3分待ってむぎ先輩 1 | author=七路ゆうき | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=米蔵夫婦のレシピ帳 2 | author=片山ユキヲ | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=チチチチ : A Girl and Life to Live…Enormous Breast Paradise 8 | author=クール教信者 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=甘蔓情話 | author=山本一力 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=コロナの世界を照らす 50 のやさしい物語 | author=片野優, 須貝典子 | publisher=宝島社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=最強勇者パーティーは愛が知りたい 02 | author=山田肌襦袢 | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=ジャガーくんとナマケモノくんのゆるふわ婚活 | author=まつぼっくり | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=ジャガーくんとナマケモノくんのゆるふわ婚活 | author=まつぼっくり | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=大学生に衝撃と感動を与えた「カントの道徳」講義録 | author=夏目研一 | publisher=致知出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=大学生に衝撃と感動を与えた「カントの道徳」講義録 | author=夏目研一 | publisher=致知出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=ビジャの女王 5 | author=森秀樹 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=勇者のクズ 7 | author=ナカシマ723 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=勇者のクズ 7 | author=ナカシマ723 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=サイゴンの火焔樹 : もうひとつのベトナム戦争 | author=牧久 | publisher=ウェッジ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=高い保険のすすめ : わかると怖い「安さ」のカラクリ | author=久保田稔 | publisher=PHPエディターズ・グループ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=教養として読んでおきたい「十七条憲法」 | author=永﨑孝文 | publisher=致知出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=君には届かない。 6 | author=みか | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=マーフィー100の成功法則 新装版 | author=大島淳一 | publisher=産業能率大学出版部
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=高嶺の花扱いされる悪役令嬢ですが、本音はめちゃくちゃ恋したい 1 | author=不明来栖千依 原作, 炬とうや 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=高嶺の花扱いされる悪役令嬢ですが、本音はめちゃくちゃ恋したい 1 | author=不明来栖千依 原作, 炬とうや 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=歩山録 | author=上出遼平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=歩山録 | author=上出遼平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=歩山録 | author=上出遼平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=歩山録 | author=上出遼平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=脳と古事記17神 : 7形象の縦ベンゼンと横ベンゼンで捉えた | author=三角大慈 | publisher=ヒカルランド
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=明日ちゃんのセーラー服 6 | author=博 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=明日ちゃんのセーラー服 6 | author=博 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=明日ちゃんのセーラー服 6 | author=博 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=新サクラ大戦the Novel : 緋桜のころ | author=広井王子 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=となりの爬虫類くん 1 | author=山本まと | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=仁心堂の天使たち : 私が看護師を目指すわけ | author=今井敦志 | publisher=青山ライフ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=転生したらドラゴンの卵だった : 最強以外目指さねぇ 1 | author=猫子 | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=恋文と13歳の女優 7 | author=じやが | publisher=芳文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=魔法使いロゼの佐渡ライフ 5 | author=おみなえし | publisher=芳文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=愛の温度でとかしたい | author=Hiカロリー | publisher=コアマガジン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=愛の温度でとかしたい | author=Hiカロリー | publisher=コアマガジン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260406151042.jpg | title=子どもの読解力が伸びる本の読み方 : 難読症を克服した脳科学者が教える | author=加藤俊徳 | publisher=大和書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=「忘れられないあの人」になる小さな習慣 : TOP OF TOPの営業マンはこれをしていた | author=山内誠治 | publisher=かんき出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=「忘れられないあの人」になる小さな習慣 : TOP OF TOPの営業マンはこれをしていた | author=山内誠治 | publisher=かんき出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=七ツ下がりの女たち | author=志川節子 | publisher=朝日新聞出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=七ツ下がりの女たち | author=志川節子 | publisher=朝日新聞出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=初恋を処する方法 | author=ウノハナ | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=シュタイナー〈アカシック・レコード〉の本質 : 「記録」ではない、「創造」こそがアカシックの真の姿だった! | author=板野肯三 | publisher=ヒカルランド
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=新聞記者人生 : 面白きこともなき世をおもしろく | author=鶴岡憲一 | publisher=花伝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=ルポ薬漬け : 医療とビジネスの罠 | author=山岡淳一郎 | publisher=地平社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=リフォームの爆発 | author=町田康 | publisher=幻冬舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=お金原論 : 30代で知っておきたい「お金の知性」の高め方 | author=泉正人 | publisher=東洋経済新報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=読解レヴィ=ストロース | author=出口顯 | publisher=青弓社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=糖尿病と共に生きる : 糖尿病患者さんの体験集 | author=飯塚陽子 | publisher=日本医学出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=揺るがない人のマインド・ビルディング : 異分野のプロに学ぶ仕事のヒント83 | author=額宮良紀, 鈴木憲 | publisher=英治出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=徳と忠治 : 戯曲 | author=平林卓郎 | publisher=文化書房博文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=徳と忠治 : 戯曲 | author=平林卓郎 | publisher=文化書房博文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=徳と忠治 : 戯曲 | author=平林卓郎 | publisher=文化書房博文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=徳と忠治 : 戯曲 | author=平林卓郎 | publisher=文化書房博文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=ノブリス・レプリカ : 元"貴族殺し"の傭兵少年、学園都市に嫌々入学させられる 2 | author=アマサカナタ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=実力主義に拾われた鑑定士 : 奴隷扱いだった母国を捨てて、敵国の英雄はじめました 1 | author=薄味メロン | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=実力主義に拾われた鑑定士 : 奴隷扱いだった母国を捨てて、敵国の英雄はじめました 1 | author=薄味メロン | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=腐男子の俺が陽キャ幼馴染に迫られてる件 | author=雪潮にぎり | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=図解でカンタン!中学英単語は7日間でやり直せる。 | author=澤井康佑 | publisher=学研プラス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=人脈につながるマナーの常識 | author=櫻井秀勲 | publisher=きずな出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=彼の心と胃袋をつかむ「愛されめし」で、幸せな結婚を引き寄せる! | author=青木ユミ | publisher=きずな出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=AIで加速する!起業の教科書 | author=加納敏彦 | publisher=きずな出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=勝手な夢を押しつける親を憎む優等生と、東大は無理とバカにされた学年ビリが、現役合格した話 | author=坪田信貴 | publisher=サンマーク出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=チチチチ : A Girl and Life to Live…Enormous Breast Paradise 8 | author=クール教信者 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=物語の黒幕に転生して 1 | author=結城涼 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=物語の黒幕に転生して 1 | author=結城涼 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=物語の黒幕に転生して 1 | author=結城涼 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=10DANCE 1 | author=井上佐藤 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=10DANCE 1 | author=井上佐藤 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=新フリテンくん 10 | author=植田まさし | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=新フリテンくん 10 | author=植田まさし | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=成仏するにはまだ早い! 1 | author=飴色みそ | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=望まぬ不死の冒険者 8 | author=丘野優 | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=ワールド・ティーチャー : 異世界式教育エージェント 13 | author=吉乃そら 漫画, ネコ光一 原作 | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=ワールド・ティーチャー : 異世界式教育エージェント 13 | author=吉乃そら 漫画, ネコ光一 原作 | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=はじめてのギャル 10 | author=植野メグル | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=令和における経営の魅力と課題 | author=水野浩児 編, 池内博一 [ほか] 著 | publisher=追手門学院大学出版会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=猫の手だって役に立つ 2 | author=NOBEL | publisher=星海社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144602.jpg | title=使える哲学 : 私たちを駆り立てる五つの欲望はどこから来たのか | author=荒谷大輔 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=優しいあなたを守る方法 3 | author=Han yujeong | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=優しいあなたを守る方法 3 | author=Han yujeong | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=引きこもり令嬢は話のわかる聖獣番 8 | author=大庭そと コミック, 山田桐子 | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=αの花嫁 : 共鳴恋情 1 | author=岩本薫 | publisher=大洋図書
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=合気の答え : 不思議なワザが解剖学や力学でわかる! | author=岡本眞 | publisher=BABジャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=合気の答え : 不思議なワザが解剖学や力学でわかる! | author=岡本眞 | publisher=BABジャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=S.O.V : サンオブバイオレンス 2 | author=NUMBER8 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=S.O.V : サンオブバイオレンス 2 | author=NUMBER8 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=S.O.V : サンオブバイオレンス 2 | author=NUMBER8 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=S.O.V : サンオブバイオレンス 2 | author=NUMBER8 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=黒田官兵衛 : 小説集 | author=末國善己 | publisher=作品社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=エリートたちの反撃 : ドイツ新右翼の誕生と再生 | author=フォルカー・ヴァイス 著, 佐藤公紀 訳 | publisher=新泉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=あなただけの「豊かな人生」のつくり方 : 充実した人生は人間関係の改善から始まる | author=上倉妙 | publisher=セルバ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=図解いちばんやさしい地政学の本 | author=沢辺有司 | publisher=彩図社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=愛の使者は突然に | author=スカーレット・ウィルソン 原作, 星野正美 著 | publisher=ハーパーコリンズ・ジャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=愛の使者は突然に | author=スカーレット・ウィルソン 原作, 星野正美 著 | publisher=ハーパーコリンズ・ジャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=ギルドのチートな受付嬢 1 | author=八月明久 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=悪役令嬢は隣国の王太子に溺愛される 8 | author=ぷにちゃん | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=悪役令嬢は隣国の王太子に溺愛される 8 | author=ぷにちゃん | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=悪役令嬢に転生した私と悪役王子に転生した俺 3 | author=秋作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144623.jpg | title=悪役令嬢に転生した私と悪役王子に転生した俺 3 | author=秋作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=クラスの大嫌いな女子と結婚することになった。 5 | author=天乃聖樹 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=アレクサンダー大王の馬 | author=メアリー・ポープ・オズボーン 著, 食野雅子 訳 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=日本の歴史 11 | author=未知 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=ストーリーで学び直す大人の日本史講義 : 古代から平成まで一気にわかる | author=野島博之 | publisher=祥伝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=ストーリーで学び直す大人の日本史講義 : 古代から平成まで一気にわかる | author=野島博之 | publisher=祥伝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=骨を掘る男 : わたしたちと戦争、そして沖縄 | author=奥間勝也 | publisher=大和書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=たべたいあなた 3 | author=七ノ日 | publisher=彗星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=漣蒼士に処女を捧ぐ : さぁ、じっくり愛でましょうか 7 | author=村上晶 | publisher=彗星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=ハーレムきゃんぷっ! 7 | author=ユウキHB | publisher=彗星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=離婚しやがれ、α様 | author=紺色ルナ | publisher=彗星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=悪役令嬢は隣国の王太子に溺愛される 11 | author=ほしな | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=悪役令嬢は隣国の王太子に溺愛される 11 | author=ほしな | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=キクタン英検3級 : 聞いて覚える必修単熟語 新装版 | author=一杉武史 | publisher=アルク
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=チチチチ : A Girl and Life to Live…Enormous Breast Paradise 8 | author=クール教信者 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=バーチャルくんはおとなりさんから逃げたい 2 | author=あきちはや | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=バーチャルくんはおとなりさんから逃げたい 2 | author=あきちはや | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=バーチャルくんはおとなりさんから逃げたい 2 | author=あきちはや | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=世界一おいしいダイエット : はじめよう!ローカーボ革命 | author=藤本なおよ | publisher=repicbook
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=検証・新しいセーフティネット : 生活困窮者自立支援制度と埼玉県アスポート事業の挑戦 | author=駒村康平, 田中聡一郎 | publisher=新泉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=【翻訳】の才能で俺だけが世界を改変できる件 : ハズレ才能【翻訳】で気付けば世界最強になってました 3 | author=蒼乃白兎 | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=早く絶版になってほしい#駄言辞典 | author=日経xwoman | publisher=日経BP
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=生活魔法使いの下剋上 3 | author=保志レンジ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=剣と魔法と学歴社会 : 前世はガリ勉だった俺が、今世は風任せで自由に生きたい 6 | author=西浦真魚 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=悪役令嬢、ブラコンにジョブチェンジします 2 | author=此匙 作画, 浜千鳥 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=教場0 : 刑事指導官・風間公親 | author=長岡弘樹 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=人づくりで幸せと豊かさを : NSGグループの挑戦 | author=池田弘 | publisher=ウイネット
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=十四才の娘のための源氏物語 : いつの日か、君が原文に挑むことを願いつつ 改訂版 | author=[紫式部] [著], 三輪純也 著 | publisher=銀河書籍
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=えっ?平凡ですよ?? 1 | author=月雪はな | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=えっ?平凡ですよ?? 2 | author=月雪はな | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=えっ?平凡ですよ?? 3 | author=月雪はな | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=えっ?平凡ですよ?? 4 | author=月雪はな | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=えっ?平凡ですよ?? 5 | author=月雪はな | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=えっ?平凡ですよ?? 6 | author=月雪はな | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=えっ?平凡ですよ?? 7 | author=月雪はな | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=未来を拓く洞察力 : 真に自立した現代人になるために | author=林博己 | publisher=幻冬舎メディアコンサルティング
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=語る身体のスキャンダル : ドン・ジュアンとオースティンあるいは二言語による誘惑 | author=S.フェルマン 著, 立川健二 訳 | publisher=勁草書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=人付き合いが苦手な人のためのリーダー力 | author=影浦誠士 | publisher=幻冬舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=にじ姫さまのいるところ | author=上山和音 | publisher=保育社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=なんだか今日もダメみたい | author=竹中直人 | publisher=筑摩書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=聖女じゃなかったので、王宮でのんびりご飯を作ることにしました 11 | author=神山りお | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144701.jpg | title=聖女じゃなかったので、王宮でのんびりご飯を作ることにしました 11 | author=神山りお | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=セックス&ダンジョン!! 9 | author=佐原玄清 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=アストラル・バディ : とある科学の超電磁砲外伝 4 | author=鎌池和馬 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=ダセェと言われた令嬢の華麗なる変身 Volume 4 | author=甘海老りこ | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=アイツの大本命 13 | author=田中鈴木 | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=コスメティック・プレイラバー 3 | author=楢島さち | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=コスメティック・プレイラバー 3 | author=楢島さち | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=コスメティック・プレイラバー 3 | author=楢島さち | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=13 歳からの戦争学 | author=小川和久 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=13 歳からの戦争学 | author=小川和久 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=トビウオが飛ぶとき : 「舞いあがれ!」アンソロジー | author=桑原亮子 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=トビウオが飛ぶとき : 「舞いあがれ!」アンソロジー | author=桑原亮子 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=愛が重い婚約者に淫らにイカされちゃうアンソロジー : ナカまで蕩けて満たされる | author=未知 | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=月と星座 : 夜空への誘い | author=山下美樹 文, WILLこども知育研究所 | publisher=金の星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=月と星座 : 夜空への誘い | author=山下美樹 文, WILLこども知育研究所 | publisher=金の星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=進化する全身落語家 : 時代と芸を斬る超絶まくら集 | author=立川志らく | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=スイートハート・トリガー 3 | author=ニャンニャ | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=地縛少年花子くん 20 | author=あいだい | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=「当たり前」を極める人だけがビジネスチャンスをつかむ : アサヒビール出身ベンチャーmitoriz創業者の流儀 | author=木名瀬博 | publisher=プレジデント社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=ビジネスエリートへのキャリア戦略 : 戦略コンサルタント、外資系エグゼクティブ、起業家が実践した | author=渡辺秀和 | publisher=ダイヤモンド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408150159.jpg | title=封印された国家プロジェクト : 壮絶な失敗・中止となった計画の数々 | author=歴史ミステリー研究会 | publisher=彩図社

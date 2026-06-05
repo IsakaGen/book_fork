@@ -1,0 +1,22 @@
+# batchlist for IMG20260408144631
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=クラスの大嫌いな女子と結婚することになった。 5 | author=天乃聖樹 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=アレクサンダー大王の馬 | author=メアリー・ポープ・オズボーン 著, 食野雅子 訳 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=日本の歴史 11 | author=未知 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=ストーリーで学び直す大人の日本史講義 : 古代から平成まで一気にわかる | author=野島博之 | publisher=祥伝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=ストーリーで学び直す大人の日本史講義 : 古代から平成まで一気にわかる | author=野島博之 | publisher=祥伝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=骨を掘る男 : わたしたちと戦争、そして沖縄 | author=奥間勝也 | publisher=大和書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=たべたいあなた 3 | author=七ノ日 | publisher=彗星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=漣蒼士に処女を捧ぐ : さぁ、じっくり愛でましょうか 7 | author=村上晶 | publisher=彗星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=ハーレムきゃんぷっ! 7 | author=ユウキHB | publisher=彗星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=離婚しやがれ、α様 | author=紺色ルナ | publisher=彗星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=悪役令嬢は隣国の王太子に溺愛される 11 | author=ほしな | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=悪役令嬢は隣国の王太子に溺愛される 11 | author=ほしな | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=キクタン英検3級 : 聞いて覚える必修単熟語 新装版 | author=一杉武史 | publisher=アルク
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=チチチチ : A Girl and Life to Live…Enormous Breast Paradise 8 | author=クール教信者 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=バーチャルくんはおとなりさんから逃げたい 2 | author=あきちはや | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=バーチャルくんはおとなりさんから逃げたい 2 | author=あきちはや | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=バーチャルくんはおとなりさんから逃げたい 2 | author=あきちはや | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=世界一おいしいダイエット : はじめよう!ローカーボ革命 | author=藤本なおよ | publisher=repicbook
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=検証・新しいセーフティネット : 生活困窮者自立支援制度と埼玉県アスポート事業の挑戦 | author=駒村康平, 田中聡一郎 | publisher=新泉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=【翻訳】の才能で俺だけが世界を改変できる件 : ハズレ才能【翻訳】で気付けば世界最強になってました 3 | author=蒼乃白兎 | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408144631.jpg | title=早く絶版になってほしい#駄言辞典 | author=日経xwoman | publisher=日経BP

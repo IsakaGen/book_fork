@@ -1,0 +1,20 @@
+# batchlist for 1280.1.0.0004_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=街道をゆく 13 | author=司馬遼太郎 | publisher=朝日新聞出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=リコリス・リコイル 3 | author=Spider Lily | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=文豪ストレイドッグス太宰、中也、十五歳 4 | author=朝霧カフカ 原作, 星河シワス 漫画 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=文豪ストレイドッグス太宰、中也、十五歳 4 | author=朝霧カフカ 原作, 星河シワス 漫画 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=ロシア宇宙主義全史 : 神化思想からトランスヒューマニズム・人新世へ | author=乗松亨平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=虫と仕事がしたい! | author=丸山宗利, 柳澤静磨 | publisher=河出書房新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=「ごめんなさい」の練習 | author=林健太郎 | publisher=PHP研究所
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=「ごめんなさい」の練習 | author=林健太郎 | publisher=PHP研究所
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=風魔の小次郎 : 究極最終版 2 | author=車田正美 | publisher=小学館クリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=三国志 第19巻 | author=横山光輝 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=三国志 第19巻 | author=横山光輝 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=婚約破棄された『空気』な私、成り上がりの旦那様に嫁ぎました。 2 | author=まえばる蒔乃 | publisher=マッグガーデン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=婚約破棄された『空気』な私、成り上がりの旦那様に嫁ぎました。 2 | author=まえばる蒔乃 | publisher=マッグガーデン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=婚約破棄された『空気』な私、成り上がりの旦那様に嫁ぎました。 2 | author=まえばる蒔乃 | publisher=マッグガーデン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=婚約破棄された『空気』な私、成り上がりの旦那様に嫁ぎました。 2 | author=まえばる蒔乃 | publisher=マッグガーデン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=婚約破棄された『空気』な私、成り上がりの旦那様に嫁ぎました。 2 | author=まえばる蒔乃 | publisher=マッグガーデン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=黎明の空 | author=大澤俊作 | publisher=郁朋社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=イジワルシークと寵姫契約しちゃいます!! 2 | author=めぐみけい | publisher=宙出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0004_Color.png | title=無慈悲な女王は夜に囁く | author=蓮見桃衣 | publisher=ソニー・マガジンズ

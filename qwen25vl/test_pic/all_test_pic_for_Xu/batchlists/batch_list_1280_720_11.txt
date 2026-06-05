@@ -1,0 +1,18 @@
+# batchlist for 1280_720_11
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=ゴルゴ13 SPECIAL EDITION : さいとう・プロ作品 1 | author=さいとうたかを, さいとう・プロダクション | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=大ダーク 8 | author=林田球 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=大ダーク 8 | author=林田球 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=柳生裸真剣 8 | author=永井豪, ダイナミックプロ | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=学年担任制・教科担任制 : みんなでみんなを育てる小学校づくり | author=川西市立多田小学校 | publisher=明治図書出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=転生少女は異世界で理想のお店を始めたい : 猫すぎる神獣と一緒に、自由気ままにがんばります! 3 | author=梅丸みかん | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=転生少女は異世界で理想のお店を始めたい : 猫すぎる神獣と一緒に、自由気ままにがんばります! 3 | author=梅丸みかん | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=分数と小数から広がる整数の世界 : フェルマーの小定理からアルチン予想まで | author=中島匠一 | publisher=技術評論社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=気弱令嬢は我慢の限界を迎えたので、今から「御礼」いたします : レアスキルを活かした結果、いつの間にか隣国で大活躍していました | author=神田夏生 | publisher=スターツ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=修行なしであなたも現代の魔術師になれる! : ケイオス・マジック完全実践ガイド | author=黒野忍 | publisher=文芸社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=ポイントギフター《経験値分配能力者》の異世界最強ソロライフ : ブラックギルドから解放された男は万能最強職として無双する 5 | author=日野彰 漫画, 九十九弐式, すかいふぁーむ 原作 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=アフガニスタンを想う : 往還半世紀 | author=前田耕作 | publisher=明石書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=忠犬くん | author=会川フゥ | publisher=ジーオーティー
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=極道ファウスト 1 | author=横尾公敏 | publisher=ジーオーティー
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=干物妹(ひもうと)!うまるちゃんN | author=サンカクヘッド 原作, 田中創 小説 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=私のものではない言葉を : 詩集 | author=清水茂 | publisher=土曜美術社出版販売
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_11.jpg | title=野の骨を拾う日々の始まり | author=魚住陽子 | publisher=駒草出版株式会社ダンク出版事業部

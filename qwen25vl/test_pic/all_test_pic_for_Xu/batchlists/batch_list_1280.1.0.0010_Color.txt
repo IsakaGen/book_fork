@@ -1,0 +1,20 @@
+# batchlist for 1280.1.0.0010_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=インベスターZ 17 | author=三田紀房 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=3分待ってむぎ先輩 1 | author=七路ゆうき | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=3分待ってむぎ先輩 1 | author=七路ゆうき | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=米蔵夫婦のレシピ帳 2 | author=片山ユキヲ | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=チチチチ : A Girl and Life to Live…Enormous Breast Paradise 8 | author=クール教信者 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=甘蔓情話 | author=山本一力 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=コロナの世界を照らす 50 のやさしい物語 | author=片野優, 須貝典子 | publisher=宝島社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=最強勇者パーティーは愛が知りたい 02 | author=山田肌襦袢 | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=ジャガーくんとナマケモノくんのゆるふわ婚活 | author=まつぼっくり | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=ジャガーくんとナマケモノくんのゆるふわ婚活 | author=まつぼっくり | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=大学生に衝撃と感動を与えた「カントの道徳」講義録 | author=夏目研一 | publisher=致知出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=大学生に衝撃と感動を与えた「カントの道徳」講義録 | author=夏目研一 | publisher=致知出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=ビジャの女王 5 | author=森秀樹 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=勇者のクズ 7 | author=ナカシマ723 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=勇者のクズ 7 | author=ナカシマ723 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=サイゴンの火焔樹 : もうひとつのベトナム戦争 | author=牧久 | publisher=ウェッジ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=高い保険のすすめ : わかると怖い「安さ」のカラクリ | author=久保田稔 | publisher=PHPエディターズ・グループ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=教養として読んでおきたい「十七条憲法」 | author=永﨑孝文 | publisher=致知出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0010_Color.png | title=君には届かない。 6 | author=みか | publisher=KADOKAWA

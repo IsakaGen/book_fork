@@ -1,0 +1,21 @@
+# batchlist for 0009_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=マーフィー100の成功法則 新装版 | author=大島淳一 | publisher=産業能率大学出版部
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=高嶺の花扱いされる悪役令嬢ですが、本音はめちゃくちゃ恋したい 1 | author=不明来栖千依 原作, 炬とうや 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=高嶺の花扱いされる悪役令嬢ですが、本音はめちゃくちゃ恋したい 1 | author=不明来栖千依 原作, 炬とうや 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=歩山録 | author=上出遼平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=歩山録 | author=上出遼平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=歩山録 | author=上出遼平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=歩山録 | author=上出遼平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=脳と古事記17神 : 7形象の縦ベンゼンと横ベンゼンで捉えた | author=三角大慈 | publisher=ヒカルランド
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=明日ちゃんのセーラー服 6 | author=博 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=明日ちゃんのセーラー服 6 | author=博 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=明日ちゃんのセーラー服 6 | author=博 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=新サクラ大戦the Novel : 緋桜のころ | author=広井王子 | publisher=集英社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=となりの爬虫類くん 1 | author=山本まと | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=仁心堂の天使たち : 私が看護師を目指すわけ | author=今井敦志 | publisher=青山ライフ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=転生したらドラゴンの卵だった : 最強以外目指さねぇ 1 | author=猫子 | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=恋文と13歳の女優 7 | author=じやが | publisher=芳文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=魔法使いロゼの佐渡ライフ 5 | author=おみなえし | publisher=芳文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=愛の温度でとかしたい | author=Hiカロリー | publisher=コアマガジン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=愛の温度でとかしたい | author=Hiカロリー | publisher=コアマガジン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0009_Color.png | title=子どもの読解力が伸びる本の読み方 : 難読症を克服した脳科学者が教える | author=加藤俊徳 | publisher=大和書房

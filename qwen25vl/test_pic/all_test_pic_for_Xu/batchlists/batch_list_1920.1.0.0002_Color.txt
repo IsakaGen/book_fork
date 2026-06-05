@@ -1,0 +1,19 @@
+# batchlist for 1920.1.0.0002_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=鍔鳴の太刀 : ゴブリンスレイヤー外伝2 7 | author=蝸牛くも | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=人間本性を哲学する : 生得主義と経験主義の論争史 | author=次田瞬 | publisher=青土社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=父を語る 柳田国男と南方熊楠 | author=谷川健一 | publisher=冨山房インターナショナル
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=あと伸びする子はこんな家で育つ | author=高濱正伸, 相澤樹 | publisher=大和書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=地方でひとりで起業する! : 「オープンマインド式ウェブ集客術」×「ランチェスター接客術」の経営戦略 | author=嬉野敏彦 | publisher=スタンダーズ・プレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=THE CAREER BOOK OF HAIRSTYLIST : ヘアスタイリストのキャリアブック | author=田中房五郎 | publisher=幻冬舎メディアコンサルティング
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=マンガでわかる大人も知らない!?生きものの実は… | author=下戸猩猩 | publisher=文響社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=工藤メモ : 「変化に気づく、人を動かす」最強の習慣 | author=工藤公康 | publisher=日本実業出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=現代商法入門 第12版 | author=近藤光男 | publisher=有斐閣
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=南相馬少年野球団 : フクシマ3・11から2年間の記録 | author=岡邦行 | publisher=ビジネス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=裏オプ : JKビジネスを天国と呼ぶ"女子高生"12人の生告白 | author=高木瑞穂 | publisher=大洋図書
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=山田くんとLv999の恋をする 7 | author=ましろ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=陰の実力者になりたくて! 15 | author=坂野杏梨 漫画, 逢沢大介 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=クラスの大嫌いな女子と結婚することになった。 3 | author=天乃聖樹 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=グラン&グルメ : 器用貧乏な転生勇者が始める辺境スローライフ 2 | author=えりまし圭多 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0002_Color.png | title=エンプレスエイジ : 闇社会の主役は我々だ! 4 | author=せらみかる | publisher=KADOKAWA

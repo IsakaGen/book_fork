@@ -1,0 +1,21 @@
+# batchlist for 1920.1.0.0006_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=ひとりごと英会話フレーズ集 : つぶやくだけで上達する | author=Sakura English | publisher=三才ブックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=幼馴染だけど性的に好きです。 | author=佐久本あゆ | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=マッドのイカれた青春 | author=実石沙枝子 | publisher=祥伝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=やるな!「四毒」 : 信じた人は早死にする。 | author=船瀬俊介 | publisher=興陽館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=幼女信長とシスター光秀 : 異世界でも邪教団を炎上させる | author=春日みかげ | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=幼女信長とシスター光秀 : 異世界でも邪教団を炎上させる | author=春日みかげ | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=幼女信長とシスター光秀 : 異世界でも邪教団を炎上させる | author=春日みかげ | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=幼女信長とシスター光秀 : 異世界でも邪教団を炎上させる | author=春日みかげ | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=幼女信長とシスター光秀 : 異世界でも邪教団を炎上させる | author=春日みかげ | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=H博士の男体科学研究所 : マウスちゃんと5人の科学者 | author=上田夜壱 | publisher=MUGENUP
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=雨夜の月 4 | author=くずしろ | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=僕とジャニーズ | author=本橋信宏 | publisher=イースト・プレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=すぐ勝てる!矢倉崩し | author=中川大輔 | publisher=マイナビ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=創られてゆくいのち : 精神的いのち考 : 大自然の申し子人間の授かった精神的いのちをどう整えていくか | author=青山巖豪 | publisher=幻冬舎メディアコンサルティング
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=深夜ポンコツ | author=鈴木圭介 | publisher=左右社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=ナックルナックル 2 | author=山岸汰誠 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=禁断のパシオン | author=宗真仁子 | publisher=心交社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=セックス&ダンジョン!! 8 | author=佐原玄清 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=とある科学の超電磁砲 (レールガン) : とある魔術の禁書目録外伝 7 | author=鎌池和馬 | publisher=アスキー・メディアワークス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0006_Color.png | title=とある科学の超電磁砲 (レールガン) : とある魔術の禁書目録外伝 7 | author=鎌池和馬 | publisher=アスキー・メディアワークス

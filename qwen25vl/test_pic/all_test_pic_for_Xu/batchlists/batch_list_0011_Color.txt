@@ -1,0 +1,19 @@
+# batchlist for 0011_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=建築をめざして | author=ル・コルビュジエ 著, 吉阪隆正 訳 | publisher=鹿島出版会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=建築をめざして | author=ル・コルビュジエ 著, 吉阪隆正 訳 | publisher=鹿島出版会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=建築をめざして | author=ル・コルビュジエ 著, 吉阪隆正 訳 | publisher=鹿島出版会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=ハズレスキルが覚醒したので、虐げられた過去を自由な人生に反転します! 2 | author=気まぐれ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=ハズレスキルが覚醒したので、虐げられた過去を自由な人生に反転します! 2 | author=気まぐれ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=アラサーがVTuberになった話。 3 | author=犬威赤彦 漫画, とくめい 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=お金持ちがこっそり始めてる「くせ強」資産ブースト術 : 1億の壁を超える「シンお金の増やし方」 | author=小林昌裕 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=教学研鑽のために観心本尊抄 : 世界広布の翼を広げて 第2版 | author=創価学会教学部 | publisher=聖教新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=教学研鑽のために観心本尊抄 : 世界広布の翼を広げて 第2版 | author=創価学会教学部 | publisher=聖教新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=教学研鑽のために観心本尊抄 : 世界広布の翼を広げて 第2版 | author=創価学会教学部 | publisher=聖教新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=教学研鑽のために観心本尊抄 : 世界広布の翼を広げて 第2版 | author=創価学会教学部 | publisher=聖教新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=教学研鑽のために観心本尊抄 : 世界広布の翼を広げて 第2版 | author=創価学会教学部 | publisher=聖教新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=英語の前置詞 | author=安藤貞雄 | publisher=開拓社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=「家族」という韓国の装置 : 血縁社会の法的なメカニズムとその変化 | author=岡克彦 | publisher=三省堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=魔術破りのリベンジ・マギア 3 | author=子子子子子子子 | publisher=ホビージャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=60歳、ハウスワイフのホームステイ : 2months in New zealand | author=中村淳子 | publisher=風詠社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=60歳、ハウスワイフのホームステイ : 2months in New zealand | author=中村淳子 | publisher=風詠社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0011_Color.png | title=60歳、ハウスワイフのホームステイ : 2months in New zealand | author=中村淳子 | publisher=風詠社

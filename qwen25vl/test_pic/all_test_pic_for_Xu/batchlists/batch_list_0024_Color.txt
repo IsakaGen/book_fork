@@ -1,0 +1,20 @@
+# batchlist for 0024_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=鳥籠のお姫様 1 | author=mieun-lee | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=鳥籠のお姫様 1 | author=mieun-lee | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=チエコを知るための60章 | author=薩摩秀登, 阿部賢一 | publisher=明石書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=もののけエマノン | author=梶尾真治 | publisher=徳間書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=もののけエマノン | author=梶尾真治 | publisher=徳間書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=もののけエマノン | author=梶尾真治 | publisher=徳間書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=不死と罰 8 | author=佐藤健太郎 | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=ゲーム悪役貴族に転生した俺は、チート筋肉で無双する 3 | author=昼行燈 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=ゲーム悪役貴族に転生した俺は、チート筋肉で無双する 3 | author=昼行燈 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=歎異抄をひらく | author=高森顕徹 | publisher=1万年堂出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=残された時間の使い方 : 日本人が苦手な「区切り」の上手なつけ方とは? | author=佐藤優 | publisher=クロスメディア・パブリッシング
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=火竜の窯 : DRAGON PIZZA 2 | author=三宅蘭二朗 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=パガニスム : 異教者のエティカ | author=宇野邦一 | publisher=青土社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=ちっこい俺は巻き込まれたくないっ! : 転生したら悪役貴族だったけど、前世の知識としゅごい魔法で理想の領地をつくります | author=どまどま | publisher=スターツ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=鬼の花さがし | author=さっさまん | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=小さき者たち | author=粕谷知世 | publisher=早川書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=暁に立つ | author=ロバート・B.パーカー 著, 山本博 訳 | publisher=早川書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=ていん島の記 | author=仁木英之 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0024_Color.png | title=流通経済と流通イノベーション : 第3次大変革を勝ち残る革新的進化のメカニズム | author=六車秀之 | publisher=繊研新聞社

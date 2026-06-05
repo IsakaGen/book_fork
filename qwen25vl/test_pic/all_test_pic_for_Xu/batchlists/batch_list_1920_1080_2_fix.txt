@@ -1,0 +1,25 @@
+# batchlist for 1920_1080_2_fix
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=工学に関する基礎(数学・物理)の頻出問題 改訂版 | author=資格試験研究会 | publisher=実務教育出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=統計学 | author=三宅章彦 | publisher=培風館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=Pythonによる制御工学入門 | author=南裕樹 | publisher=オーム社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=ルベーグ積分から確率論 | author=志賀徳造 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=スパースモデリングって何だ? : データ構造を解き明かす先端技法 | author=日高昇治, 松下亮祐, 楠田哲也 | publisher=カットシステム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=理工系学生のためのキャリアガイド : 職業選びに失敗しないために | author=米国科学アカデミー ほか編, 小川正賢 訳 | publisher=化学同人
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=伝熱工学 | author=田坂英紀 | publisher=森北出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=入門ベイズ統計 改訂版 | author=松原望 | publisher=東京図書
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=電気推進ロケット入門 | author=栗木恭一, 荒川義博 | publisher=東京大学出版会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=異常検知と変化検知 | author=井手剛, 杉山将 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=Kinect for Windows SDK実践プログラミング : 「深度センサ」「カラーセンサ」「マイクアレイ」を活用! : Visual Studio〈C++〉 | author=杉浦司, 中村薫 | publisher=工学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=システム工学入門 : あいまい問題への挑戦 | author=寺野寿郎 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=流体力学 2 | author=杉山弘, 遠藤剛, 新井隆景 | publisher=森北出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=演習大学院入試問題「数学」Ⅱ 第3版 | author=姫野俊一, 陳啓浩 | publisher=サイエンス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=航空機設計法 実践編 | author=李家賢一 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=流れ学 | author=西山哲男 | publisher=日刊工業新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=基礎から学べる材料力学 | author=伊藤勝悦 | publisher=森北出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=行列不等式アプローチによる制御系設計 | author=小原敦美 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=博士号とる?とらない?徹底大検証! : あなたが選ぶバイオ研究人生 | author=白楽ロックビル | publisher=羊土社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=入門統計解析 | author=松原望 | publisher=東京図書
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=よくわかる最新プラスチックの仕組みとはたらき : 最新技術と持続可能社会への対応を学ぶ 第4版 | author=桑嶋幹, 木原伸浩, 工藤保広 | publisher=秀和システム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=イラストで学ぶ人工知能概論 改訂第2版 | author=谷口忠大 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=システム制御のためのマトリクス理論 | author=児玉慎三, 須田信英 | publisher=計測自動制御学会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_2_fix.png | title=深層学習 | author=岡谷貴之 | publisher=講談社

@@ -1,0 +1,22 @@
+# batchlist for 0023_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=要らない悪役令嬢、我が国で引き取りますわ　優秀なご令嬢方を追放だなんて愚かな真似、国を滅ぼしましてよ？ 4 | author=蛇足せんたろう | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=皇帝陛下のお世話係～女官暮らしが幸せすぎて後宮から出られません～（コミック）（8） | author=柊一葉 | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=皇帝陛下のお世話係～女官暮らしが幸せすぎて後宮から出られません～（コミック）（8） | author=柊一葉 | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=鳥籠のお姫様 1 | author=mieun-lee | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=鳥籠のお姫様 1 | author=mieun-lee | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=星の王子さま : 新訳 | author=アントワーヌ・ド・サン=テグジュペリ 作, 芹生一 訳 | publisher=阿部出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=韓国スターパーフェクト名鑑 : ポケット版 2026年版 | author=「ポケット版韓国スターパーフェクト名鑑」製作委員会 | publisher=コスミック出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=韓国スターパーフェクト名鑑 : ポケット版 2026年版 | author=「ポケット版韓国スターパーフェクト名鑑」製作委員会 | publisher=コスミック出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=微生物がつくる発酵ワンダーランド : 人類と「発酵&微生物」の不思議な関係 | author=今野 宏 | publisher=産学社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=あなたが誰かを殺した | author=東野圭吾 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=ゆかりくんはギャップがずるい 1 | author=あんどう まみ | publisher=ハーパーコリンズ・ジャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=ゆかりくんはギャップがずるい 1 | author=あんどう まみ | publisher=ハーパーコリンズ・ジャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=ゆかりくんはギャップがずるい 1 | author=あんどう まみ | publisher=ハーパーコリンズ・ジャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=彼女が公爵邸に行った理由 4 | author=Whale 漫画, Milcha 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=逆転異世界で嫁き遅れSランク女冒険者たちに迫られています 2 | author=亀ランッパ火 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=ジュニアサッカープレーヤータイプ別診断トレーニング : 目標を考えて実践する力をつける自主トレノート | author=シュタルフ悠紀 | publisher=カンゼン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=ベースボールインテリジェンス : 実践と復習の反復で「頭を整理する」 | author=川相昌弘 | publisher=カンゼン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=「いのちの思想」を掘り起こす : 生命倫理の再生に向けて | author=安藤泰至 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=プラットフォームビジネスの最強法則 : すべての産業は統合化される | author=川原秀仁 | publisher=光文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=「希望学」日本再生への道 : 釜石からのメッセージ | author=橘川武郎 | publisher=化学工業日報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0023_Color.png | title=「売りたい営業マン」は訪問するな! : FaxDMでザクザク新規開拓ができる! | author=高橋廣 | publisher=同文舘出版

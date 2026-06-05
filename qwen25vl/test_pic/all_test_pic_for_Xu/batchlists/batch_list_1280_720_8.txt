@@ -1,0 +1,21 @@
+# batchlist for 1280_720_8
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=竜馬がゆく 5 | author=司馬遼太郎 原作, 鈴ノ木ユウ 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=竜馬がゆく 5 | author=司馬遼太郎 原作, 鈴ノ木ユウ 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=竜馬がゆく 5 | author=司馬遼太郎 原作, 鈴ノ木ユウ 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=英雄ブランの人生計画 : 第二の人生は雑用係でお願いします 2 | author=青佐のり 漫画, 美紅 原作 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=乙女ゲー世界はモブに厳しい世界です 12 | author=三嶋与夢 原作, 潮里潤 作画 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=全知的な読者の視点から 04 | author=Sleepy-C 漫画 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=嘆きの亡霊は引退したい : 最弱ハンターによる最強パーティ育成術 8 | author=蛇野らい 著, 槻影 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=最弱ジョブ〈弓使い〉の俺、うっかり迷惑Sランクパーティーをボコしてしまう | author=果一 | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=転生したら最愛の家族にもう一度出会えました : あふれる愛をこの一皿にのせて 2 | author=みずち泉巳 漫画, あやさくら 原作 | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=ちっちゃな私の二度目の人生、今度こそは幸せに 2 | author=一ノ谷鈴 | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=死に戻り花嫁は二度目の人生で旦那様と離婚したい | author=葵居ゆゆ | publisher=幻冬舎コミックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=死に戻り花嫁は二度目の人生で旦那様と離婚したい | author=葵居ゆゆ | publisher=幻冬舎コミックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=もういちど | author=畠中恵 | publisher=新潮社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=自由を求めた第二王子の勝手気ままな辺境ライフ 3 | author=おとら | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=俺の指で乱れろ。 : 閉店後のサロン、意地悪に焦らされて 7 | author=neco | publisher=彗星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=転生王子はダラけたい | author=朝比奈和 | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=日本掠奪 : 知ったら怖くなる中国政府と人民解放軍の実態 | author=鳴霞 | publisher=桜の花出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=誰も知らない塔のある町 3 | author=あかほりさとる | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=味いちもんめ食べて・描く!漫画家食紀行 2 | author=倉田よしみ | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_8.jpg | title=鳥羽の中心から「日本経済再生」を叫ぶ : 学者じゃない!評論家でもない!中小企業経営者の確かな目!! : 吉田流Facebookで"スローライフ株式投資"が丸分かり! | author=吉田一喜 | publisher=名古屋リビング新聞社

@@ -1,0 +1,20 @@
+# batchlist for 1280_720_12
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=世にもこわい博物館 : 5分でゾッとする結末 | author=黒史郎 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=スエゼンくんはいつもお預け 2 | author=サブスカ | publisher=少年画報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=スエゼンくんはいつもお預け 2 | author=サブスカ | publisher=少年画報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=スエゼンくんはいつもお預け 2 | author=サブスカ | publisher=少年画報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=スエゼンくんはいつもお預け 2 | author=サブスカ | publisher=少年画報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=スエゼンくんはいつもお預け 2 | author=サブスカ | publisher=少年画報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=楽天的闘病論 : がんとアルコール依存症、転んでもタダでは起きぬ社会学 | author=前田益尚 | publisher=晃洋書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=忘れないで、ガザ : 命をつなぐ医師たちの証言 | author=佐藤真澄 | publisher=汐文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=幸福の意外な正体 : なぜ私たちは「幸せ」を求めるのか | author=ダニエル・ネトル 著, 金森重樹 監訳, 山岡万里子 訳 | publisher=きずな出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=錬金術師も楽じゃない? | author=黒辺あゆみ | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=なりそこない侯爵 | author=加上汐 | publisher=SBクリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=なりそこない侯爵 | author=加上汐 | publisher=SBクリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=贋 まがいもの 2 | author=黒川裕美 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=その時歴史が動いた 7 | author=NHK取材班 | publisher=KTC中央出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=獨逸だより ライプツィヒ篇 | author=髙辻玲子 | publisher=中央公論事業出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=亡者は囁く | author=吉田恭教 | publisher=南雲堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=二人の母 ツネとテル | author=三村茅香 | publisher=文芸社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=外国映画 私の愛した十三人の名匠 | author=奥井元生 | publisher=文芸社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_12.jpg | title=裏バイト:逃亡禁止 9 | author=田口翔太郎 | publisher=小学館

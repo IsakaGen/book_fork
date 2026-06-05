@@ -1,0 +1,1477 @@
+# """
+# book_finder_parallel.py
+# モデル常駐 + キーボード操作で推理実行。
+# Qwen（CPU）と SAM3（GPU）を並列に走らせ、bbox × mask を合成する。
+
+# 起動すると両モデルを一度だけロードし VRAM / RAM に常駐させ、
+# Enter を押すたびに推理 → 合成 → 保存を繰り返す。
+# q + Enter で終了。
+# """
+
+# import torch
+# import numpy as np
+# import cv2
+# import json
+# import time
+# import os
+# import threading
+# import ollama
+
+# from datetime import datetime
+# from PIL import Image
+# from sam3.model_builder import build_sam3_image_model
+# from sam3.model.sam3_image_processor import Sam3Processor
+
+
+# # ===========================================================================
+# # === CONFIG ===
+# # ===========================================================================
+
+# IMAGE_PATH   = "/home/book/デスクトップ/0018_Color.png"
+# TITLE        = "ちちちち"
+# AUTHOR       = "クール教信者"
+# PUBLISHER    = "秋田書店"
+
+# QWEN_MODEL   = "qwen2.5vl-mini:latest"
+# SAM3_CKPT    = "/home/book/models/sam3/sam3.pt"
+# SAM3_PROMPT  = "book spine"
+
+# OUTPUT_BASE  = "outputs"
+# SAVE_VISUALS = True
+# IOU_THRESH   = 0.1
+
+# # ===========================================================================
+
+
+# # ---------------------------------------------------------------------------
+# # 分段計時器
+# # ---------------------------------------------------------------------------
+
+# class StepTimer:
+#     """各ステップの経過時間を記録し、最後にテーブル表示する。"""
+
+#     def __init__(self):
+#         self._records: list[tuple[str, float]] = []
+#         self._t0 = time.time()
+#         self._last = self._t0
+
+#     def lap(self, tag: str):
+#         now = time.time()
+#         elapsed = now - self._last
+#         self._records.append((tag, elapsed))
+#         self._last = now
+
+#     def total(self) -> float:
+#         return time.time() - self._t0
+
+#     def summary(self) -> str:
+#         total = self.total()
+#         lines = [
+#             "",
+#             "=" * 55,
+#             "  ステップ                    時間        割合",
+#             "-" * 55,
+#         ]
+#         for tag, elapsed in self._records:
+#             pct = elapsed / total * 100 if total > 0 else 0
+#             lines.append(f"  {tag:<24} {elapsed:>7.2f}s   ({pct:>5.1f}%)")
+#         lines.append("-" * 55)
+#         lines.append(f"  {'合計':<24} {total:>7.2f}s")
+#         lines.append("=" * 55)
+#         return "\n".join(lines)
+
+
+# # ---------------------------------------------------------------------------
+# # ユーティリティ
+# # ---------------------------------------------------------------------------
+
+# def gpu_mem_str() -> str:
+#     if not torch.cuda.is_available():
+#         return "N/A"
+#     a = torch.cuda.memory_allocated() / 1024**3
+#     r = torch.cuda.memory_reserved() / 1024**3
+#     return f"alloc={a:.2f}GB  res={r:.2f}GB"
+
+
+# def compute_iou(mask_bool: np.ndarray, bbox: list[float]) -> float:
+#     x1, y1, x2, y2 = map(int, bbox)
+#     H, W = mask_bool.shape
+#     x1, y1 = max(0, x1), max(0, y1)
+#     x2, y2 = min(W, x2), min(H, y2)
+#     if x2 <= x1 or y2 <= y1:
+#         return 0.0
+#     bbox_area    = (x2 - x1) * (y2 - y1)
+#     intersection = int(mask_bool[y1:y2, x1:x2].sum())
+#     mask_area    = int(mask_bool.sum())
+#     union        = bbox_area + mask_area - intersection
+#     return intersection / union if union > 0 else 0.0
+
+
+# # ---------------------------------------------------------------------------
+# # Qwen ワーカー（CPU 常駐）
+# # ---------------------------------------------------------------------------
+
+# class QwenWorker:
+#     def __init__(self, model: str):
+#         self.model   = model
+#         self.options = {
+#             'num_ctx':     4096,
+#             'temperature': 0.0,
+#             'top_p':       1.0,
+#             'seed':        42,
+#             'num_predict': 300,
+#             'num_gpu':     0,
+#         }
+
+#     def load(self):
+#         """モデルを Ollama に常駐させる（一度だけ呼ぶ）"""
+#         print("[Qwen] モデルロード中 …")
+#         try:
+#             ollama.generate(model=self.model, keep_alive=-1, options=self.options)
+#             print(f"[Qwen] ✓ 常駐完了: {self.model}")
+#         except Exception as e:
+#             print(f"[Qwen] ✗ 失敗: {e}")
+
+#     def _build_prompt(self, title, author, publisher):
+#         author_part    = f"作者：{author}。"    if author    else ""
+#         publisher_part = f"出版社：{publisher}。" if publisher else ""
+#         return (
+#             f"你看到的是一张书架照片。你的任务是：找到标题是「{title}」的书。"
+#             f"{author_part}{publisher_part}"
+#             f"图中一定存在至少一本「{title}」。\n\n"
+#             "规则：\n"
+#             f"标题是「{title}」，书脊上的标题可能不完整，还可能出现作者名或出版社标志，"
+#             "这些都允许作为辅助视觉特征。"
+#             "可以查找或推理任何外部信息。"
+#             "你可以使用图像中可见的作者名、出版社标志、卷数数字、配色风格等作为辅助视觉特征。"
+#             "只进行一次视觉判断，不要反复验证、不要重新数书、不要重新估计坐标。"
+#             "不要进行深度思考，不要解释推理过程，不要自我辩论。"
+#             "OCR只能作为辅助。如果有多本，选择最左侧的那一本。最终只输出JSON。\n\n"
+#             '输出格式（必须严格遵守）：\n'
+#             '{"found": true, "bbox": [x1, y1, x2, y2], "confidence": 0~1, "reason": "..."}'
+#         )
+
+#     def run(self, image_path: str, title: str, author: str, publisher: str,
+#             result_store: dict):
+#         t0 = time.time()
+#         prompt = self._build_prompt(title, author, publisher)
+#         try:
+#             response = ollama.chat(
+#                 model=self.model,
+#                 messages=[{
+#                     'role': 'user', 'content': prompt,
+#                     'images': [image_path],
+#                 }],
+#                 options=self.options,
+#                 format='json',
+#                 keep_alive=-1,
+#             )
+#             result = json.loads(response['message']['content'])
+#         except Exception as e:
+#             result = {'found': False, 'error': str(e)}
+
+#         elapsed = round(time.time() - t0, 2)
+#         result['_inference_time'] = elapsed
+#         result_store['qwen'] = result
+#         status = "✓" if result.get('found') else "✗"
+#         print(f"[Qwen] {status} 完了 {elapsed}s  "
+#               f"bbox={result.get('bbox')}  conf={result.get('confidence')}")
+
+
+# # ---------------------------------------------------------------------------
+# # SAM3 ワーカー（GPU 常駐）
+# # ---------------------------------------------------------------------------
+
+# class Sam3Worker:
+#     def __init__(self, checkpoint: str):
+#         self.checkpoint = checkpoint
+#         self.device     = "cuda" if torch.cuda.is_available() else "cpu"
+#         self.model      = None
+#         self.processor  = None
+
+#     def load(self):
+#         """モデルを GPU に常駐させる（一度だけ呼ぶ）"""
+#         if self.model is not None:
+#             return
+#         print("[SAM3] モデルロード中 …")
+#         self.model = build_sam3_image_model(
+#             checkpoint_path=self.checkpoint,
+#             load_from_HF=False,
+#         )
+#         self.model.to(self.device)
+#         self.processor = Sam3Processor(self.model)
+#         print(f"[SAM3] ✓ 常駐完了  {gpu_mem_str()}")
+
+#     def run(self, image: Image.Image, prompt: str, result_store: dict):
+#         t0 = time.time()
+#         H, W = np.array(image).shape[:2]
+
+#         # --- set_image ---
+#         t_si = time.time()
+#         with torch.inference_mode(), torch.autocast(
+#             device_type=self.device, dtype=torch.bfloat16
+#         ):
+#             state = self.processor.set_image(image)
+#         t_si_done = time.time()
+
+#         # --- text prompt ---
+#         t_tp = time.time()
+#         with torch.inference_mode(), torch.autocast(
+#             device_type=self.device, dtype=torch.bfloat16
+#         ):
+#             output = self.processor.set_text_prompt(state=state, prompt=prompt)
+#         t_tp_done = time.time()
+
+#         # --- GPU → CPU ---
+#         t_cpu = time.time()
+#         masks_np  = output["masks"].cpu().numpy()
+#         boxes_np  = output["boxes"].cpu().float().numpy()
+#         scores_np = output["scores"].cpu().float().numpy()
+#         del output, state
+#         torch.cuda.empty_cache()
+#         t_cpu_done = time.time()
+
+#         # --- mask resize ---
+#         t_rs = time.time()
+#         resized_masks = []
+#         for mask in masks_np:
+#             if mask.ndim == 3:
+#                 mask = mask[0]
+#             if mask.shape != (H, W):
+#                 m = cv2.resize(
+#                     (mask > 0.5).astype(np.uint8), (W, H),
+#                     interpolation=cv2.INTER_NEAREST,
+#                 ).astype(bool)
+#             else:
+#                 m = mask > 0.5
+#             resized_masks.append(m)
+#         del masks_np
+#         t_rs_done = time.time()
+
+#         elapsed = round(time.time() - t0, 2)
+#         print(f"[SAM3] ✓ 完了 {elapsed}s  {len(resized_masks)} masks  "
+#               f"{gpu_mem_str()}")
+
+#         result_store['sam3'] = {
+#             'resized_masks':   resized_masks,
+#             'boxes_np':        boxes_np,
+#             'scores_np':       scores_np,
+#             '_inference_time': elapsed,
+#             '_detail_times': {
+#                 'set_image':     round(t_si_done - t_si, 3),
+#                 'text_prompt':   round(t_tp_done - t_tp, 3),
+#                 'gpu_to_cpu':    round(t_cpu_done - t_cpu, 3),
+#                 'mask_resize':   round(t_rs_done - t_rs, 3),
+#             },
+#         }
+
+
+# # ---------------------------------------------------------------------------
+# # 結果合成
+# # ---------------------------------------------------------------------------
+
+# def center_in_mask(mask_bool: np.ndarray, bbox: list[float]) -> bool:
+#     """bbox の中心点が mask 内にあるかどうか"""
+#     x1, y1, x2, y2 = bbox
+#     cx = int((x1 + x2) / 2)
+#     cy = int((y1 + y2) / 2)
+#     H, W = mask_bool.shape
+#     if 0 <= cx < W and 0 <= cy < H:
+#         return bool(mask_bool[cy, cx])
+#     return False
+
+
+# def merge_results(qwen_result: dict, sam3_result: dict,
+#                   iou_thresh: float = IOU_THRESH) -> dict:
+#     """
+#     二重判定ロジック:
+#       1. 各 mask に対して IoU と中心点判定を計算
+#       2. 両方満たす mask があれば → その中で IoU 最大を選択（最優先）
+#       3. 片方だけ満たす mask があれば → その中で IoU 最大を選択（フォールバック）
+#       4. どちらも満たさない → マッチ失敗
+#     """
+#     qwen_bbox = qwen_result.get('bbox') if qwen_result.get('found') else None
+
+#     if qwen_bbox is None:
+#         print("[Merge] Qwen 未検出 → SAM3 最高スコア mask をフォールバック")
+#         if sam3_result['scores_np'].size == 0:
+#             return {"target_mask": None, "target_box_sam3": None,
+#                     "target_score": None, "target_iou": None,
+#                     "qwen_bbox": None, "match_method": None}
+#         best = int(np.argmax(sam3_result['scores_np']))
+#         return {
+#             "target_mask":     sam3_result['resized_masks'][best],
+#             "target_box_sam3": sam3_result['boxes_np'][best].tolist(),
+#             "target_score":    float(sam3_result['scores_np'][best]),
+#             "target_iou":      None,
+#             "qwen_bbox":       None,
+#             "match_method":    "sam3_fallback",
+#         }
+
+#     masks = sam3_result['resized_masks']
+#     n = len(masks)
+
+#     # 各 mask に対してスコアリング
+#     ious      = [compute_iou(m, qwen_bbox) for m in masks]
+#     centers   = [center_in_mask(m, qwen_bbox) for m in masks]
+#     iou_pass  = [iou >= iou_thresh for iou in ious]
+
+#     # 分類
+#     both_pass = [i for i in range(n) if iou_pass[i] and centers[i]]
+#     either    = [i for i in range(n) if iou_pass[i] or  centers[i]]
+
+#     # デバッグ出力
+#     cx = int((qwen_bbox[0] + qwen_bbox[2]) / 2)
+#     cy = int((qwen_bbox[1] + qwen_bbox[3]) / 2)
+#     print(f"[Merge] bbox中心=({cx},{cy})  "
+#           f"masks={n}  IoU通過={sum(iou_pass)}  "
+#           f"中心点通過={sum(centers)}  両方通過={len(both_pass)}")
+
+#     # 選択ロジック
+#     if both_pass:
+#         # 最優先：両方満たす中で IoU 最大
+#         best = max(both_pass, key=lambda i: ious[i])
+#         method = "both (IoU + center)"
+#     elif either:
+#         # フォールバック：片方だけ満たす中で IoU 最大
+#         best = max(either, key=lambda i: ious[i])
+#         method = "center_only" if not iou_pass[best] else "iou_only"
+#     else:
+#         print(f"[Merge] ✗ マッチ失敗  最大IoU={max(ious) if ious else 0:.3f}  "
+#               f"中心点ヒット=0")
+#         return {
+#             "target_mask": None, "target_box_sam3": None,
+#             "target_score": None,
+#             "target_iou": max(ious) if ious else 0.0,
+#             "qwen_bbox": qwen_bbox,
+#             "match_method": "none",
+#         }
+
+#     print(f"[Merge] ✓ idx={best}  IoU={ious[best]:.3f}  "
+#           f"center={centers[best]}  method={method}  "
+#           f"SAM3 score={sam3_result['scores_np'][best]:.3f}")
+#     return {
+#         "target_mask":     masks[best],
+#         "target_box_sam3": sam3_result['boxes_np'][best].tolist(),
+#         "target_score":    float(sam3_result['scores_np'][best]),
+#         "target_iou":      ious[best],
+#         "qwen_bbox":       qwen_bbox,
+#         "match_method":    method,
+#     }
+
+
+# # ---------------------------------------------------------------------------
+# # 可視化・保存
+# # ---------------------------------------------------------------------------
+
+# def save_outputs(image: Image.Image, merge: dict, qwen: dict, sam3: dict,
+#                  out_dir: str, run_config: dict):
+#     import matplotlib
+#     matplotlib.use('Agg')
+#     import matplotlib.pyplot as plt
+#     import matplotlib.patches as mpatches
+
+#     os.makedirs(out_dir, exist_ok=True)
+#     img_array = np.array(image)
+#     H, W = img_array.shape[:2]
+
+#     fig, axes = plt.subplots(1, 3, figsize=(18, 6))
+
+#     # 1. Qwen bbox
+#     axes[0].imshow(image)
+#     axes[0].set_title("Qwen Detection")
+#     if merge['qwen_bbox']:
+#         x1, y1, x2, y2 = merge['qwen_bbox']
+#         rect = plt.Rectangle((x1, y1), x2-x1, y2-y1,
+#                               fill=False, edgecolor='lime', linewidth=2)
+#         axes[0].add_patch(rect)
+#         axes[0].text(x1, max(y1-6, 0), f"conf={qwen.get('confidence', '?')}",
+#                      color='lime', fontsize=9,
+#                      bbox=dict(fc='black', alpha=0.5, pad=2))
+#     axes[0].axis('off')
+
+#     # 2. SAM3 全 masks
+#     n_masks = len(sam3['resized_masks'])
+#     colors = plt.cm.Set3(np.linspace(0, 1, max(n_masks, 1)))
+#     overlay = img_array.copy().astype(float)
+#     for m, c in zip(sam3['resized_masks'], colors):
+#         overlay[m] = overlay[m] * 0.4 + np.array(c[:3]) * 255 * 0.6
+#     axes[1].imshow(overlay.astype(np.uint8))
+#     axes[1].set_title(f"SAM3 All Masks ({n_masks})")
+#     axes[1].axis('off')
+
+#     # 3. 合成結果
+#     axes[2].imshow(image)
+#     axes[2].set_title("Merged Result")
+#     if merge['target_mask'] is not None:
+#         hl = np.zeros((H, W, 4), dtype=np.uint8)
+#         hl[merge['target_mask']] = [255, 50, 50, 160]
+#         axes[2].imshow(hl)
+#     if merge['target_box_sam3']:
+#         x1, y1, x2, y2 = merge['target_box_sam3']
+#         axes[2].add_patch(plt.Rectangle(
+#             (x1, y1), x2-x1, y2-y1,
+#             fill=False, edgecolor='red', linewidth=2))
+#     if merge['qwen_bbox']:
+#         x1, y1, x2, y2 = merge['qwen_bbox']
+#         axes[2].add_patch(plt.Rectangle(
+#             (x1, y1), x2-x1, y2-y1,
+#             fill=False, edgecolor='lime', linewidth=2, linestyle='--'))
+#     axes[2].legend(
+#         handles=[
+#             mpatches.Patch(color='red',  label='SAM3 target'),
+#             mpatches.Patch(color='lime', label='Qwen bbox'),
+#         ], loc='lower right', fontsize=8)
+#     axes[2].axis('off')
+
+#     plt.tight_layout()
+#     plt.savefig(os.path.join(out_dir, "result.png"), dpi=150, bbox_inches='tight')
+#     plt.close()
+
+#     # JSON
+#     summary = {
+#         "config": run_config,
+#         "qwen": {
+#             "found": qwen.get('found'), "bbox": qwen.get('bbox'),
+#             "confidence": qwen.get('confidence'), "reason": qwen.get('reason'),
+#             "inference_time": qwen.get('_inference_time'),
+#         },
+#         "sam3": {
+#             "num_masks": n_masks,
+#             "inference_time": sam3.get('_inference_time'),
+#             "detail_times": sam3.get('_detail_times'),
+#         },
+#         "merge": {
+#             "qwen_bbox": merge['qwen_bbox'],
+#             "target_box_sam3": merge['target_box_sam3'],
+#             "target_score": merge['target_score'],
+#             "target_iou": merge['target_iou'],
+#             "match_method": merge.get('match_method'),
+#         },
+#     }
+#     with open(os.path.join(out_dir, "summary.json"), 'w', encoding='utf-8') as f:
+#         json.dump(summary, f, indent=4, ensure_ascii=False)
+
+#     # 目標 mask
+#     if merge['target_mask'] is not None:
+#         np.savez_compressed(os.path.join(out_dir, "target_mask.npz"),
+#                             mask=merge['target_mask'])
+
+#     print(f"[Save] 📁 {out_dir}/")
+
+
+# # ---------------------------------------------------------------------------
+# # 1 回の推理サイクル
+# # ---------------------------------------------------------------------------
+
+# def run_once(qwen_worker: QwenWorker, sam3_worker: Sam3Worker,
+#              image_path: str, title: str, author: str, publisher: str,
+#              sam3_prompt: str, run_id: int) -> dict:
+
+#     timer = StepTimer()
+#     torch.cuda.reset_peak_memory_stats()
+
+#     out_dir = os.path.join(
+#         OUTPUT_BASE,
+#         datetime.now().strftime(f"parallel_%Y%m%d_%H%M%S_r{run_id:03d}"),
+#     )
+
+#     # --- 画像ロード ---
+#     image = Image.open(image_path).convert("RGB")
+#     H, W = np.array(image).shape[:2]
+#     timer.lap("画像ロード")
+#     print(f"[Run {run_id}] 画像 {W}x{H}")
+
+#     # --- 並列実行 ---
+#     result_store = {}
+
+#     t_qwen = threading.Thread(
+#         target=qwen_worker.run,
+#         args=(image_path, title, author, publisher, result_store),
+#         daemon=True,
+#     )
+#     t_sam3 = threading.Thread(
+#         target=sam3_worker.run,
+#         args=(image, sam3_prompt, result_store),
+#         daemon=True,
+#     )
+
+#     print(f"[Run {run_id}] 🚀 並列推理スタート")
+#     t_parallel = time.time()
+#     t_qwen.start()
+#     t_sam3.start()
+#     t_qwen.join()
+#     t_sam3.join()
+#     parallel_elapsed = time.time() - t_parallel
+#     timer.lap(f"並列推理 (実測)")
+
+#     # --- 合成 ---
+#     merge = merge_results(result_store['qwen'], result_store['sam3'])
+#     timer.lap("IoU 合成")
+
+#     # --- 保存 ---
+#     run_config = {
+#         "image_path": image_path, "title": title,
+#         "author": author, "publisher": publisher,
+#     }
+#     if SAVE_VISUALS:
+#         save_outputs(image, merge, result_store['qwen'], result_store['sam3'],
+#                      out_dir, run_config)
+#     timer.lap("保存")
+
+#     # --- サマリー ---
+#     qwen_t = result_store['qwen'].get('_inference_time', 0)
+#     sam3_t = result_store['sam3'].get('_inference_time', 0)
+#     sam3_detail = result_store['sam3'].get('_detail_times', {})
+#     peak_gb = torch.cuda.max_memory_allocated() / 1024**3
+#     sequential = qwen_t + sam3_t
+
+#     print(f"\n{'='*60}")
+#     print(f"  Run #{run_id} 結果サマリー")
+#     print(f"{'='*60}")
+#     print(f"  Qwen 推論         : {qwen_t}s")
+#     print(f"  SAM3 推論 (合計)  : {sam3_t}s")
+#     for k, v in sam3_detail.items():
+#         print(f"    └ {k:<16}: {v}s")
+#     print(f"  並列実測時間       : {parallel_elapsed:.2f}s "
+#           f"(逐次なら {sequential:.2f}s)")
+#     if sequential > 0:
+#         print(f"  並列短縮率         : {(1 - parallel_elapsed / sequential) * 100:.1f}%")
+#     if merge['target_mask'] is not None:
+#         print(f"  目標 mask         : 検出成功  IoU={merge['target_iou']:.3f}  "
+#               f"score={merge['target_score']:.3f}")
+#     else:
+#         print(f"  目標 mask         : 未検出")
+#     print(f"  GPU ピーク        : {peak_gb:.2f}GB")
+#     print(timer.summary())
+
+#     return merge
+
+
+# # ---------------------------------------------------------------------------
+# # メイン：常駐 + 対話ループ
+# # ---------------------------------------------------------------------------
+
+# def main():
+#     print("\n" + "=" * 60)
+#     print("  Book Finder — 常駐モード")
+#     print("  モデルを一度ロードし、Enter で推理を繰り返す")
+#     print("=" * 60 + "\n")
+
+#     # ---- 1. モデルロード（一度だけ） ----
+#     load_timer = StepTimer()
+
+#     qwen_worker = QwenWorker(QWEN_MODEL)
+#     qwen_worker.load()
+#     load_timer.lap("Qwen ロード")
+
+#     sam3_worker = Sam3Worker(SAM3_CKPT)
+#     sam3_worker.load()
+#     load_timer.lap("SAM3 ロード")
+
+#     print(f"\n✅ 両モデル常駐完了  {gpu_mem_str()}")
+#     print(load_timer.summary())
+
+#     # ---- 2. 現在の設定を表示 ----
+#     current = {
+#         'image_path': IMAGE_PATH,
+#         'title':      TITLE,
+#         'author':     AUTHOR,
+#         'publisher':  PUBLISHER,
+#         'sam3_prompt': SAM3_PROMPT,
+#     }
+
+#     def show_config():
+#         print("\n📋 現在の設定:")
+#         for k, v in current.items():
+#             print(f"  {k}: {v}")
+#         print()
+
+#     show_config()
+
+#     # ---- 3. 対話ループ ----
+#     run_id = 0
+#     print("操作ガイド:")
+#     print("  Enter           → 推理実行")
+#     print("  set KEY VALUE   → 設定変更  (例: set title 鬼滅の刃)")
+#     print("  config          → 現在の設定を表示")
+#     print("  q               → 終了\n")
+
+#     while True:
+#         try:
+#             cmd = input(">>> ").strip()
+#         except (EOFError, KeyboardInterrupt):
+#             print("\n終了します。")
+#             break
+
+#         if cmd.lower() == 'q':
+#             print("終了します。")
+#             break
+
+#         if cmd.lower() == 'config':
+#             show_config()
+#             continue
+
+#         if cmd.lower().startswith('set '):
+#             parts = cmd.split(maxsplit=2)
+#             if len(parts) == 3 and parts[1] in current:
+#                 current[parts[1]] = parts[2]
+#                 print(f"  ✓ {parts[1]} = {parts[2]}")
+#             else:
+#                 valid = '|'.join(current.keys())
+#                 print(f"  ✗ 使い方: set <{valid}> <value>")
+#             continue
+
+#         if cmd == '':
+#             run_id += 1
+#             print(f"\n{'─'*60}")
+#             print(f"  Run #{run_id}")
+#             print(f"{'─'*60}")
+#             try:
+#                 run_once(
+#                     qwen_worker, sam3_worker,
+#                     image_path=current['image_path'],
+#                     title=current['title'],
+#                     author=current['author'],
+#                     publisher=current['publisher'],
+#                     sam3_prompt=current['sam3_prompt'],
+#                     run_id=run_id,
+#                 )
+#             except Exception as e:
+#                 print(f"\n❌ エラー: {e}")
+#                 import traceback
+#                 traceback.print_exc()
+#             continue
+
+#         print("  不明なコマンド。Enter / set / config / q を使ってください。")
+
+
+# if __name__ == '__main__':
+#     main()
+
+
+"""
+book_finder_parallel.py
+モデル常駐 + キーボード操作で推理実行。
+Qwen（CPU）と SAM3（GPU）を並列に走らせ、bbox × mask を合成する。
+
+起動すると両モデルを一度だけロードし VRAM / RAM に常駐させ、
+Enter を押すたびに推理 → 合成 → 保存を繰り返す。
+q + Enter で終了。
+"""
+
+import torch
+import numpy as np
+import cv2
+import json
+import time
+import os
+import threading
+import ollama
+
+from datetime import datetime
+from PIL import Image
+from sam3.model_builder import build_sam3_image_model
+from sam3.model.sam3_image_processor import Sam3Processor
+
+
+# ===========================================================================
+# === CONFIG ===
+# ===========================================================================
+
+IMAGE_PATH   = "/home/book/デスクトップ/0018_Color.png"
+TITLE        = "ちちちち"
+AUTHOR       = "クール教信者"
+PUBLISHER    = "秋田書店"
+
+QWEN_MODEL   = "qwen2.5vl-mini:latest"
+SAM3_CKPT    = "/home/book/models/sam3/sam3.pt"
+SAM3_PROMPT  = "book spine"
+
+OUTPUT_BASE  = "outputs"
+SAVE_VISUALS = True
+IOU_THRESH   = 0.1
+
+# ===========================================================================
+
+
+# ---------------------------------------------------------------------------
+# 分段計時器
+# ---------------------------------------------------------------------------
+
+class StepTimer:
+    """各ステップの経過時間を記録し、最後にテーブル表示する。"""
+
+    def __init__(self):
+        self._records: list[tuple[str, float]] = []
+        self._t0 = time.time()
+        self._last = self._t0
+
+    def lap(self, tag: str):
+        now = time.time()
+        elapsed = now - self._last
+        self._records.append((tag, elapsed))
+        self._last = now
+
+    def total(self) -> float:
+        return time.time() - self._t0
+
+    def summary(self) -> str:
+        total = self.total()
+        lines = [
+            "",
+            "=" * 55,
+            "  ステップ                    時間        割合",
+            "-" * 55,
+        ]
+        for tag, elapsed in self._records:
+            pct = elapsed / total * 100 if total > 0 else 0
+            lines.append(f"  {tag:<24} {elapsed:>7.2f}s   ({pct:>5.1f}%)")
+        lines.append("-" * 55)
+        lines.append(f"  {'合計':<24} {total:>7.2f}s")
+        lines.append("=" * 55)
+        return "\n".join(lines)
+
+
+# ---------------------------------------------------------------------------
+# ユーティリティ
+# ---------------------------------------------------------------------------
+
+def gpu_mem_str() -> str:
+    if not torch.cuda.is_available():
+        return "N/A"
+    a = torch.cuda.memory_allocated() / 1024**3
+    r = torch.cuda.memory_reserved() / 1024**3
+    return f"alloc={a:.2f}GB  res={r:.2f}GB"
+
+
+def compute_iou(mask_bool: np.ndarray, bbox: list[float]) -> float:
+    x1, y1, x2, y2 = map(int, bbox)
+    H, W = mask_bool.shape
+    x1, y1 = max(0, x1), max(0, y1)
+    x2, y2 = min(W, x2), min(H, y2)
+    if x2 <= x1 or y2 <= y1:
+        return 0.0
+    bbox_area    = (x2 - x1) * (y2 - y1)
+    intersection = int(mask_bool[y1:y2, x1:x2].sum())
+    mask_area    = int(mask_bool.sum())
+    union        = bbox_area + mask_area - intersection
+    return intersection / union if union > 0 else 0.0
+
+
+# ---------------------------------------------------------------------------
+# Qwen ワーカー（CPU 常駐）
+# ---------------------------------------------------------------------------
+
+class QwenWorker:
+    def __init__(self, model: str):
+        self.model   = model
+        self.options = {
+            'num_ctx':     4096,
+            'temperature': 0.0,
+            'top_p':       1.0,
+            'seed':        42,
+            'num_predict': 300,
+            'num_gpu':     0,
+        }
+
+    def load(self):
+        """モデルを Ollama に常駐させる（一度だけ呼ぶ）"""
+        print("[Qwen] モデルロード中 …")
+        try:
+            ollama.generate(model=self.model, keep_alive=-1, options=self.options)
+            print(f"[Qwen] ✓ 常駐完了: {self.model}")
+        except Exception as e:
+            print(f"[Qwen] ✗ 失敗: {e}")
+
+    def _build_prompt(self, title, author, publisher):
+        author_part    = f"作者：{author}。"    if author    else ""
+        publisher_part = f"出版社：{publisher}。" if publisher else ""
+        return (
+            f"你看到的是一张书架照片。你的任务是：找到标题「{title}」在图中书脊上的位置。"
+            f"作者名是{author_part},出版社名是{publisher_part}"
+            f"图中一定存在至少一本「{title}」。\n\n"
+            "规则：\n"
+            f"输出标题「{title}」的文字本身在图像中的位置，不是整本书的范围。"
+            "书脊上的标题可能不完整，还可能出现作者名或出版社标志，"
+            "这些都允许作为辅助视觉特征来定位标题。"
+            "可以查找或推理任何外部信息。"
+            "你可以使用图像中可见的作者名、出版社标志、卷数数字、配色风格等作为辅助视觉特征。"
+            "只进行一次视觉判断，不要反复验证、不要重新数书、不要重新估计坐标。"
+            "不要进行深度思考，不要解释推理过程，不要自我辩论。"
+            "OCR只能作为辅助。如果有多本，选择最左侧的那一本的标题。最终只输出JSON。\n\n"
+            '输出格式（必须严格遵守）：\n'
+            '{"found": true, "bbox": [x1, y1, x2, y2], "confidence": 0~1, "reason": "..."}'
+        )
+
+    def run(self, image_path: str, title: str, author: str, publisher: str,
+            result_store: dict):
+        t0 = time.time()
+        prompt = self._build_prompt(title, author, publisher)
+        try:
+            response = ollama.chat(
+                model=self.model,
+                messages=[{
+                    'role': 'user', 'content': prompt,
+                    'images': [image_path],
+                }],
+                options=self.options,
+                format='json',
+                keep_alive=-1,
+            )
+            result = json.loads(response['message']['content'])
+        except Exception as e:
+            result = {'found': False, 'error': str(e)}
+
+        elapsed = round(time.time() - t0, 2)
+        result['_inference_time'] = elapsed
+        result_store['qwen'] = result
+        status = "✓" if result.get('found') else "✗"
+        print(f"[Qwen] {status} 完了 {elapsed}s  "
+              f"bbox={result.get('bbox')}  conf={result.get('confidence')}")
+
+
+# ---------------------------------------------------------------------------
+# SAM3 ワーカー（GPU 常駐）
+# ---------------------------------------------------------------------------
+
+class Sam3Worker:
+    def __init__(self, checkpoint: str):
+        self.checkpoint = checkpoint
+        self.device     = "cuda" if torch.cuda.is_available() else "cpu"
+        self.model      = None
+        self.processor  = None
+
+    def load(self):
+        """モデルを GPU に常駐させる（一度だけ呼ぶ）"""
+        if self.model is not None:
+            return
+        print("[SAM3] モデルロード中 …")
+        self.model = build_sam3_image_model(
+            checkpoint_path=self.checkpoint,
+            load_from_HF=False,
+        )
+        self.model.to(self.device)
+        self.processor = Sam3Processor(self.model)
+        print(f"[SAM3] ✓ 常駐完了  {gpu_mem_str()}")
+
+    def run(self, image: Image.Image, prompt: str, result_store: dict):
+        t0 = time.time()
+        H, W = np.array(image).shape[:2]
+
+        # --- set_image ---
+        t_si = time.time()
+        with torch.inference_mode(), torch.autocast(
+            device_type=self.device, dtype=torch.bfloat16
+        ):
+            state = self.processor.set_image(image)
+        t_si_done = time.time()
+
+        # --- text prompt ---
+        t_tp = time.time()
+        with torch.inference_mode(), torch.autocast(
+            device_type=self.device, dtype=torch.bfloat16
+        ):
+            output = self.processor.set_text_prompt(state=state, prompt=prompt)
+        t_tp_done = time.time()
+
+        # --- GPU → CPU ---
+        t_cpu = time.time()
+        masks_np  = output["masks"].cpu().numpy()
+        boxes_np  = output["boxes"].cpu().float().numpy()
+        scores_np = output["scores"].cpu().float().numpy()
+        del output, state
+        torch.cuda.empty_cache()
+        t_cpu_done = time.time()
+
+        # --- mask resize ---
+        t_rs = time.time()
+        resized_masks = []
+        for mask in masks_np:
+            if mask.ndim == 3:
+                mask = mask[0]
+            if mask.shape != (H, W):
+                m = cv2.resize(
+                    (mask > 0.5).astype(np.uint8), (W, H),
+                    interpolation=cv2.INTER_NEAREST,
+                ).astype(bool)
+            else:
+                m = mask > 0.5
+            resized_masks.append(m)
+        del masks_np
+        t_rs_done = time.time()
+
+        elapsed = round(time.time() - t0, 2)
+        print(f"[SAM3] ✓ 完了 {elapsed}s  {len(resized_masks)} masks  "
+              f"{gpu_mem_str()}")
+
+        result_store['sam3'] = {
+            'resized_masks':   resized_masks,
+            'boxes_np':        boxes_np,
+            'scores_np':       scores_np,
+            '_inference_time': elapsed,
+            '_detail_times': {
+                'set_image':     round(t_si_done - t_si, 3),
+                'text_prompt':   round(t_tp_done - t_tp, 3),
+                'gpu_to_cpu':    round(t_cpu_done - t_cpu, 3),
+                'mask_resize':   round(t_rs_done - t_rs, 3),
+            },
+        }
+
+
+# ---------------------------------------------------------------------------
+# 結果合成
+# ---------------------------------------------------------------------------
+
+def center_in_mask(mask_bool: np.ndarray, bbox: list[float]) -> bool:
+    """bbox の中心点が mask 内にあるかどうか"""
+    x1, y1, x2, y2 = bbox
+    cx = int((x1 + x2) / 2)
+    cy = int((y1 + y2) / 2)
+    H, W = mask_bool.shape
+    if 0 <= cx < W and 0 <= cy < H:
+        return bool(mask_bool[cy, cx])
+    return False
+
+
+def merge_results(qwen_result: dict, sam3_result: dict,
+                  iou_thresh: float = IOU_THRESH) -> dict:
+    """
+    二重判定ロジック:
+      1. 各 mask に対して IoU と中心点判定を計算
+      2. 両方満たす mask があれば → その中で IoU 最大を選択（最優先）
+      3. 片方だけ満たす mask があれば → その中で IoU 最大を選択（フォールバック）
+      4. どちらも満たさない → マッチ失敗
+    """
+    qwen_bbox = qwen_result.get('bbox') if qwen_result.get('found') else None
+
+    if qwen_bbox is None:
+        print("[Merge] Qwen 未検出 → SAM3 最高スコア mask をフォールバック")
+        if sam3_result['scores_np'].size == 0:
+            return {"target_mask": None, "target_box_sam3": None,
+                    "target_score": None, "target_iou": None,
+                    "qwen_bbox": None, "match_method": None}
+        best = int(np.argmax(sam3_result['scores_np']))
+        return {
+            "target_mask":     sam3_result['resized_masks'][best],
+            "target_box_sam3": sam3_result['boxes_np'][best].tolist(),
+            "target_score":    float(sam3_result['scores_np'][best]),
+            "target_iou":      None,
+            "qwen_bbox":       None,
+            "match_method":    "sam3_fallback",
+        }
+
+    masks = sam3_result['resized_masks']
+    n = len(masks)
+
+    # 各 mask に対してスコアリング
+    ious      = [compute_iou(m, qwen_bbox) for m in masks]
+    centers   = [center_in_mask(m, qwen_bbox) for m in masks]
+    iou_pass  = [iou >= iou_thresh for iou in ious]
+
+    # 分類
+    both_pass = [i for i in range(n) if iou_pass[i] and centers[i]]
+    either    = [i for i in range(n) if iou_pass[i] or  centers[i]]
+
+    # デバッグ出力
+    cx = int((qwen_bbox[0] + qwen_bbox[2]) / 2)
+    cy = int((qwen_bbox[1] + qwen_bbox[3]) / 2)
+    print(f"[Merge] bbox中心=({cx},{cy})  "
+          f"masks={n}  IoU通過={sum(iou_pass)}  "
+          f"中心点通過={sum(centers)}  両方通過={len(both_pass)}")
+
+    # 選択ロジック
+    if both_pass:
+        # 最優先：両方満たす中で IoU 最大
+        best = max(both_pass, key=lambda i: ious[i])
+        method = "both (IoU + center)"
+    elif either:
+        # フォールバック：片方だけ満たす中で IoU 最大
+        best = max(either, key=lambda i: ious[i])
+        method = "center_only" if not iou_pass[best] else "iou_only"
+    else:
+        print(f"[Merge] ✗ マッチ失敗  最大IoU={max(ious) if ious else 0:.3f}  "
+              f"中心点ヒット=0")
+        return {
+            "target_mask": None, "target_box_sam3": None,
+            "target_score": None,
+            "target_iou": max(ious) if ious else 0.0,
+            "qwen_bbox": qwen_bbox,
+            "match_method": "none",
+        }
+
+    print(f"[Merge] ✓ idx={best}  IoU={ious[best]:.3f}  "
+          f"center={centers[best]}  method={method}  "
+          f"SAM3 score={sam3_result['scores_np'][best]:.3f}")
+    return {
+        "target_mask":     masks[best],
+        "target_box_sam3": sam3_result['boxes_np'][best].tolist(),
+        "target_score":    float(sam3_result['scores_np'][best]),
+        "target_iou":      ious[best],
+        "qwen_bbox":       qwen_bbox,
+        "match_method":    method,
+    }
+
+
+# ---------------------------------------------------------------------------
+# 可視化・保存
+# ---------------------------------------------------------------------------
+
+def save_outputs(image: Image.Image, merge: dict, qwen: dict, sam3: dict,
+                 out_dir: str, run_config: dict):
+    import matplotlib
+    matplotlib.use('Agg')
+    import matplotlib.pyplot as plt
+    import matplotlib.patches as mpatches
+
+    os.makedirs(out_dir, exist_ok=True)
+    img_array = np.array(image)
+    H, W = img_array.shape[:2]
+
+    fig, axes = plt.subplots(1, 3, figsize=(18, 6))
+
+    # 1. Qwen bbox
+    axes[0].imshow(image)
+    axes[0].set_title("Qwen Detection")
+    if merge['qwen_bbox']:
+        x1, y1, x2, y2 = merge['qwen_bbox']
+        rect = plt.Rectangle((x1, y1), x2-x1, y2-y1,
+                              fill=False, edgecolor='lime', linewidth=2)
+        axes[0].add_patch(rect)
+        axes[0].text(x1, max(y1-6, 0), f"conf={qwen.get('confidence', '?')}",
+                     color='lime', fontsize=9,
+                     bbox=dict(fc='black', alpha=0.5, pad=2))
+    axes[0].axis('off')
+
+    # 2. SAM3 全 masks
+    n_masks = len(sam3['resized_masks'])
+    colors = plt.cm.Set3(np.linspace(0, 1, max(n_masks, 1)))
+    overlay = img_array.copy().astype(float)
+    for m, c in zip(sam3['resized_masks'], colors):
+        overlay[m] = overlay[m] * 0.4 + np.array(c[:3]) * 255 * 0.6
+    axes[1].imshow(overlay.astype(np.uint8))
+    axes[1].set_title(f"SAM3 All Masks ({n_masks})")
+    axes[1].axis('off')
+
+    # 3. 合成結果
+    axes[2].imshow(image)
+    axes[2].set_title("Merged Result")
+    if merge['target_mask'] is not None:
+        hl = np.zeros((H, W, 4), dtype=np.uint8)
+        hl[merge['target_mask']] = [255, 50, 50, 160]
+        axes[2].imshow(hl)
+    if merge['target_box_sam3']:
+        x1, y1, x2, y2 = merge['target_box_sam3']
+        axes[2].add_patch(plt.Rectangle(
+            (x1, y1), x2-x1, y2-y1,
+            fill=False, edgecolor='red', linewidth=2))
+    if merge['qwen_bbox']:
+        x1, y1, x2, y2 = merge['qwen_bbox']
+        axes[2].add_patch(plt.Rectangle(
+            (x1, y1), x2-x1, y2-y1,
+            fill=False, edgecolor='lime', linewidth=2, linestyle='--'))
+    axes[2].legend(
+        handles=[
+            mpatches.Patch(color='red',  label='SAM3 target'),
+            mpatches.Patch(color='lime', label='Qwen bbox'),
+        ], loc='lower right', fontsize=8)
+    axes[2].axis('off')
+
+    plt.tight_layout()
+    plt.savefig(os.path.join(out_dir, "result.png"), dpi=150, bbox_inches='tight')
+    plt.close()
+
+    # JSON
+    summary = {
+        "config": run_config,
+        "qwen": {
+            "found": qwen.get('found'), "bbox": qwen.get('bbox'),
+            "confidence": qwen.get('confidence'), "reason": qwen.get('reason'),
+            "inference_time": qwen.get('_inference_time'),
+        },
+        "sam3": {
+            "num_masks": n_masks,
+            "inference_time": sam3.get('_inference_time'),
+            "detail_times": sam3.get('_detail_times'),
+        },
+        "merge": {
+            "qwen_bbox": merge['qwen_bbox'],
+            "target_box_sam3": merge['target_box_sam3'],
+            "target_score": merge['target_score'],
+            "target_iou": merge['target_iou'],
+            "match_method": merge.get('match_method'),
+        },
+    }
+    with open(os.path.join(out_dir, "summary.json"), 'w', encoding='utf-8') as f:
+        json.dump(summary, f, indent=4, ensure_ascii=False)
+
+    # 目標 mask
+    if merge['target_mask'] is not None:
+        np.savez_compressed(os.path.join(out_dir, "target_mask.npz"),
+                            mask=merge['target_mask'])
+
+    print(f"[Save] 📁 {out_dir}/")
+
+
+# ---------------------------------------------------------------------------
+# 1 回の推理サイクル
+# ---------------------------------------------------------------------------
+
+def run_once(qwen_worker: QwenWorker, sam3_worker: Sam3Worker,
+             image_path: str, title: str, author: str, publisher: str,
+             sam3_prompt: str, run_id: int) -> dict:
+
+    timer = StepTimer()
+    torch.cuda.reset_peak_memory_stats()
+
+    out_dir = os.path.join(
+        OUTPUT_BASE,
+        datetime.now().strftime(f"parallel_%Y%m%d_%H%M%S_r{run_id:03d}"),
+    )
+
+    # --- 画像ロード ---
+    image = Image.open(image_path).convert("RGB")
+    H, W = np.array(image).shape[:2]
+    timer.lap("画像ロード")
+    print(f"[Run {run_id}] 画像 {W}x{H}")
+
+    # --- 並列実行 ---
+    result_store = {}
+
+    t_qwen = threading.Thread(
+        target=qwen_worker.run,
+        args=(image_path, title, author, publisher, result_store),
+        daemon=True,
+    )
+    t_sam3 = threading.Thread(
+        target=sam3_worker.run,
+        args=(image, sam3_prompt, result_store),
+        daemon=True,
+    )
+
+    print(f"[Run {run_id}] 🚀 並列推理スタート")
+    t_parallel = time.time()
+    t_qwen.start()
+    t_sam3.start()
+    t_qwen.join()
+    t_sam3.join()
+    parallel_elapsed = time.time() - t_parallel
+    timer.lap(f"並列推理 (実測)")
+
+    # --- 合成 ---
+    merge = merge_results(result_store['qwen'], result_store['sam3'])
+    timer.lap("IoU 合成")
+
+    # --- 保存 ---
+    run_config = {
+        "image_path": image_path, "title": title,
+        "author": author, "publisher": publisher,
+    }
+    if SAVE_VISUALS:
+        save_outputs(image, merge, result_store['qwen'], result_store['sam3'],
+                     out_dir, run_config)
+    timer.lap("保存")
+
+    # --- サマリー ---
+    qwen_t = result_store['qwen'].get('_inference_time', 0)
+    sam3_t = result_store['sam3'].get('_inference_time', 0)
+    sam3_detail = result_store['sam3'].get('_detail_times', {})
+    peak_gb = torch.cuda.max_memory_allocated() / 1024**3
+    sequential = qwen_t + sam3_t
+
+    print(f"\n{'='*60}")
+    print(f"  Run #{run_id} 結果サマリー")
+    print(f"{'='*60}")
+    print(f"  Qwen 推論         : {qwen_t}s")
+    print(f"  SAM3 推論 (合計)  : {sam3_t}s")
+    for k, v in sam3_detail.items():
+        print(f"    └ {k:<16}: {v}s")
+    print(f"  並列実測時間       : {parallel_elapsed:.2f}s "
+          f"(逐次なら {sequential:.2f}s)")
+    if sequential > 0:
+        print(f"  並列短縮率         : {(1 - parallel_elapsed / sequential) * 100:.1f}%")
+    if merge['target_mask'] is not None:
+        print(f"  目標 mask         : 検出成功  IoU={merge['target_iou']:.3f}  "
+              f"score={merge['target_score']:.3f}")
+    else:
+        print(f"  目標 mask         : 未検出")
+    print(f"  GPU ピーク        : {peak_gb:.2f}GB")
+    print(timer.summary())
+
+    return merge
+
+
+# ---------------------------------------------------------------------------
+# バッチファイル読み込み
+# ---------------------------------------------------------------------------
+
+def parse_batch_file(filepath: str) -> list[dict]:
+    """
+    batch_list.txt を読み込み、タスクのリストを返す。
+
+    書式:  画像パス | title=書名 | author=著者 | publisher=出版社
+    - title は必須、author / publisher は省略可
+    - # で始まる行と空行はスキップ
+    """
+    tasks = []
+    with open(filepath, 'r', encoding='utf-8') as f:
+        for line_num, raw_line in enumerate(f, 1):
+            line = raw_line.strip()
+            if not line or line.startswith('#'):
+                continue
+
+            parts = [p.strip() for p in line.split('|')]
+            if len(parts) < 2:
+                print(f"  ⚠ 行 {line_num}: フィールド不足、スキップ → {line}")
+                continue
+
+            image_path = parts[0]
+            task = {
+                'image_path': image_path,
+                'title':      '',
+                'author':     '',
+                'publisher':  '',
+            }
+
+            for part in parts[1:]:
+                if '=' not in part:
+                    print(f"  ⚠ 行 {line_num}: 「key=value」形式でない → {part}")
+                    continue
+                key, value = part.split('=', 1)
+                key = key.strip().lower()
+                value = value.strip()
+                if key in task:
+                    task[key] = value
+                else:
+                    print(f"  ⚠ 行 {line_num}: 不明なキー「{key}」→ 無視")
+
+            if not task['title']:
+                print(f"  ⚠ 行 {line_num}: title が未指定、スキップ")
+                continue
+
+            if not os.path.isfile(task['image_path']):
+                print(f"  ⚠ 行 {line_num}: 画像が見つからない → {task['image_path']}")
+                # スキップせず続行（実行時にエラーが出る）
+
+            tasks.append(task)
+
+    return tasks
+
+
+def run_batch(qwen_worker: QwenWorker, sam3_worker: Sam3Worker,
+              filepath: str, sam3_prompt: str, start_run_id: int) -> int:
+    """
+    バッチファイルを読み込み、全タスクを順次実行する。
+    戻り値: 最終 run_id
+    """
+    tasks = parse_batch_file(filepath)
+    if not tasks:
+        print("  タスクが見つかりませんでした。")
+        return start_run_id
+
+    print(f"\n📋 バッチ: {len(tasks)} 件のタスクを読み込みました")
+    for i, t in enumerate(tasks, 1):
+        print(f"  [{i}] {t['title']}  ({os.path.basename(t['image_path'])})")
+    print()
+
+    batch_timer = StepTimer()
+    results_summary = []
+    run_id = start_run_id
+
+    for i, task in enumerate(tasks, 1):
+        run_id += 1
+        print(f"\n{'━'*60}")
+        print(f"  バッチ [{i}/{len(tasks)}]  Run #{run_id}")
+        print(f"  書籍: 「{task['title']}」  著者: {task['author'] or '—'}  "
+              f"出版社: {task['publisher'] or '—'}")
+        print(f"  画像: {task['image_path']}")
+        print(f"{'━'*60}")
+
+        try:
+            merge = run_once(
+                qwen_worker, sam3_worker,
+                image_path=task['image_path'],
+                title=task['title'],
+                author=task['author'],
+                publisher=task['publisher'],
+                sam3_prompt=sam3_prompt,
+                run_id=run_id,
+            )
+            results_summary.append({
+                'index':        i,
+                'run_id':       run_id,
+                'title':        task['title'],
+                'image':        os.path.basename(task['image_path']),
+                'found':        merge.get('target_mask') is not None,
+                'iou':          merge.get('target_iou'),
+                'match_method': merge.get('match_method'),
+            })
+        except Exception as e:
+            print(f"\n❌ エラー: {e}")
+            import traceback
+            traceback.print_exc()
+            results_summary.append({
+                'index':   i,
+                'run_id':  run_id,
+                'title':   task['title'],
+                'image':   os.path.basename(task['image_path']),
+                'found':   False,
+                'iou':     None,
+                'match_method': 'error',
+                'error':   str(e),
+            })
+
+    batch_timer.lap("バッチ全体")
+
+    # --- バッチ全体のサマリー ---
+    total   = len(results_summary)
+    success = sum(1 for r in results_summary if r['found'])
+
+    print(f"\n{'='*60}")
+    print(f"  バッチ完了サマリー")
+    print(f"{'='*60}")
+    print(f"  総タスク数  : {total}")
+    print(f"  mask 検出   : {success}/{total}  ({success/total*100:.1f}%)")
+    print(f"  経過時間    : {batch_timer.total():.1f}s")
+    print(f"{'─'*60}")
+    for r in results_summary:
+        status = "✓" if r['found'] else "✗"
+        iou_str = f"IoU={r['iou']:.3f}" if r.get('iou') is not None else "IoU=—"
+        method  = r.get('match_method', '—')
+        print(f"  {status} [{r['index']:2d}] {r['title']:<30} "
+              f"{iou_str:<12} method={method}")
+    print(f"{'='*60}\n")
+
+    # バッチ結果JSONを保存
+    batch_json_dir = os.path.join(OUTPUT_BASE,
+                                  datetime.now().strftime("batch_%Y%m%d_%H%M%S"))
+    os.makedirs(batch_json_dir, exist_ok=True)
+    batch_json_path = os.path.join(batch_json_dir, "batch_summary.json")
+    with open(batch_json_path, 'w', encoding='utf-8') as f:
+        json.dump({
+            "source_file": filepath,
+            "total": total,
+            "success": success,
+            "success_rate": round(success / total * 100, 1) if total > 0 else 0,
+            "elapsed_seconds": round(batch_timer.total(), 1),
+            "results": results_summary,
+        }, f, indent=4, ensure_ascii=False)
+    print(f"📄 バッチサマリー: {batch_json_path}\n")
+
+    return run_id
+
+
+# ---------------------------------------------------------------------------
+# メイン：常駐 + 対話ループ
+# ---------------------------------------------------------------------------
+
+def main():
+    print("\n" + "=" * 60)
+    print("  Book Finder — 常駐モード")
+    print("  モデルを一度ロードし、Enter で推理を繰り返す")
+    print("=" * 60 + "\n")
+
+    # ---- 1. モデルロード（一度だけ） ----
+    load_timer = StepTimer()
+
+    qwen_worker = QwenWorker(QWEN_MODEL)
+    qwen_worker.load()
+    load_timer.lap("Qwen ロード")
+
+    sam3_worker = Sam3Worker(SAM3_CKPT)
+    sam3_worker.load()
+    load_timer.lap("SAM3 ロード")
+
+    print(f"\n✅ 両モデル常駐完了  {gpu_mem_str()}")
+    print(load_timer.summary())
+
+    # ---- 2. 現在の設定を表示 ----
+    current = {
+        'image_path': IMAGE_PATH,
+        'title':      TITLE,
+        'author':     AUTHOR,
+        'publisher':  PUBLISHER,
+        'sam3_prompt': SAM3_PROMPT,
+    }
+
+    def show_config():
+        print("\n📋 現在の設定:")
+        for k, v in current.items():
+            print(f"  {k}: {v}")
+        print()
+
+    show_config()
+
+    # ---- 3. 対話ループ ----
+    run_id = 0
+    print("操作ガイド:")
+    print("  Enter                    → 推理実行")
+    print("  batch /home/book/デスクトップ/batch_list_000  → バッチ実行")
+    print("  set KEY VALUE            → 設定変更  (例: set title 鬼滅の刃)")
+    print("  config                   → 現在の設定を表示")
+    print("  q                        → 終了\n")
+
+    while True:
+        try:
+            cmd = input(">>> ").strip()
+        except (EOFError, KeyboardInterrupt):
+            print("\n終了します。")
+            break
+
+        if cmd.lower() == 'q':
+            print("終了します。")
+            break
+
+        if cmd.lower() == 'config':
+            show_config()
+            continue
+
+        if cmd.lower().startswith('set '):
+            parts = cmd.split(maxsplit=2)
+            if len(parts) == 3 and parts[1] in current:
+                current[parts[1]] = parts[2]
+                print(f"  ✓ {parts[1]} = {parts[2]}")
+            else:
+                valid = '|'.join(current.keys())
+                print(f"  ✗ 使い方: set <{valid}> <value>")
+            continue
+
+        if cmd.lower().startswith('batch '):
+            batch_path = cmd.split(maxsplit=1)[1].strip()
+            if not os.path.isfile(batch_path):
+                print(f"  ✗ ファイルが見つかりません: {batch_path}")
+                continue
+            run_id = run_batch(
+                qwen_worker, sam3_worker,
+                filepath=batch_path,
+                sam3_prompt=current['sam3_prompt'],
+                start_run_id=run_id,
+            )
+            continue
+
+        if cmd == '':
+            run_id += 1
+            print(f"\n{'─'*60}")
+            print(f"  Run #{run_id}")
+            print(f"{'─'*60}")
+            try:
+                run_once(
+                    qwen_worker, sam3_worker,
+                    image_path=current['image_path'],
+                    title=current['title'],
+                    author=current['author'],
+                    publisher=current['publisher'],
+                    sam3_prompt=current['sam3_prompt'],
+                    run_id=run_id,
+                )
+            except Exception as e:
+                print(f"\n❌ エラー: {e}")
+                import traceback
+                traceback.print_exc()
+            continue
+
+        print("  不明なコマンド。Enter / batch / set / config / q を使ってください。")
+
+
+if __name__ == '__main__':
+    main()

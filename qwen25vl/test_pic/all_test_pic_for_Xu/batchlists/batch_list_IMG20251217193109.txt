@@ -1,0 +1,25 @@
+# batchlist for IMG20251217193109
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学　１ (物理入門コース　５) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学　１ (物理入門コース　５) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学　１ (物理入門コース　５) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学　２ (物理入門コース　６) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学　２ (物理入門コース　６) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学　２ (物理入門コース　６) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 新装版 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 新装版 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=例解量子力学演習 新装版 | author=中嶋貞雄, 吉岡大二郎 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学 1 (物理入門コース〈新装版〉) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学 1 (物理入門コース〈新装版〉) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学 1 (物理入門コース〈新装版〉) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学 2 (物理入門コース〈新装版〉) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学 2 (物理入門コース〈新装版〉) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=量子力学 2 (物理入門コース〈新装版〉) | author=中嶋貞雄 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20251217193109.jpg | title=一般ゲージ理論と共変解析力学 | author=中嶋慧, 松尾衛 | publisher=現代数学社

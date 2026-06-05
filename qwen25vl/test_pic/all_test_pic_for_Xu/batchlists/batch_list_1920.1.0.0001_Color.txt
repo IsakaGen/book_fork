@@ -1,0 +1,17 @@
+# batchlist for 1920.1.0.0001_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=すうがくさんぽ | author=前田まゆみ | publisher=あすなろ書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=ロシア宇宙主義全史 : 神化思想からトランスヒューマニズム・人新世へ | author=乗松亨平 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=大丈夫!すべて思い通り。 : 一瞬で現実が変わる無意識のつかいかた | author=Honami | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=勇者刑に処す : 懲罰勇者9004隊刑務記録 5 | author=ロケット商会 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=奇面城の秘密 | author=江戸川乱歩 | publisher=ポプラ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=ミオととなりのマーメイド 3 | author=ミランダ・ジョーンズ 作, 浜崎絵梨 訳 | publisher=ポプラ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=甘蔓情話 | author=山本一力 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=甘蔓情話 | author=山本一力 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=名セリフの力 : これで日本語の達人になる | author=葛西聖司 | publisher=展望社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=サチのお寺ごはん 4 | author=かねもりあやみ | publisher=秋田書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=中小企業・個人事業主の商標登録ガイド : 必ず取れる商標権! | author=原田貴史 | publisher=セルバ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=いじめ心の中がのぞけたら : 漫画明日がくる 3 | author=本山理咲 | publisher=朝日学生新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=世界史 : 人類の結びつきと相互作用の歴史 2 | author=ウィリアム・H・マクニール, ジョン・R・マクニール 著, 福岡洋一 訳 | publisher=楽工社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0001_Color.png | title=明治維新とは何か? | author=小路田泰直, 田中希生 | publisher=東京堂出版

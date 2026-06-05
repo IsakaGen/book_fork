@@ -1,0 +1,20 @@
+# batchlist for 1280_720_7
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=クラウンチャンクで英単語Advanced : 発展 第2版 | author=投野由紀夫 | publisher=三省堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=クラウンチャンクで英単語Advanced : 発展 第2版 | author=投野由紀夫 | publisher=三省堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=ずるくてかわいい | author=三木原針 | publisher=海王社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=男の孤独死 | author=長尾和宏 | publisher=ブックマン社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=竜馬がゆく 4 | author=司馬遼太郎 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=フィクションのなかの警察 : 目には見えない「組織」とそこで働く「個人」 | author=熊木淳 | publisher=笠間書院
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=瀬戸内国際芸術祭と地域創生 : 現代アートと交流がひらく未来 | author=狹間恵三子 | publisher=学芸出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=瀬戸内国際芸術祭と地域創生 : 現代アートと交流がひらく未来 | author=狹間恵三子 | publisher=学芸出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=マニア流！まちを楽しむ「別視点」入門 | author=別視点 | publisher=学芸出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=転生した大聖女は、聖女であることをひた隠す 7 | author=十夜 | publisher=アース・スターエンターテイメント
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=農民関連のスキルばっか上げてたら何故か強くなった。 10 | author=樽戸アキ 漫画, しょぼんぬ 原作 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=パーティーから追放されたその治癒師、実は最強につき | author=影茸（原作）、鳴海みわ（漫画） | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=パーティーから追放されたその治癒師、実は最強につき | author=影茸（原作）、鳴海みわ（漫画） | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=コロナワクチン3回目打ちますか？ 医者の私が接種しない理由 | author=志賀貢 | publisher=幻冬舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=その時歴史が動いた 23 | author=NHK取材班 | publisher=KTC中央出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=仮名葎 第10冊 | author=白隠慧鶴禅師原著 ; 芳澤勝弘訳注 | publisher=禅文化研究所
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=ムダヅモ無き改革 : プリンセスオブジパング 6 | author=大和田秀樹 | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=ワガママ石油王になつかれました | author=こごみモチコ | publisher=イースト・プレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_7.jpg | title=看不清 | author= | publisher=

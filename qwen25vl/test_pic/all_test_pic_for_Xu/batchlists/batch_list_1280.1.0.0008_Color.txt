@@ -1,0 +1,21 @@
+# batchlist for 1280.1.0.0008_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=セックス&ダンジョン!! 9 | author=佐原玄清 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=アストラル・バディ : とある科学の超電磁砲外伝 4 | author=鎌池和馬 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=ダセェと言われた令嬢の華麗なる変身 Volume 4 | author=甘海老りこ | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=アイツの大本命 13 | author=田中鈴木 | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=コスメティック・プレイラバー 3 | author=楢島さち | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=コスメティック・プレイラバー 3 | author=楢島さち | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=コスメティック・プレイラバー 3 | author=楢島さち | publisher=リブレ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=13 歳からの戦争学 | author=小川和久 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=13 歳からの戦争学 | author=小川和久 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=トビウオが飛ぶとき : 「舞いあがれ!」アンソロジー | author=桑原亮子 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=トビウオが飛ぶとき : 「舞いあがれ!」アンソロジー | author=桑原亮子 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=愛が重い婚約者に淫らにイカされちゃうアンソロジー : ナカまで蕩けて満たされる | author=未知 | publisher=一迅社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=月と星座 : 夜空への誘い | author=山下美樹 文, WILLこども知育研究所 | publisher=金の星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=月と星座 : 夜空への誘い | author=山下美樹 文, WILLこども知育研究所 | publisher=金の星社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=進化する全身落語家 : 時代と芸を斬る超絶まくら集 | author=立川志らく | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=スイートハート・トリガー 3 | author=ニャンニャ | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=地縛少年花子くん 20 | author=あいだい | publisher=スクウェア・エニックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=「当たり前」を極める人だけがビジネスチャンスをつかむ : アサヒビール出身ベンチャーmitoriz創業者の流儀 | author=木名瀬博 | publisher=プレジデント社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=ビジネスエリートへのキャリア戦略 : 戦略コンサルタント、外資系エグゼクティブ、起業家が実践した | author=渡辺秀和 | publisher=ダイヤモンド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280.1.0.0008_Color.png | title=封印された国家プロジェクト : 壮絶な失敗・中止となった計画の数々 | author=歴史ミステリー研究会 | publisher=彩図社

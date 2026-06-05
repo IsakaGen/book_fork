@@ -1,0 +1,19 @@
+# batchlist for IMG20260408122104
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=「忘れられないあの人」になる小さな習慣 : TOP OF TOPの営業マンはこれをしていた | author=山内誠治 | publisher=かんき出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=「忘れられないあの人」になる小さな習慣 : TOP OF TOPの営業マンはこれをしていた | author=山内誠治 | publisher=かんき出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=七ツ下がりの女たち | author=志川節子 | publisher=朝日新聞出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=七ツ下がりの女たち | author=志川節子 | publisher=朝日新聞出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=初恋を処する方法 | author=ウノハナ | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=シュタイナー〈アカシック・レコード〉の本質 : 「記録」ではない、「創造」こそがアカシックの真の姿だった! | author=板野肯三 | publisher=ヒカルランド
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=新聞記者人生 : 面白きこともなき世をおもしろく | author=鶴岡憲一 | publisher=花伝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=ルポ薬漬け : 医療とビジネスの罠 | author=山岡淳一郎 | publisher=地平社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=リフォームの爆発 | author=町田康 | publisher=幻冬舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=お金原論 : 30代で知っておきたい「お金の知性」の高め方 | author=泉正人 | publisher=東洋経済新報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=読解レヴィ=ストロース | author=出口顯 | publisher=青弓社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=糖尿病と共に生きる : 糖尿病患者さんの体験集 | author=飯塚陽子 | publisher=日本医学出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=揺るがない人のマインド・ビルディング : 異分野のプロに学ぶ仕事のヒント83 | author=額宮良紀, 鈴木憲 | publisher=英治出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=徳と忠治 : 戯曲 | author=平林卓郎 | publisher=文化書房博文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=徳と忠治 : 戯曲 | author=平林卓郎 | publisher=文化書房博文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=徳と忠治 : 戯曲 | author=平林卓郎 | publisher=文化書房博文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=徳と忠治 : 戯曲 | author=平林卓郎 | publisher=文化書房博文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/IMG20260408122104.jpg | title=ノブリス・レプリカ : 元"貴族殺し"の傭兵少年、学園都市に嫌々入学させられる 2 | author=アマサカナタ | publisher=KADOKAWA

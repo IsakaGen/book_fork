@@ -3,8 +3,8 @@ import numpy as np
 import math
 from pathlib import Path
 import time
-from xarm7.control.util import convert
-
+from control.util import convert
+#from xarm7.control.util import convert
 import rclpy
 from rclpy.node import Node
 from rclpy.qos import qos_profile_sensor_data
@@ -14,7 +14,7 @@ import threading
 
 PKG_DIR = Path(__file__).resolve().parent
 
-XARM_HOST = "192.168.1.208" # AC controller
+XARM_HOST = "192.168.2.221" # AC controller
 #XARM_HOST = "192.168.1.197" # DC controller
 
 # initial TCP_pose when 1st perception (pos[mm], rpy[deg])

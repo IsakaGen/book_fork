@@ -1,0 +1,19 @@
+# batchlist for 1280_720_14
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=透析を止めた日 | author=堀川惠子 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=平和をつくる方法 : ふつうの人たちのすごい戦略 | author=セヴリーヌ・オトセール 著, 山田文 訳 | publisher=柏書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=フツーの会社員だった僕が、青山学院大学を箱根駅伝優勝に導いた47の言葉 | author=原晋 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=フツーの会社員だった僕が、青山学院大学を箱根駅伝優勝に導いた48の言葉 | author=原晋 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=フツーの会社員だった僕が、青山学院大学を箱根駅伝優勝に導いた49の言葉 | author=原晋 | publisher=アスコム
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=労働時間を貯めて、休日に変える!?すごい世界の働き方 | author=世界の働き方研究所 | publisher=新星出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=価値が生まれる場所エストネーション | author=エストネーション | publisher=日刊現代
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=拒まない男 | author=三月えみ | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=最推し攻略対象がいるのに、チュートリアルで死にたくありません! | author=榛名丼 | publisher=SBクリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=天才望遠鏡 | author=額賀澪 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=天才望遠鏡 | author=額賀澪 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=データが切り拓く新しいジャーナリズム | author=瀬川至朗 | publisher=早稲田大学出版部
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=徹底検証教育勅語と日本社会 : いま、歴史から考える | author=岩波書店編集部 | publisher=岩波書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=極道ファウスト 2 | author=横尾公敏 | publisher=ジーオーティー
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=統一教会とは何か 改訂新版 | author=有田芳生 | publisher=大月書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=クリスマスをとりもどせ! | author=マット・ヘイグ 文, クリス・モルド 絵, 杉本詠美 訳 | publisher=西村書店東京出版編集部
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=インゴシマ 21巻 | author=田中克樹 著 | publisher=ワニブックス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_14.jpg | title=インゴシマ 21巻 | author=田中克樹 著 | publisher=ワニブックス

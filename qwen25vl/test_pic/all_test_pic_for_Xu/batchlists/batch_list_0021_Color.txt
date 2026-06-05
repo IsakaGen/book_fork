@@ -1,0 +1,17 @@
+# batchlist for 0021_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=信じていた仲間達にダンジョン奥地で殺されかけたがギフト『無限ガチャ』でレベル9999の仲間達を手に入れて元パーティーメンバーと世界に復讐&『ざまぁ!』します! VOL.10 | author=明鏡シスイ | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=甘くて、ずるい | author=桜坂まい | publisher=コアマガジン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=甘くて、ずるい | author=桜坂まい | publisher=コアマガジン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=約束 : 世の中で一番大切にしたい会社をめざして | author=酒井太平 | publisher=オールズバーグ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=約束 : 世の中で一番大切にしたい会社をめざして | author=酒井太平 | publisher=オールズバーグ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=約束 : 世の中で一番大切にしたい会社をめざして | author=酒井太平 | publisher=オールズバーグ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=約束 : 世の中で一番大切にしたい会社をめざして | author=酒井太平 | publisher=オールズバーグ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=転生しちゃったよ〈いや、ごめん〉 7 | author=ヘッドホン侍 | publisher=アルファポリス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=松本重治伝 : 最後のリベラリスト | author=開米潤 | publisher=藤原書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=TOKYOキラリと光る商店街 : 専門家が診るまちづくり成功のポイント | author=商店街研究会 | publisher=同友館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=日本でいちばん女性がいきいきする会社 | author=坂本光司, 藤井正隆, 坂本洋介 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=新聞記者人生 : 面白きこともなき世をおもしろく | author=鶴岡憲一 | publisher=花伝社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=人の子育て動物の子育て : 家庭教育の大切さを動物の視点で考える | author=土居利光 | publisher=ジアース教育新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=消費者力アップセミナー : 大学生のための消費生活リテラシー | author=滝川好夫 | publisher=税務経理協会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=恋をするのが仕事です。 3 | author=ハルミチヒロ | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0021_Color.png | title=全部教えてやるよ : 課長、私を躾けてください | author=山本巳未 | publisher=竹書房

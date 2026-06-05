@@ -1,0 +1,19 @@
+# batchlist for 0017_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=異世界で土地を買って農場を作ろう 20 | author=岡沢六十四 | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=異世界で土地を買って農場を作ろう 20 | author=岡沢六十四 | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=傷モノの花嫁 : 虐げられた私が、皇國の鬼神に見初められた理由 5 小冊子付き特装版 | author=原作：友麻碧 漫画：藤丸豆ノ介 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=オトナ女子のための自己肯定感LESSON帖 | author=中島輝 | publisher=SBクリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=ゼロからはじめるAQUOS sense10スマートガイド : ドコモ完全対応版 | author=技術評論社編集部 | publisher=技術評論社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=芸人人語 テレビは終わってしまうのか・高市総理誕生・ピカソ芸は文字に限る!編 | author=太田光 | publisher=朝日新聞出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=「幹細胞治療」で自閉症・発達障害は改善する : 日帰りOK!身体への負担も少ない注目の再生医療 | author=パジル・タカヒロ | publisher=彩図社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=仕事のためのセンス入門 | author=松浦弥太郎 | publisher=筑摩書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=戦国大名の軍資金 | author=坂本保男 | publisher=牧歌舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=異世界の落ちこぼれに、超未来の人工知能が転生したとする : 結果、超絶科学が魔術世界のすべてを凌駕する 2 | author=かずなしのなめ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=異世界の落ちこぼれに、超未来の人工知能が転生したとする : 結果、超絶科学が魔術世界のすべてを凌駕する | author=かずなしのなめ | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=O型女の取扱説明書 | author=神田和花 新田哲嗣 | publisher=あさ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=O型女の取扱説明書 | author=神田和花 新田哲嗣 | publisher=あさ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=いきのこれ!社畜ちゃん 5 | author=ビタワン | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=BC級戦犯の愛と死 この人を見よ | author=朝野富三 | publisher=展転社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=宅建「ひっかけ問題」完全攻略2020民法改正対応・問題集 : 15%の合格者だけが知っている落とし穴! | author=平井照彦 | publisher=廣済堂出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=レンタル・チルドレン | author=山田悠介 | publisher=幻冬舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0017_Color.png | title=田園の彩り 春から夏の歌日誌 | author=岡ノ谷史夫 | publisher=文芸社

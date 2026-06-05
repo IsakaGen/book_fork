@@ -1,0 +1,20 @@
+# batchlist for 1280_720_5
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=テツぼん 29 | author=永松潔 著, 高橋遠州 原作 | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=竜馬がゆく 2 | author=司馬遼太郎 原作, 鈴ノ木ユウ 漫画 | publisher=文藝春秋
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=ヨーロッパ城郭変遷史 : 古代エジプト・ローマから第二次世界大戦まで | author=白井雅高 | publisher=原書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=ちったい俺の巻き込まれ異世界生活 3 | author=小埜聖華 漫画, ぬー 原作 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title="シングルマイホーム"という新しい住まい方のすすめ : 1人ときどき2人の家 | author=横張国弘 | publisher=現代書林
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=超インテリアの思考 | author=山本想太郎 | publisher=晶文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=光る夏 旅をしても僕はそのまま | author=鳥羽和久 | publisher=晶文社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=なぜトランスジェンダーは生きにくいのか : 20歳大学生の当事者が語る不都合な真実 | author=岡笑叶 | publisher=秀和システム新社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=青春△ Vol. 2 | author=TaaRO | publisher=ホビージャパン
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=穴のあくほど はいき | author=はいき | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=穴のあくほど はいき | author=はいき | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=AKB48の透視図 | author=村山泰弘 | publisher=東洋出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=追放令嬢、クラフトしながらキャンピングカーで異世界を旅します Volume2 | author=てるゆーぬ | publisher=SBクリエイティブ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=望まれぬ花嫁は一途に皇太子を愛す 3 | author=紡木すあ 漫画, 古池マヤ 原作 | publisher=ぶんか社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=生命科学の未来 : がん免疫治療と獲得免疫 | author=本庶佑 | publisher=藤原書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=俳優 原田芳雄 | author=原田章代, 山根貞男 | publisher=キネマ旬報社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=その時歴史が動いた 21 | author=NHK取材班 | publisher=KTC中央出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=部長の夜テクが凄すぎて腰が浮きます疼きます 3 | author=大塚あきら | publisher=秋水社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_5.jpg | title=絶倫社長の愛玩うさき | author=（不明） | publisher=（不明）

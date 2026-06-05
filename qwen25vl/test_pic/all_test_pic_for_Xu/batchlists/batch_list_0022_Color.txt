@@ -1,0 +1,15 @@
+# batchlist for 0022_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=神々との出会い : 苦しみを超え、真の自由、愛、智慧を得る | author=本山博 | publisher=宗教心理出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=白神山地の麓藤琴川のほとりから : 宝昌寺だより : 宝昌寺報『無憂樹』通算百号記念 | author=新川泰道 | publisher=秋田文化出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=『地球村』とは : もう一つの未来 | author=高木善之 | publisher=ネットワーク『地球村』
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=35歳の選択 : 異世界転生を選んだ場合 1 | author=大前田助 | publisher=一二三書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=新生第五旅団此処に在り! : 我ら道東の護り : 機動旅団改編の全貌/密着映像ドキュメント | author=クラフトマンシップ | publisher=クラフトマンシップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=新生第五旅団此処に在り! : 我ら道東の護り : 機動旅団改編の全貌/密着映像ドキュメント | author=クラフトマンシップ | publisher=クラフトマンシップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=新生第五旅団此処に在り! : 我ら道東の護り : 機動旅団改編の全貌/密着映像ドキュメント | author=クラフトマンシップ | publisher=クラフトマンシップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=禁猟六区 : コード・アムリタ volume.3 | author=秋重学, 森橋ビンゴ | publisher=ヒーローズ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=君が勇気になる | author=古屋務 | publisher=文芸社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=脇役剣聖のそこそこ平穏な日常。たまに冒険、そして英雄譚。 : 自称やる気ゼロのおっさんですが、レアスキル持ちの美少女たちが放っておいてくれません 3 | author=さとう | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=脇役剣聖のそこそこ平穏な日常。たまに冒険、そして英雄譚。 : 自称やる気ゼロのおっさんですが、レアスキル持ちの美少女たちが放っておいてくれません 3 | author=さとう | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=脇役剣聖のそこそこ平穏な日常。たまに冒険、そして英雄譚。 : 自称やる気ゼロのおっさんですが、レアスキル持ちの美少女たちが放っておいてくれません 3 | author=さとう | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=脇役剣聖のそこそこ平穏な日常。たまに冒険、そして英雄譚。 : 自称やる気ゼロのおっさんですが、レアスキル持ちの美少女たちが放っておいてくれません 3 | author=さとう | publisher=オーバーラップ
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/0022_Color.png | title=脇役剣聖のそこそこ平穏な日常。たまに冒険、そして英雄譚。 : 自称やる気ゼロのおっさんですが、レアスキル持ちの美少女たちが放っておいてくれません 3 | author=さとう | publisher=オーバーラップ

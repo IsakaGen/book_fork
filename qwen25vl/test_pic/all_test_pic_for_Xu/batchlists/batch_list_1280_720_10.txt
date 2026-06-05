@@ -1,0 +1,21 @@
+# batchlist for 1280_720_10
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=気弱令嬢は我慢の限界を迎えたので、今から「御礼」いたします : レアスキルを活かした結果、いつの間にか隣国で大活躍していました | author=神田夏生 | publisher=スターツ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=気弱令嬢は我慢の限界を迎えたので、今から「御礼」いたします : レアスキルを活かした結果、いつの間にか隣国で大活躍していました | author=神田夏生 | publisher=スターツ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=望まれぬ花嫁は一途に皇太子を愛す 2 | author=紡木すあ 漫画, 古池マヤ 原作 | publisher=ぶんか社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=Free Life Fantasy Online : 人外姫様、始めました 10 | author=子日あきすず | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=しあわせなお産にオキシトシン : 出産年齢前からの"心とからだの作り方" | author=齊藤純子 | publisher=笑がお書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=わたしの[×××ヒミツ]に気づかないで : 住み込み家政婦なのにひとりえっちがやめられません | author=小雨 | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=しょうもないのうりょく 3 | author=高野雀 | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=えっちマスターは欲望をおさえられない : うぶな少女漫画家とトロける恋!? | author=かきのたすけ | publisher=竹書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=私を殺す義弟を籠絡しようと思います 2 | author=瑞絵 漫画, 関谷れい 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=私を殺す義弟を籠絡しようと思います 2 | author=瑞絵 漫画, 関谷れい 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=私を殺す義弟を籠絡しようと思います 2 | author=瑞絵 漫画, 関谷れい 原作 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=きみが校長をやればいい : 1年で国公立大合格者を0人→20人にした定員割れ私立女子商業高校の挑戦 | author=柴山翔太 | publisher=日本能率協会マネジメントセンター
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=仕事の「判断ミス」がなくなる脳の習慣 : 判断が難しい時代の意思決定の新バイブル | author=加藤俊徳 | publisher=クロスメディア・パブリッシング
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=こわ～いオバケ5つのお話 | author=日本児童文学者協会 | publisher=文溪堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=Traditional Sake made in Japan : Craft,wisdom and spirits that fascinate the world | author=東京農業大学 | publisher=メタモル出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=Barレモン・ハート 13 | author=古谷三敏 | publisher=双葉社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=欅の簞笥 | author=倉橋惠理佳 | publisher=敬文舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=55歳になったら遺言を書きなさい : 17のケースで学ぶ死ぬ直前じゃ間に合わない「遺言のススメ」 | author=井口麻里子 | publisher=あさ出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=世界経済を操るマネーの黒幕 : アメリカ帝国支配の崩壊と日本独立 | author=ベンジャミン・フルフォード | publisher=かや書房
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1280_720_10.jpg | title=世界経済を操るマネーの黒幕 : アメリカ帝国支配の崩壊と日本独立 | author=ベンジャミン・フルフォード | publisher=かや書房

@@ -1,0 +1,22 @@
+# batchlist for 1920.1.0.0009_Color
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=聖なる乙女と秘めごとを 1 | author=閃凡人 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=となりの黒川さん 2 | author=伊藤京介 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=甘蔓情話 | author=山本一力 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=甘蔓情話 | author=山本一力 | publisher=潮出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ニュートン先生の確率講義 : 知識ゼロから楽しく学べる! | author=倉田博史 | publisher=ニュートンプレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ニュートン先生の確率講義 : 知識ゼロから楽しく学べる! | author=倉田博史 | publisher=ニュートンプレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ニュートン先生の確率講義 : 知識ゼロから楽しく学べる! | author=倉田博史 | publisher=ニュートンプレス
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=剣客商売 43 | author=大島やすいち, 池波正太郎 | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ゴルゴ13 : special selection : ゴルゴ13を探せ!! | author=さいとう・たかを | publisher=リイド社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=若返りホルモン「テストステロン」を高める食生活 : 人気料理人の最強レシピ付き | author=堀江重郎, 内田奈々 | publisher=さくら舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=若返りホルモン「テストステロン」を高める食生活 : 人気料理人の最強レシピ付き | author=堀江重郎, 内田奈々 | publisher=さくら舎
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=脱ネット・スマホ中毒 : 炎上・犯罪に巻き込まれない!SNS時代を生き抜く最新護身術 Ver.2.0 | author=遠藤美季 | publisher=誠文堂新光社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ウィズ・セイビア-救世主とともに- : 宇宙存在ヤイドロンのメッセージ | author=大川隆法 | publisher=幸福の科学出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=モチベーション・アップドリル : 仕事も生活もいきいきと | author=菊入みゆき | publisher=日科技連出版社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=販売員が壁にぶつかったら読む本 | author=豊島定生 | publisher=同文舘出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=うちの犬が子ネコ拾いました。 3 | author=竜山さゆり | publisher=小学館
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=宇宙戦艦ヤマト2199 4 | author=むらかわみちお | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ニッターズハイ! 2 | author=猫田ゆかり | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ニッターズハイ! 2 | author=猫田ゆかり | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ニッターズハイ! 2 | author=猫田ゆかり | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920.1.0.0009_Color.png | title=ガラスの靴 上 | author=カン・ウンギョン 脚本, 中山治美 著 | publisher=キネマ旬報社

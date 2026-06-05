@@ -1,0 +1,24 @@
+# batchlist for 1920_1080_4_fix
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=ロボティクス : 機構・力学・制御 | author=John J.Craig 著, 三浦宏文, 下山勲 訳 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=線形システム理論 | author=須田信英 | publisher=朝倉書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=詳解日本史B | author=青木美智男 | publisher=三省堂
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=コーパス練習帳 : NHK100語でスタート!英会話 | author=投野由紀夫 | publisher=日本放送出版協会
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=OpenGLによる3次元CGプログラミング | author=林武文, 加藤清敬 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=トピックモデル | author=岩田具治 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=CFD最前線 (機械工学最前線 ; 2) | author=蔦原道久, 渡利實, 棚橋隆彦, 矢部孝 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=システム制御のための数学 1 | author=太田快人 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=コンピューターがネットと出会ったら : モノとモノがつながりあう世界へ | author=坂村健 | publisher=KADOKAWA
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=読むだけで力がつく自動制御再入門 | author=臼田昭司 | publisher=日刊工業新聞社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=機械学習入門 : ボルツマン機械学習から深層学習まで | author=大関真之 | publisher=オーム社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=演習 機械振動学 | author=佐藤秀紀 | publisher=サイエンス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=安全工学最前線 : システム安全の考え方 (機械工学最前線 ; 5) | author=門脇敏, 福田隆文, 橋本秀一, 大賀公二, 深津敦 | publisher=共立出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=ロボットビジョンの基礎 | author=出口光一郎 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=ロボットビジョンの基礎 | author=出口光一郎 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=マルチエージェントシステムの制御 | author=東俊一, 永原正章 編著, 石井秀明, 林直樹, 桜間一徳, 畑中健志 | publisher=コロナ社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=詳述日本史史料集 | author= | publisher=実教出版
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=制御系設計 | author=システム制御情報学会 | publisher=朝倉書店
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=ビギナーズデジタルフィルタ | author=中村尚五 | publisher=東京電機大学出版局
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=演習と応用微分方程式 | author=寺田文行, 坂田[ヒロシ], 曽布川拓也 | publisher=サイエンス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=最新使える!MATLAB | author=青山貴伸, 蔵本一峰, 森口肇 | publisher=講談社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=日本発ロボット・テクノロジーが世界を変える | author=梶原一明 | publisher=ビジネス社
+/home/book/book/qwen25vl/test_pic/all_test_pic_for_Xu/1920_1080_4_fix.png | title=フリーソフトではじめる機械学習入門 | author=荒木雅弘 | publisher=森北出版
