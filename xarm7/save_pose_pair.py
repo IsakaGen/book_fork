@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
+# sキーを押すと、マーカーが検出されているときにxArm TCP pose (base基準) と ArUcoマーカーの姿勢 (target-> camera) のペアを保存するスクリプト。
+# 保存先はJSONファイルで、必要に応じてRGB画像も保存可能。
+# これを複数回繰り返すことで、手眼キャリブレーション用のデータセットを収集できる。 
+
 from __future__ import annotations
 
 import argparse
@@ -111,8 +115,8 @@ def main():
 
     try:
         while True:
-            frames = pipe.wait_for_frames()
-            color = frames.get_color_frame()
+            frames = pipe.wait_for_frames() # Realsenseからフレーム取得
+            color = frames.get_color_frame() # カラーフレームを取得（なければNone）
             if not color:
                 continue
             bgr = np.asanyarray(color.get_data())
@@ -150,7 +154,7 @@ def main():
             if key == ord("q"):
                 break
 
-            if key == ord("s"):
+            if key == ord("s"): # 保存キー
                 if ret is None:
                     print("[WARN] marker not detected -> not saved")
                     continue

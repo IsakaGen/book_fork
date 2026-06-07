@@ -111,6 +111,7 @@ pypdfium2==5.7.1
 pyquaternion==0.9.9
 pyrealsense2==2.57.7.10387
 pyserial==3.5
+xarm-python-sdk @ file:///home/gen/book_fork/xarm7/xArm-Python-SDK
 python-bidi==0.6.7
 python-dateutil==2.9.0.post0
 python-docx==1.2.0
